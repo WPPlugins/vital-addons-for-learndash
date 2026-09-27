@@ -1,0 +1,4064 @@
+# Copyright (C) 2026 LmsCrafter.com
+# This file is distributed under GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Vital Addons for LearnDash 1.0.1\n"
+"Report-Msgid-Bugs-To: https://lmscrafter.com/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 1970-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI i18n make-pot\n"
+"X-Domain: vital-addons-for-learndash\n"
+
+#. Plugin Name of the plugin
+#: vital-addons-for-learndash.php
+#: src/Admin/ControlsPage.php:81
+#: src/Admin/ControlsPage.php:131
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:159
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:382
+#: src/Privacy/PrivacyIntegration.php:186
+msgid "Vital Addons for LearnDash"
+msgstr ""
+
+#. Description of the plugin
+#: vital-addons-for-learndash.php
+msgid "Practical, modular controls for LearnDash sites, managed from one focused screen."
+msgstr ""
+
+#. Author of the plugin
+#: vital-addons-for-learndash.php
+#: src/Admin/ControlsPage.php:161
+msgid "LmsCrafter.com"
+msgstr ""
+
+#. Author URI of the plugin
+#: vital-addons-for-learndash.php
+msgid "https://lmscrafter.com/"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:82
+#: src/Modules/WordPress/EmailSandbox.php:373
+msgid "Vital Addons"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:143
+msgid "1 unsaved change"
+msgstr ""
+
+#. translators: %d is the number of unsaved module-setting changes.
+#: src/Admin/ControlsPage.php:145
+#, php-format
+msgid "%d unsaved changes"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:146
+#: src/Admin/ControlsPage.php:248
+msgid "No unsaved changes"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:147
+#: src/Admin/ControlsPage.php:178
+#: src/Admin/ControlsPage.php:1228
+msgid "Active"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:148
+#: src/Admin/ControlsPage.php:1229
+msgid "Inactive"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:149
+#: src/Admin/ControlsPage.php:950
+#: src/Admin/ControlsPage.php:1230
+msgid "Needs setup"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:156
+msgid "LearnDash site toolkit"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:160
+msgid "by"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:164
+msgid "Useful LearnDash controls, organized in one calm workspace."
+msgstr ""
+
+#. translators: %s: Vital Addons version.
+#: src/Admin/ControlsPage.php:170
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:177
+msgid "Plugin status"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:179
+#: src/Admin/ControlsPage.php:185
+#: src/Bootstrap.php:163
+msgid "Modules"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:180
+#: src/Modules/Quiz/CertificateControls.php:605
+msgid "LearnDash"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:184
+msgid "Vital Addons sections"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:185
+msgid "Free Modules"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:198
+msgid "Design"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:218
+msgid "Filter modules"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:220
+msgid "Search modules"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:222
+msgid "Search modules…"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:225
+msgid "Filter modules by category"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:227
+msgid "All categories"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:228
+#: src/Modules/Quiz/CertificateControls.php:600
+#: assets/bulk-access.js:71
+msgid "Course"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:229
+msgid "Navigation"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:230
+msgid "Learner"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:231
+#: src/Compatibility/CompatibilityEvaluator.php:1041
+#: src/Compatibility/CompatibilityEvaluator.php:1057
+#: src/Compatibility/CompatibilityEvaluator.php:1082
+#: src/Compatibility/CompatibilityEvaluator.php:1102
+msgid "WordPress"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:243
+msgid "No modules match those filters."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:249
+msgid "Changes apply only after saving."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:252
+#: src/Admin/DesignPage.php:120
+msgid "Undo changes"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:253
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:286
+msgid "Progress Reset"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:287
+msgid "LD Dashboard Pro"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:288
+msgid "LearnDash AI Copilot"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:291
+msgid "Vital Addons resources"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:293
+msgid "Help"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:295
+msgid "Using Vital Addons"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:296
+msgid "Enable a module, open Settings when available, then use Save changes. Details gives a short explanation without leaving this screen."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:298
+msgid "Open LearnDash Help"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:301
+msgid "Data on uninstall"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:311
+msgid "Delete Vital Addons settings and module metadata when the plugin is deleted."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:313
+msgid "Off by default. User-authored blocks, menu items, and third-party form configurations are retained."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:318
+msgid "Other Plugins"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:326
+msgid "Manage plugins"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:348
+msgid "Conflict"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:348
+msgid "Needs plugin"
+msgstr ""
+
+#. translators: %s is a Vital Addons module title.
+#: src/Admin/ControlsPage.php:377
+#, php-format
+msgid "Enable %s"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:427
+#: src/Admin/ControlsPage.php:567
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:437
+msgid "Details"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:450
+msgid "Module details"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:454
+msgid "Close module details"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:460
+msgid "Category"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:464
+msgid "Default state"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:465
+msgid "Disabled"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:470
+#: src/Admin/ControlsPage.php:501
+msgid "Close"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:486
+msgid "Module settings"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:490
+msgid "Close settings without applying changes"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:496
+msgid "Bulk actions are immediate. Closing this window does not undo them. Your saved operation remains available here."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:496
+msgid "Apply keeps these edits in the page. Use Save changes to store all module changes."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:499
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:501
+msgid "Apply settings"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:528
+msgid "Shared Course Steps is on, so step choices stay hidden because menu items cannot retain a course context. Existing lesson, topic, or quiz menu items are not removed automatically; review them before use."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:530
+msgid "Vital Addons cannot verify Shared Course Steps, so step choices stay hidden. Existing menu items and REST-backed link search are unchanged."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:532
+msgid "Shared Course Steps is off. Checked types appear in Classic Menus, Customizer, and Navigation Link choices. Existing menu items and REST-backed link search remain unchanged."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:557
+msgid "No additional configuration is needed. Enable the module and save your changes."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:558
+msgid "Settings are unavailable for this module. Review Details for its requirements."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:644
+msgid "Saved — leave blank to keep"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:657
+msgid "Remove the saved key"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:667
+#: src/Modules/WordPress/FrontEndLogin.php:165
+#: src/Support/FrontendAppearance.php:143
+msgid "None"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:736
+msgid "LearnDash Focus Mode is enabled. These controls apply only while LearnDash renders its Focus Mode template."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:738
+msgid "LearnDash Focus Mode is currently disabled. Enable it in LearnDash Design settings before expecting these controls on lessons, topics, quizzes, or assignments."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:739
+msgid "Vital Addons could not verify the LearnDash Focus Mode setting. Confirm it is enabled in LearnDash Design settings before testing this module."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:743
+msgid "Review LearnDash Design settings"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:751
+msgid "LearnDash quiz comment support is enabled. Each quiz must also have an open comment status; Vital Addons then removes only Focus Mode’s additional quiz-comment restriction."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:753
+msgid "LearnDash quiz comment support is currently disabled. Enable Comments under Quiz Custom Post Type Options and keep each intended quiz’s comment status open. Vital Addons does not rewrite quiz settings."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:754
+msgid "Vital Addons could not verify LearnDash quiz comment support. Enable Comments under Quiz Custom Post Type Options and keep each intended quiz’s comment status open before using this control."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:766
+msgid "Review Quiz Custom Post Type Options"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:785
+msgid "Uncanny Toolkit Pro currently owns Gravity Forms completion. Disable its Gravity Forms autocomplete module before using Vital Addons for this provider."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:786
+msgid "Requires Gravity Forms 2.5 or newer. Open the form’s Settings screen and enable Complete LearnDash step in the Vital Addons section."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:792
+msgid "Edit the classic Form widget and add Complete LearnDash Step under Actions After Submit. Atomic Forms are not supported yet."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:798
+msgid "Edit the contact form, open the Vital Addons for LearnDash tab, and enable LearnDash completion."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:802
+msgid "Enable the module here, then opt in only the individual forms that should complete their containing lesson or topic."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:807
+#: assets/bulk-access.js:15
+msgid "Ready"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:809
+msgid "Owned by another module"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:811
+msgid "Needs update"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:812
+msgid "Not ready"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:812
+msgid "Not detected"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:825
+msgid "Only accepted, validated submissions by logged-in learners with current course access can change progress. Validation failures, spam, invalid context, and already-complete retries do nothing. Gravity Forms and Elementor acceptance is not proof of email delivery. Contact Form 7 waits for its mail-sent lifecycle. An intentional skip-mail submission may complete because Contact Form 7 treats it as accepted; Demo Mode never writes learner progress."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:841
+msgid "A CAPTCHA rendering and server-verification adapter is active. Test login, forgot-password, and reset-password forms after saving these credentials."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:842
+msgid "Credentials alone do not enable CAPTCHA protection. Without a compatible rendering and server-verification adapter, authentication fails closed. Choose None until an adapter is active."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:856
+msgid "Verification adapter required."
+msgstr ""
+
+#. translators: %s: detected WP 2FA version.
+#: src/Admin/ControlsPage.php:883
+#, php-format
+msgid "WP 2FA %s is active. Vital Addons delegates the second-factor challenge to its native full-page flow and disables AJAX automatically."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:886
+msgid "WP 2FA is active. Vital Addons delegates the second-factor challenge to its native full-page flow and disables AJAX automatically."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:889
+msgid "WP 2FA is detected, but its native login integration is not ready. Keep Vital Addons login redirects disabled until WP 2FA loads correctly."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:891
+msgid "Review plugins"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:894
+msgid "WP 2FA is installed but inactive. Activate and configure it to use two-factor protection on the Vital Addons login form."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:896
+msgid "Review installed plugins"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:898
+msgid "WP 2FA is optional and is not installed. Vital Addons continues with normal WordPress password authentication."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:900
+msgid "Find WP 2FA"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:905
+msgid "Two-factor authentication"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:906
+msgid "Optional"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:910
+msgid "Supported integration: WP 2FA Native verification. REST verification and passkey sign-in are not currently supported on Vital Addons’s custom form."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:940
+msgid "No taxonomy is set to Enable public archives. Native and disabled modes do not require route compatibility setup."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:941
+msgid "Every selected LearnDash taxonomy is registered, and no duplicate taxonomy or post-type permalink base was detected. Vital Addons leaves third-party route order unchanged."
+msgstr ""
+
+#. translators: %d is the number of taxonomy route compatibility issues.
+#: src/Admin/ControlsPage.php:955
+#, php-format
+msgid "%d route issues detected"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:961
+msgid "Review exact conflicts"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:964
+msgid "The selected public archive modes below cannot all produce reliable routes in the current WordPress registration."
+msgstr ""
+
+#. translators: %s is a LearnDash taxonomy key.
+#: src/Admin/ControlsPage.php:974
+#, php-format
+msgid "LearnDash is not registering %s. Enable its native category or tag setting in LearnDash first."
+msgstr ""
+
+#. translators: %s is a LearnDash taxonomy key.
+#: src/Admin/ControlsPage.php:984
+#, php-format
+msgid "%s has no usable permalink base. Save a unique LearnDash taxonomy base first."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:996
+msgid "taxonomy"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:997
+msgid "post type"
+msgstr ""
+
+#. translators: 1: permalink base, 2: conflicting registered taxonomies or post types.
+#: src/Admin/ControlsPage.php:1004
+#, php-format
+msgid "%1$s is also claimed by %2$s."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1015
+msgid "Give each affected route a unique base. Vital Addons will not reorder or take over another plugin’s rewrite rules."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1016
+msgid "Review permalink bases"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1035
+msgid "Remove the password from the selected Login page or choose a different public page. Logged-out learners cannot use a password-protected login page."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1038
+msgid "Choose a public, published WordPress page for the Login page setting."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1047
+msgid "Enable LearnDash Focus Mode and Quiz comments support before using the selected controls."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1051
+msgid "Enable LearnDash Focus Mode before using these controls."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1052
+msgid "Enable LearnDash Quiz comments support before using the quiz-comments control."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1063
+msgid "Vital Addons cannot verify the Shared Course Steps state, so type-specific step choices remain hidden for safety."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1064
+msgid "Disable LearnDash Shared Course Steps to use this module safely, then review any existing step menu items."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1067
+msgid "Finish setup before using this module."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1231
+msgid "Unavailable"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1243
+msgid "Vital Addons design saved."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1247
+msgid "The design changed in another tab. Reload this page before saving again."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1251
+msgid "Vital Addons settings saved."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1255
+msgid "Sample content login protection is now active."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1257
+msgid "If this site uses full-page caching or a CDN, purge it now before relying on this protection. Vital Addons cannot invalidate or verify every external cache; pages cached before this save may still expose sample content to logged-out visitors."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1263
+msgid "Not-Enrolled Redirect is now active."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1265
+msgid "If this site uses full-page caching or a CDN, purge cached LearnDash course pages now. Vital Addons cannot invalidate or verify every external cache; a response cached before this save may bypass a retained per-course redirect."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1271
+msgid "New course-access protections are now active."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1273
+msgid "If this site uses full-page caching or a CDN, purge cached LearnDash course and sample-content pages now. Vital Addons cannot invalidate or verify every external cache; responses cached before this save may bypass the new protections."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1279
+msgid "Personalized Resume Learning output is now active."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1281
+msgid "If this site uses full-page caching or a CDN, purge pages containing the Resume Learning shortcode, block, widget, or page-builder content now. Fresh Vital Addons responses are private and non-cacheable, but Vital Addons cannot invalidate or verify every external cache; personalized pages cached before this save may still be served."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1287
+msgid "New personalized and course-access boundaries are now active."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1289
+msgid "If this site uses full-page caching or a CDN, purge cached LearnDash, sample-content, and Resume Learning pages now. Fresh protected responses use private cache controls, but Vital Addons cannot invalidate or verify every external cache; responses cached before this save may bypass the new boundaries."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1293
+msgid "The settings changed in another tab. Reload this page before saving again."
+msgstr ""
+
+#: src/Admin/DesignCustomizer.php:65
+msgid "LMS Crafter Vital Addons"
+msgstr ""
+
+#. translators: %d: number of unsaved design settings.
+#: src/Admin/DesignPage.php:41
+#, php-format
+msgid "%d unsaved design changes"
+msgstr ""
+
+#. translators: %s: design control label, such as Accent color.
+#. translators: %s is the label of a color setting.
+#: src/Admin/DesignPage.php:43
+#: src/Support/FrontendAppearance.php:320
+#, php-format
+msgid "%s needed a contrast-safe fallback in the preview and on the frontend."
+msgstr ""
+
+#: src/Admin/DesignPage.php:51
+#: src/Admin/DesignPage.php:119
+msgid "No unsaved design changes"
+msgstr ""
+
+#: src/Admin/DesignPage.php:52
+msgid "1 unsaved design change"
+msgstr ""
+
+#: src/Admin/DesignPage.php:62
+msgid "Learner-facing design system"
+msgstr ""
+
+#: src/Admin/DesignPage.php:63
+msgid "One visual system for every Vital Addons component"
+msgstr ""
+
+#: src/Admin/DesignPage.php:64
+msgid "Module popups control behaviour and content. These global settings control presentation everywhere Vital Addons owns the frontend markup."
+msgstr ""
+
+#: src/Admin/DesignPage.php:68
+msgid "Open in Customizer"
+msgstr ""
+
+#: src/Admin/DesignPage.php:70
+msgid "Restore all defaults"
+msgstr ""
+
+#: src/Admin/DesignPage.php:78
+msgid "Reset section"
+msgstr ""
+
+#: src/Admin/DesignPage.php:88
+msgid "Responsive design preview"
+msgstr ""
+
+#: src/Admin/DesignPage.php:90
+msgid "Preview"
+msgstr ""
+
+#: src/Admin/DesignPage.php:91
+msgid "Preview width"
+msgstr ""
+
+#: src/Admin/DesignPage.php:92
+msgid "Desktop"
+msgstr ""
+
+#: src/Admin/DesignPage.php:93
+msgid "Tablet"
+msgstr ""
+
+#: src/Admin/DesignPage.php:94
+msgid "Mobile"
+msgstr ""
+
+#: src/Admin/DesignPage.php:104
+msgid "Course complete"
+msgstr ""
+
+#: src/Admin/DesignPage.php:105
+msgid "Excellent work. Your learner-facing Vital Addons components now share this visual system."
+msgstr ""
+
+#: src/Admin/DesignPage.php:106
+msgid "Continue learning"
+msgstr ""
+
+#: src/Admin/DesignPage.php:119
+msgid "Changes apply to learner-facing Vital Addons components after saving."
+msgstr ""
+
+#: src/Admin/DesignPage.php:120
+msgid "Save design"
+msgstr ""
+
+#: src/Admin/DesignSaveHandler.php:30
+msgid "You are not allowed to change Vital Addons design settings."
+msgstr ""
+
+#: src/Admin/SaveHandler.php:39
+msgid "You are not allowed to manage Vital Addons."
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:36
+#: src/Auth/ManualUserVerification.php:117
+#: src/Modules/WordPress/FrontEndLogin.php:148
+#: src/Modules/WordPress/FrontEndLogin.php:544
+#: src/Modules/WordPress/FrontEndLogin.php:1212
+msgid "Your account is not yet verified."
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:38
+#: src/Modules/WordPress/FrontEndLogin.php:130
+msgid "%Site Name% - Account Verified"
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:41
+msgid "Your account has been approved."
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:126
+#: src/Auth/ManualUserVerification.php:143
+#: src/Privacy/PrivacyIntegration.php:100
+msgid "Verified"
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:142
+#: src/Privacy/PrivacyIntegration.php:100
+msgid "Not verified"
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:155
+msgid "Vital Addons account verification"
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:158
+msgid "Verification status"
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:161
+msgid "Allow this user to sign in"
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:162
+msgid "Clearing this checkbox blocks password-based sign-in. Administrators always bypass this check."
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:190
+msgid "Verify"
+msgstr ""
+
+#: src/Auth/ManualUserVerification.php:191
+msgid "Unverify"
+msgstr ""
+
+#: src/Auth/PasswordResetMailer.php:55
+#: src/Modules/WordPress/FrontEndLogin.php:188
+msgid "Password Reset"
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:811
+msgid "PowerPack’s overlapping module is active. Disable that PowerPack module before enabling this Vital Addons control; other modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:820
+msgid "This module is unavailable in this installation."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:828
+msgid "PowerPack’s Auto Complete Course Lessons and Topics module is active. Disable that module before enabling Vital Addons Autocomplete on Visit so only one plugin can write lesson or topic completion during a visit. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:836
+msgid "Uncanny Toolkit Pro’s Autocomplete Lessons & Topics module is active. Disable that module before enabling Vital Addons Autocomplete on Visit so only one plugin owns visit-time progress and Mark Complete output. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:844
+msgid "Uncanny Toolkit Pro’s quiz-grading autocomplete module is active. Disable that module before enabling Vital Addons Autocomplete After Quiz Grading so only one plugin owns post-grading progress. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:852
+msgid "Uncanny Toolkit Pro’s quiz-results autocomplete module is active. Disable that module before enabling Vital Addons Autocomplete After Quiz Pass so only one plugin owns finalized quiz-result progression. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:860
+msgid "Uncanny Toolkit’s Disable Emails module is active. Disable that module before enabling Vital Addons Email Sandbox so one product owns mail suppression, recovery exceptions, timers, and administrator delivery status. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:874
+msgid "Uncanny Toolkit Pro’s Gravity Forms autocomplete module is already active, and no other supported Vital Addons form provider is ready. Disable that Uncanny module to use Vital Addons’s Gravity Forms adapter, or activate Elementor Pro Forms or Contact Form 7. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:882
+msgid "PowerPack’s Remove Price Section module is active. Disable that module before enabling Vital Addons Hide Course Price because PowerPack’s global front-end and wp-admin CSS would bypass Vital Addons’s queried-course isolation. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:890
+msgid "PowerPack’s Unlimited Quiz Attempts module is active. Disable that module before enabling Vital Addons Admin Quiz Testing because PowerPack authorizes the current viewer instead of LearnDash’s evaluated user, defeating learner-attempt isolation. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:898
+msgid "Uncanny Toolkit’s Front End Login module is active. Disable that module before enabling Vital Addons Front End Login so only one plugin owns login, password-reset, and wp-login.php redirects. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:906
+msgid "Uncanny Toolkit’s Menu Item Visibility module is active. Disable that module before enabling Vital Addons Menu Item Visibility so only one plugin filters the site header and navigation tree. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:914
+msgid "Uncanny Toolkit’s Log In/Log Out Links module is active. Disable that module before enabling Vital Addons Log In/Log Out Menu Links so only one plugin resolves authentication placeholders in the site header and navigation. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:922
+msgid "Login Logout Menu & Redirect is active. Disable that dedicated LMS Crafter plugin before enabling Vital Addons Login/Logout Redirects so only one product owns authentication destinations. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:930
+msgid "Uncanny Toolkit’s Log In/Log Out Redirects module is active. Disable that module before enabling Vital Addons Login/Logout Redirects so only one plugin owns authentication destinations. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:938
+msgid "Uncanny Toolkit’s Not Enrolled Redirect module is active. Disable that module before enabling Vital Addons Not-Enrolled Redirect so only one plugin owns course-entry redirects and per-course destinations. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:946
+msgid "PowerPack has one or more overlapping Focus Mode modules active. Disable its Welcome Message, Lesson Section, Comments on Quiz, and Focus Mode Reply Title modules before enabling Vital Addons Focus Mode so only one plugin owns these hooks. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:954
+msgid "PowerPack has one or more overlapping course-progression modules active. Disable its two Next Step Link modules, Lesson Quiz redirect, and Course Progression module before enabling Vital Addons Next-Step Controls so only one plugin owns navigation and progression. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:962
+msgid "Uncanny Toolkit’s Quiz Completion Advances to Next Step module is active. Disable that module before enabling Vital Addons Next-Step Controls so only one plugin owns quiz-completion navigation. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:970
+msgid "PowerPack’s Quiz Continue Button module is active. Disable that module before enabling Vital Addons Continue After Failed Quiz so failed results keep truthful styling and browser events. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:978
+msgid "PowerPack has an overlapping Assignment Comments or Assignment/Essay Dashboard module active. Disable both PowerPack comment modules before enabling Vital Addons Assignment & Essay Comments so only one plugin owns comment availability and Dashboard filtering. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:986
+msgid "Uncanny Toolkit or PowerPack has an overlapping profile module active. Disable Uncanny’s Groups in User Profiles and PowerPack’s Hide Course Points and Elements modules before enabling FeaturePack Profile Controls so each profile section has one owner. Other Vital Addons modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:996
+msgid "The supported LearnDash ProPanel reporting email API is not loaded. Other modules remain available. A different ProPanel email transport needs a separate adapter."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1003
+msgid "LearnDash is required for this module. Install and activate LearnDash; WordPress-only modules remain available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1011
+msgid "This module requires Gravity Forms, Elementor Pro Forms, or Contact Form 7. Install and activate at least one supported form builder; other Vital Addons modules remain available."
+msgstr ""
+
+#. translators: %s: unknown dependency identifier.
+#: src/Compatibility/CompatibilityEvaluator.php:1021
+#, php-format
+msgid "This module declares an unknown dependency (%s) and remains unavailable until that integration is registered."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1048
+msgid "The active WordPress version could not be determined."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1049
+msgid "Check the WordPress version in Tools → Site Health before enabling modules."
+msgstr ""
+
+#. translators: 1: Detected WordPress version, 2: Minimum supported WordPress version.
+#: src/Compatibility/CompatibilityEvaluator.php:1066
+#, php-format
+msgid "WordPress %1$s is below Vital Addons’s declared minimum of %2$s."
+msgstr ""
+
+#. translators: %s: Minimum supported WordPress version.
+#: src/Compatibility/CompatibilityEvaluator.php:1072
+#, php-format
+msgid "Update WordPress to %s or later before enabling Vital Addons."
+msgstr ""
+
+#. translators: %s: Detected WordPress version.
+#: src/Compatibility/CompatibilityEvaluator.php:1091
+#, php-format
+msgid "WordPress %s matches the verified compatibility version."
+msgstr ""
+
+#. translators: 1: Detected WordPress version, 2: Locally tested WordPress version line.
+#: src/Compatibility/CompatibilityEvaluator.php:1111
+#, php-format
+msgid "WordPress %1$s meets the minimum requirement. Compatibility was verified with WordPress %2$s."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1115
+msgid "Check your enabled modules on staging when using a different WordPress version."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1134
+msgid "The active PHP version could not be determined."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1135
+msgid "Check the PHP version in Tools → Site Health or ask your hosting provider."
+msgstr ""
+
+#. translators: 1: Detected PHP version, 2: Minimum supported PHP version.
+#: src/Compatibility/CompatibilityEvaluator.php:1152
+#, php-format
+msgid "PHP %1$s is below Vital Addons’s declared minimum of %2$s."
+msgstr ""
+
+#. translators: %s: Minimum supported PHP version.
+#: src/Compatibility/CompatibilityEvaluator.php:1158
+#, php-format
+msgid "Update PHP to %s or later before enabling Vital Addons."
+msgstr ""
+
+#. translators: 1: Detected PHP version, 2: Detected LearnDash version.
+#: src/Compatibility/CompatibilityEvaluator.php:1182
+#, php-format
+msgid "LearnDash %2$s can show deprecation notices when WordPress loads on PHP %1$s."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1186
+msgid "Use PHP 8.1 or 8.2 with this LearnDash release, or update LearnDash to a version compatible with your PHP version."
+msgstr ""
+
+#. translators: %s: Detected PHP version.
+#: src/Compatibility/CompatibilityEvaluator.php:1203
+#, php-format
+msgid "PHP %s has passed Vital Addons’s core compatibility checks."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1206
+msgid "Also confirm that your LearnDash, theme and other plugins support this PHP version."
+msgstr ""
+
+#. translators: %s: Detected PHP version.
+#: src/Compatibility/CompatibilityEvaluator.php:1223
+#, php-format
+msgid "PHP %s meets the minimum requirement; compatibility with this version has not been verified."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1226
+msgid "Check your enabled modules on staging before using this PHP version for learners."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1243
+msgid "LearnDash is not active. LearnDash-dependent modules are unavailable; WordPress utilities remain usable."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1244
+msgid "Install and activate LearnDash to use course, navigation, quiz, profile, and certificate modules."
+msgstr ""
+
+#. translators: %s: Detected LearnDash version.
+#: src/Compatibility/CompatibilityEvaluator.php:1262
+#, php-format
+msgid "LearnDash %s matches the verified compatibility version."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1280
+msgid "LearnDash is active, but its version could not be determined."
+msgstr ""
+
+#. translators: 1: Detected LearnDash version, 2: Locally tested LearnDash version.
+#: src/Compatibility/CompatibilityEvaluator.php:1283
+#, php-format
+msgid "LearnDash %1$s is active. Compatibility was verified with LearnDash %2$s."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1287
+msgid "Check your enabled modules on staging when using a different LearnDash version."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1304
+msgid "Gravity Forms is not active. Its Autocomplete After Form Submission adapter is unavailable."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1305
+msgid "Install Gravity Forms only if that adapter is required; Elementor Pro Forms or Contact Form 7 can satisfy the module dependency instead."
+msgstr ""
+
+#. translators: %s: Detected Gravity Forms version.
+#: src/Compatibility/CompatibilityEvaluator.php:1325
+#, php-format
+msgid "Gravity Forms %s is detected, but Vital Addons requires 2.5 or newer for its native per-form settings."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1328
+msgid "Gravity Forms is detected, but its version could not be verified. The form-completion adapter remains unavailable."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1329
+msgid "Update Gravity Forms or verify that version 2.5 or newer is fully loaded."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1344
+msgid "Uncanny Toolkit Pro’s Gravity Forms autocomplete module already owns per-form completion and the accepted-submission progress hook."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1345
+msgid "Disable Uncanny’s Gravity Forms autocomplete module to use Vital Addons’s Gravity Forms adapter. Elementor Pro Forms and Contact Form 7 remain independently available."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1360
+msgid "Gravity Forms is available, but its version could not be determined. Live form compatibility is unverified."
+msgstr ""
+
+#. translators: %s: Detected Gravity Forms version.
+#: src/Compatibility/CompatibilityEvaluator.php:1363
+#, php-format
+msgid "Gravity Forms %s is available. Live form compatibility is unverified."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1366
+msgid "Confirm that a successful submission completes the intended lesson or topic on staging before enabling this for learners."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1383
+msgid "Elementor Pro Forms is not active. Its Autocomplete After Form Submission adapter is unavailable."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1384
+msgid "The free Elementor plugin does not include Forms. Install Elementor Pro only if this adapter is required."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1400
+msgid "Elementor Pro is detected, but the classic Forms action APIs required by Vital Addons are not fully loaded."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1401
+msgid "Confirm the classic Pro Form widget is available. Elementor Atomic Forms are not supported."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1416
+msgid "Elementor Pro classic Forms is available, but its version could not be determined. Compatibility with this installation is unverified."
+msgstr ""
+
+#. translators: %s: Detected Elementor Pro version.
+#: src/Compatibility/CompatibilityEvaluator.php:1419
+#, php-format
+msgid "Elementor Pro %s classic Forms is available. Compatibility with this exact version and form configuration is unverified."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1422
+msgid "Check your selected forms and their submission actions on staging, including validation failures and forms in popups or templates."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1439
+msgid "Contact Form 7 is not active. Its Autocomplete After Form Submission adapter is unavailable."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1440
+msgid "Install Contact Form 7 only if that adapter is required; another supported form builder can satisfy the module dependency."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1456
+msgid "Contact Form 7 is detected, but one or more submission, form-setting, or REST identity APIs required by Vital Addons are unavailable."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1457
+msgid "Update Contact Form 7 and confirm its form and submission APIs load before enabling this adapter."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1472
+msgid "Contact Form 7 is available, but its version could not be determined. Compatibility with this installation is unverified."
+msgstr ""
+
+#. translators: %s: Detected Contact Form 7 version.
+#: src/Compatibility/CompatibilityEvaluator.php:1475
+#, php-format
+msgid "Contact Form 7 %s is available. Compatibility with this exact version and form configuration is unverified."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1478
+msgid "Check successful submissions, validation failures and email delivery on your selected forms before enabling completion for learners."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1495
+msgid "WP 2FA is not active. Front End Login continues without a second-factor integration."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1496
+msgid "Install and configure WP 2FA if you need its supported Native two-factor login flow."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1512
+msgid "WP 2FA is detected, but its login integration class is unavailable."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1513
+msgid "Confirm WP 2FA loads correctly before using it with Front End Login."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1528
+msgid "WP 2FA’s login integration is available, but its version could not be determined. Compatibility with this installation is unverified."
+msgstr ""
+
+#. translators: %s: Detected WP 2FA version.
+#: src/Compatibility/CompatibilityEvaluator.php:1531
+#, php-format
+msgid "WP 2FA %s is active. Compatibility with this exact version and security policy is unverified."
+msgstr ""
+
+#: src/Compatibility/CompatibilityEvaluator.php:1534
+msgid "Check login, recovery codes and login destinations with your WP 2FA policy before enabling this for learners."
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:202
+msgid "Review the taxonomy archive settings before use."
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:206
+msgid "1 archive route needs attention. Open Settings for the exact fix."
+msgstr ""
+
+#. translators: %d is the number of taxonomy archive route issues.
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:211
+#, php-format
+msgid "%d archive routes need attention. Open Settings for exact fixes."
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:225
+#: src/Modules/Registry.php:407
+msgid "Course category archives"
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:229
+#: src/Modules/Registry.php:419
+msgid "Course tag archives"
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:233
+#: src/Modules/Registry.php:431
+msgid "Lesson category archives"
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:237
+#: src/Modules/Registry.php:443
+msgid "Lesson tag archives"
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:241
+#: src/Modules/Registry.php:455
+msgid "Topic category archives"
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:245
+#: src/Modules/Registry.php:467
+msgid "Topic tag archives"
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:249
+#: src/Modules/Registry.php:479
+msgid "Quiz category archives"
+msgstr ""
+
+#: src/Compatibility/CourseTaxonomyArchiveDiagnostics.php:253
+#: src/Modules/Registry.php:491
+msgid "Quiz tag archives"
+msgstr ""
+
+#: src/Modules/Course/AccessModeRestrictions.php:33
+msgid "Allow non-administrator course editors to select this access mode. Administrators and trusted background integrations retain control."
+msgstr ""
+
+#: src/Modules/Course/AccessModeRestrictions.php:43
+msgid "Open"
+msgstr ""
+
+#: src/Modules/Course/AccessModeRestrictions.php:44
+msgid "Free (registration required)"
+msgstr ""
+
+#: src/Modules/Course/AccessModeRestrictions.php:45
+msgid "Buy Now"
+msgstr ""
+
+#: src/Modules/Course/AccessModeRestrictions.php:46
+msgid "Recurring"
+msgstr ""
+
+#: src/Modules/Course/AccessModeRestrictions.php:47
+msgid "Closed"
+msgstr ""
+
+#: src/Modules/Course/AccessModeRestrictions.php:94
+msgid "Vital Addons limits available access modes. An existing restricted mode can be retained, but cannot be newly selected. Ask an administrator to change the policy."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:86
+msgid "Permission or security check failed. Refresh the page."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:108
+msgid "Administrator access is required."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:114
+msgid "Enable and save Bulk Course Access first, and resolve any dependency conflicts."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:120
+msgid "Another bulk request is running. Try again shortly."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:140
+msgid "Review or roll back your previous operation, then explicitly clear its history before creating another preview."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:144
+msgid "Enter between 1 and 100 course IDs, separated by commas."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:154
+msgid "Every selected ID must be an editable published Open course with consistent settings. No courses were changed."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:163
+msgid "Could not save the preview. Nothing was changed."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:168
+msgid "This preview is stale or belongs to another session. Reload the operation."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:171
+msgid "Explicit confirmation is required."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:179
+msgid "Unknown operation."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:182
+msgid "This tool requires InnoDB post and user metadata tables for atomic changes and rollback."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:311
+msgid "The LearnDash settings API is unavailable."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:316
+msgid "Could not start a safe database transaction."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:383
+msgid "A write could not be verified. This batch item was rolled back. Reload the journal before continuing."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:416
+msgid "Enable and save this module first. This tool changes selected Open courses to Closed, which can remove public access. Each request processes at most 10 courses. Preview does not change courses. Bulk actions are immediate: the page’s Undo button does not reverse them. Use Roll back here instead."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:417
+msgid "Course IDs"
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:417
+msgid "Choose 1–100 published Open courses. Find IDs in the course editor URL. No automatic all-course selection."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:418
+msgid "Preview changes"
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:418
+msgid "Load saved operation"
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:420
+msgid "Operation results"
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:421
+msgid "I have reviewed the courses and confirm the action selected below."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:422
+msgid "Apply next batch"
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:422
+msgid "Roll back next batch"
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:423
+msgid "Rollback restores only this operation’s access-mode changes and skips courses whose access settings changed afterwards. Other course settings are preserved. Purge page caches after applying or rolling back."
+msgstr ""
+
+#: src/Modules/Course/BulkCourseAccess.php:424
+msgid "Clear history and lose rollback"
+msgstr ""
+
+#: src/Modules/Course/CompletedStepAccess.php:35
+msgid "Courses allowed for review"
+msgstr ""
+
+#: src/Modules/Course/CompletedStepAccess.php:36
+msgid "Comma-separated course IDs (up to 100). Blank allows none. Applies to native expiries observed after enabling this module; historical expiry or removed enrollment is not sufficient. Keep LearnDash’s “delete progress on expiry” off for these courses."
+msgstr ""
+
+#: src/Modules/Course/NotEnrolledRedirect.php:160
+msgid "Vital Addons Redirect"
+msgstr ""
+
+#: src/Modules/Course/NotEnrolledRedirect.php:195
+msgid "Vital Addons: Not-enrolled destination"
+msgstr ""
+
+#: src/Modules/Course/NotEnrolledRedirect.php:197
+msgid "Same-site full URL or root-relative path. Leave blank to keep LearnDash’s native course page. Purge any cached course page after changing this value."
+msgstr ""
+
+#: src/Modules/Course/NotEnrolledRedirect.php:218
+msgid "Not-enrolled destination"
+msgstr ""
+
+#: src/Modules/Course/NotEnrolledRedirect.php:228
+msgid "Same-site full URL or path. Visitors stay on this course when the field is blank or LearnDash grants access. Purge any cached course page after changing this value."
+msgstr ""
+
+#: src/Modules/Course/PrerequisiteMessageCta.php:218
+msgid "Vital Addons Prerequisite CTA"
+msgstr ""
+
+#: src/Modules/Course/PrerequisiteMessageCta.php:243
+msgid "CTA destination"
+msgstr ""
+
+#: src/Modules/Course/PrerequisiteMessageCta.php:256
+msgid "Same-site full URL or path. Leave blank to hide the custom CTA for this course."
+msgstr ""
+
+#: src/Modules/Course/PrerequisiteMessageCta.php:502
+msgid "Complete any one:"
+msgstr ""
+
+#: src/Modules/Course/PrerequisiteMessageCta.php:504
+msgid "Required course:"
+msgstr ""
+
+#: src/Modules/Course/PrerequisiteMessageCta.php:506
+msgid "Required courses:"
+msgstr ""
+
+#: src/Modules/Course/SampleLessonControls.php:707
+msgid "Login required"
+msgstr ""
+
+#: src/Modules/Course/SampleLessonControls.php:780
+msgid "Log in to continue this quiz."
+msgstr ""
+
+#: src/Modules/Course/SampleLessonControls.php:1068
+msgid "Log in to view this sample content."
+msgstr ""
+
+#: src/Modules/Course/SampleLessonControls.php:1072
+msgid "Log in"
+msgstr ""
+
+#: src/Modules/Course/SampleLessonControls.php:1239
+msgid "Log in to view sample content"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:162
+msgid "Complete LearnDash step"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:165
+msgid "Use a successful submission of this form to complete the lesson or topic where the form is displayed."
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:168
+msgid "Complete the current lesson or topic after submission"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:398
+msgid "LearnDash completion"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:408
+msgid "Complete the current LearnDash lesson or topic after this form is sent successfully"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:410
+msgid "The learner must be logged in and have access to the current course. Validation errors, spam, and failed mail do not complete progress."
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteOnVisit.php:222
+msgid "Vital Addons Autocomplete"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteOnVisit.php:245
+msgid "Completion on visit"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteOnVisit.php:252
+msgid "Use global setting — enabled"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteOnVisit.php:253
+msgid "Use global setting — disabled"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteOnVisit.php:257
+msgid "Always enable for this step"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteOnVisit.php:258
+msgid "Never enable for this step"
+msgstr ""
+
+#: src/Modules/Navigation/AutocompleteOnVisit.php:260
+msgid "LearnDash still enforces access, progression, quizzes, assignments, timers, videos, and external-step rules."
+msgstr ""
+
+#: src/Modules/Navigation/ElementorCompletionAction.php:29
+msgid "Complete LearnDash Step"
+msgstr ""
+
+#: src/Modules/Navigation/LearnDashBreadcrumbs.php:43
+#: src/Modules/Registry.php:674
+msgid "Dashboard"
+msgstr ""
+
+#: src/Modules/Navigation/LearnDashBreadcrumbs.php:176
+msgid "Course breadcrumb"
+msgstr ""
+
+#: src/Modules/Navigation/LearnDashBreadcrumbs.php:258
+msgid "Home"
+msgstr ""
+
+#: src/Modules/Navigation/ResumeLearning.php:54
+#: src/Modules/Registry.php:695
+msgid "Resume learning"
+msgstr ""
+
+#. translators: %s: LearnDash course or step title.
+#: src/Modules/Navigation/ResumeLearning.php:426
+#, php-format
+msgid "Resume learning: %s"
+msgstr ""
+
+#: src/Modules/Quiz/CertificateControls.php:48
+#: src/Modules/Registry.php:873
+#: src/Widgets/CertificateWidget.php:39
+#: src/Widgets/CertificateWidget.php:97
+#: src/Widgets/CertificateWidget.php:106
+msgid "Complete courses to earn certificates."
+msgstr ""
+
+#. translators: 1: LearnDash item type, 2: course, quiz, or group title.
+#: src/Modules/Quiz/CertificateControls.php:489
+#, php-format
+msgid "%1$s certificate for %2$s"
+msgstr ""
+
+#: src/Modules/Quiz/CertificateControls.php:494
+msgid "View certificate"
+msgstr ""
+
+#: src/Modules/Quiz/CertificateControls.php:601
+msgid "Quiz"
+msgstr ""
+
+#: src/Modules/Quiz/CertificateControls.php:602
+msgid "Group"
+msgstr ""
+
+#: src/Modules/Quiz/ProfileControls.php:164
+msgid "LearnDash Groups"
+msgstr ""
+
+#: src/Modules/Quiz/ProfileControls.php:177
+msgid "Group memberships"
+msgstr ""
+
+#: src/Modules/Quiz/ProfileControls.php:185
+msgid "(no title)"
+msgstr ""
+
+#: src/Modules/Registry.php:63
+msgid "Course appearance & administration"
+msgstr ""
+
+#: src/Modules/Registry.php:64
+msgid "Learning automation & navigation"
+msgstr ""
+
+#: src/Modules/Registry.php:65
+msgid "Quiz, certificates & profiles"
+msgstr ""
+
+#: src/Modules/Registry.php:66
+msgid "Login & WordPress utilities"
+msgstr ""
+
+#: src/Modules/Registry.php:71
+msgid "Completed-Step Access"
+msgstr ""
+
+#: src/Modules/Registry.php:72
+msgid "Let learners review completed lessons and topics after a witnessed course expiry."
+msgstr ""
+
+#: src/Modules/Registry.php:81
+msgid "Select course IDs explicitly. Only native expiries observed while this module and the selected-course rule are enabled create review permission. Historical progress alone never grants access. A logged-in learner may revisit a published completed lesson or topic in its exact course on a normal GET page, but cannot open unfinished steps or quiz attempts. LearnDash prerequisites and release rules still apply. Manual course-access changes and group membership changes revoke retained review permissions. Changing this module’s settings or deactivating Vital Addons invalidates existing review grants. Do not enable LearnDash’s delete-progress-on-expiry option for review courses. Enabling this module does not reenroll anyone or modify completion records."
+msgstr ""
+
+#: src/Modules/Registry.php:85
+msgid "Bulk Course Access"
+msgstr ""
+
+#: src/Modules/Registry.php:86
+msgid "Preview and convert selected Open courses to Closed, with safe rollback."
+msgstr ""
+
+#: src/Modules/Registry.php:94
+msgid "Enable and save, then open Settings. Enter up to 100 published Open course IDs, inspect the preview, confirm, and apply batches of 10. No courses change on activation, preview, or ordinary page visits. Each administrator retains one site-specific operation journal until explicitly cleared. Rollback restores the original access-mode values only when they still match this operation’s result; changed or deleted courses are skipped. InnoDB metadata tables are required. Bulk actions take effect immediately, independently of the page Save/Undo controls. Clearing history permanently removes this operation’s rollback capability. Purge external page caches after changes. Third-party code that rewrites course settings independently is outside Vital Addons’s transaction coordination."
+msgstr ""
+
+#: src/Modules/Registry.php:98
+msgid "Access Mode Restrictions"
+msgstr ""
+
+#: src/Modules/Registry.php:99
+msgid "Control which access modes non-administrator course editors may choose."
+msgstr ""
+
+#: src/Modules/Registry.php:107
+msgid "By default, non-administrator editors cannot newly choose Open. Choose the allowed modes in Settings. Existing courses are never converted by enabling the module; an existing restricted value remains visible so unrelated edits can retain it. WordPress metadata add/update/delete guards prevent disallowed changes through classic editing, REST and integrations acting as those editors. Administrators, super administrators and trusted background processes without a logged-in user retain control. This is a course-editor policy, not a restriction on trusted PHP code or direct database access. Rejected native saves may show the original value after reloading; other submitted course settings in the same rejected metadata record are not saved."
+msgstr ""
+
+#: src/Modules/Registry.php:111
+msgid "ProPanel Email Sender"
+msgstr ""
+
+#: src/Modules/Registry.php:112
+msgid "Set the sender and reply address for supported ProPanel learner emails."
+msgstr ""
+
+#: src/Modules/Registry.php:121
+msgid "Supports the ld_propanel_email_users_args hook exposed by LearnDash’s included reporting/ProPanel email implementation. Configure a valid From email, optional From name and optional Reply-To. Blank or invalid addresses preserve their native headers. Recipients, Bcc, content type, attachments and message content remain unchanged; other WordPress mail is untouched. This is not an SMTP service and does not authenticate your sending domain. SMTP plugins may override From. ProPanel versions using a different email transport are not supported. Email Sandbox still blocks delivery when enabled."
+msgstr ""
+
+#: src/Modules/Registry.php:125
+msgid "Autocomplete on Visit"
+msgstr ""
+
+#: src/Modules/Registry.php:126
+msgid "Complete an eligible lesson or topic when an enrolled learner visits it."
+msgstr ""
+
+#: src/Modules/Registry.php:133
+msgid "On a real front-end lesson or topic visit, Vital Addons asks LearnDash to complete that exact published course step for the current logged-in learner. LearnDash access, progression, quiz, assignment, timer, video, and external-step rules still apply. If LearnDash refuses completion, its native controls remain available. Use the Vital Addons panel on an individual lesson or topic to inherit, force-enable, or disable this behavior for that step. When PowerPack or Uncanny Toolkit Pro’s overlapping visit-time autocomplete module is active, Vital Addons reports a conflict and registers no competing progress or Mark Complete hooks."
+msgstr ""
+
+#: src/Modules/Registry.php:137
+msgid "Autocomplete lessons"
+msgstr ""
+
+#: src/Modules/Registry.php:138
+msgid "Use automatic completion by default on eligible lesson visits."
+msgstr ""
+
+#: src/Modules/Registry.php:143
+msgid "Autocomplete topics"
+msgstr ""
+
+#: src/Modules/Registry.php:144
+msgid "Use automatic completion by default on eligible topic visits."
+msgstr ""
+
+#: src/Modules/Registry.php:151
+msgid "Autocomplete After Quiz Grading"
+msgstr ""
+
+#: src/Modules/Registry.php:152
+msgid "Ensure a passing manually graded quiz leaves its parent lesson or topic complete."
+msgstr ""
+
+#: src/Modules/Registry.php:159
+msgid "LearnDash 5.1.9 already completes eligible parents in its standard essay-grading flow. Vital Addons adds a guarded consistency fallback for compatible grading paths that finish the stored attempt without completing its parent. It binds the exact learner, ProQuiz ID, attempt time, question and essay; requires every manual item to be graded and the recalculated result to pass; validates the published course graph, current access, and sibling quizzes; and exits without writing when LearnDash has already completed the parent. Repeat attempts and Shared Course Steps stay inside their own course context. If Uncanny Toolkit Pro’s overlapping quiz-grading module is active, Vital Addons reports a conflict and registers no second progress writer."
+msgstr ""
+
+#: src/Modules/Registry.php:164
+msgid "Autocomplete After Form Submission"
+msgstr ""
+
+#: src/Modules/Registry.php:165
+msgid "Complete the current lesson or topic after a supported form submission is accepted."
+msgstr ""
+
+#: src/Modules/Registry.php:172
+msgid "Supports Gravity Forms 2.5+, Elementor Pro’s classic Form widget, and Contact Form 7 through each builder’s native per-form controls. Elementor Atomic Forms are not supported yet. When an enabled form renders on a published lesson or topic in its exact course, Vital Addons adds signed learner, step, course, provider, and form context and hides that step’s Mark Complete button. Progress changes only after an accepted, validated submission by a logged-in learner with current course access; validation failures, spam, forged context, and already-complete retries do nothing. Gravity Forms and Elementor acceptance is not proof of email delivery. Contact Form 7 waits for its mail-sent state: intentional skip-mail submissions may be accepted, while Demo Mode is always rejected. If Uncanny Toolkit Pro owns Gravity Forms autocomplete, Vital Addons disables only its Gravity Forms adapter; ready Elementor or Contact Form 7 adapters remain available."
+msgstr ""
+
+#: src/Modules/Registry.php:177
+msgid "Autocomplete After Quiz Pass"
+msgstr ""
+
+#: src/Modules/Registry.php:178
+msgid "Ensure an eligible parent lesson or topic is complete when a learner passes its quiz."
+msgstr ""
+
+#: src/Modules/Registry.php:185
+msgid "Vital Addons runs after LearnDash stores a finalized passing quiz result and attempts native progression. LearnDash 5.1.9 already completes eligible parents in its standard quiz-results flow, so Vital Addons exits without writing on that verified path. If a compatible grading or result path leaves the parent incomplete, Vital Addons requires a real learner, published quiz and published parent in the exact published course structure, current access, canonical quiz completion, manual-grade finality, and every sibling quiz before using LearnDash’s non-forced completion API. If Uncanny Toolkit Pro’s overlapping quiz-results module is active, Vital Addons reports a conflict and registers no second progress writer."
+msgstr ""
+
+#: src/Modules/Registry.php:190
+msgid "Completion Message"
+msgstr ""
+
+#: src/Modules/Registry.php:191
+msgid "Show a safe, configurable message after a learner completes a course."
+msgstr ""
+
+#: src/Modules/Registry.php:198
+msgid "The message appears once after LearnDash’s course-status area only for the current learner on a published course with stored completed progress. Vital Addons reads progress without changing it. Safe post HTML is supported; scripts, unsafe URLs, and unsafe attributes are removed."
+msgstr ""
+
+#: src/Modules/Registry.php:202
+msgid "Completion message"
+msgstr ""
+
+#: src/Modules/Registry.php:203
+msgid "Basic formatting and links are allowed. Leave empty to preserve native LearnDash output."
+msgstr ""
+
+#: src/Modules/Registry.php:211
+msgid "Button Labels"
+msgstr ""
+
+#: src/Modules/Registry.php:212
+msgid "Rename closed-course, Stripe, and Course Grid actions without changing their layout."
+msgstr ""
+
+#: src/Modules/Registry.php:220
+msgid "This is a text-only utility. Each label is independent, while LearnDash, Course Grid, BuddyBoss, or the active theme continues to own the button and card design. Closed-course text changes only one unambiguous linked CTA for a course with a custom button URL while preserving its markup and destination. Stripe changes only the Stripe Connect gateway button; Course Grid changes only course-card CTAs. Blank fields and ambiguous third-party button markup preserve native output."
+msgstr ""
+
+#: src/Modules/Registry.php:224
+msgid "Closed-course CTA label"
+msgstr ""
+
+#: src/Modules/Registry.php:225
+msgid "Replaces the linked CTA text for closed courses that have a custom button URL."
+msgstr ""
+
+#: src/Modules/Registry.php:230
+msgid "Stripe button label"
+msgstr ""
+
+#: src/Modules/Registry.php:231
+msgid "Changes only LearnDash’s Stripe payment-gateway button."
+msgstr ""
+
+#: src/Modules/Registry.php:236
+msgid "Course Grid CTA label"
+msgstr ""
+
+#: src/Modules/Registry.php:237
+msgid "Changes CTA text on LearnDash Course Grid course cards; group cards are untouched."
+msgstr ""
+
+#: src/Modules/Registry.php:244
+msgid "Course Points Precision"
+msgstr ""
+
+#: src/Modules/Registry.php:245
+msgid "Show zero to four decimal places in native LearnDash course-point displays."
+msgstr ""
+
+#: src/Modules/Registry.php:252
+msgid "Select a visual precision from zero through four. Vital Addons formats supported native LearnDash displays without changing LearnDash calculations, access decisions, quiz results, or saved point values."
+msgstr ""
+
+#: src/Modules/Registry.php:256
+msgid "Decimal places"
+msgstr ""
+
+#: src/Modules/Registry.php:257
+msgid "Controls visible precision only; LearnDash data remains unchanged."
+msgstr ""
+
+#: src/Modules/Registry.php:263
+msgid "0 — whole numbers"
+msgstr ""
+
+#: src/Modules/Registry.php:264
+msgid "1 decimal place"
+msgstr ""
+
+#: src/Modules/Registry.php:265
+msgid "2 decimal places"
+msgstr ""
+
+#: src/Modules/Registry.php:266
+msgid "3 decimal places"
+msgstr ""
+
+#: src/Modules/Registry.php:267
+msgid "4 decimal places"
+msgstr ""
+
+#: src/Modules/Registry.php:274
+msgid "Classic Editor"
+msgstr ""
+
+#: src/Modules/Registry.php:275
+msgid "Choose which block-capable LearnDash content types should use the Classic Editor."
+msgstr ""
+
+#: src/Modules/Registry.php:283
+msgid "Select only the LearnDash authoring screens where you want WordPress’s Classic Editor. Unselected and unrelated post types keep their existing editor. Questions and certificates are omitted because current LearnDash already uses classic editing for them."
+msgstr ""
+
+#: src/Modules/Registry.php:285
+#: src/Modules/Registry.php:406
+#: src/Modules/Registry.php:418
+msgid "Courses"
+msgstr ""
+
+#: src/Modules/Registry.php:286
+#: src/Modules/Registry.php:374
+#: src/Modules/Registry.php:430
+#: src/Modules/Registry.php:442
+msgid "Lessons"
+msgstr ""
+
+#: src/Modules/Registry.php:287
+#: src/Modules/Registry.php:380
+#: src/Modules/Registry.php:454
+#: src/Modules/Registry.php:466
+msgid "Topics"
+msgstr ""
+
+#: src/Modules/Registry.php:288
+#: src/Modules/Registry.php:386
+#: src/Modules/Registry.php:478
+#: src/Modules/Registry.php:490
+msgid "Quizzes"
+msgstr ""
+
+#: src/Modules/Registry.php:289
+msgid "Groups"
+msgstr ""
+
+#: src/Modules/Registry.php:290
+msgid "Challenge Exams"
+msgstr ""
+
+#: src/Modules/Registry.php:295
+msgid "Disable Mobile Autoplay"
+msgstr ""
+
+#: src/Modules/Registry.php:296
+msgid "Prevent LearnDash video-progression media from autoplaying on phones and touch-first devices."
+msgstr ""
+
+#: src/Modules/Registry.php:303
+msgid "This cache-safe guard applies only on LearnDash lesson and topic screens. It prevents native media and supported provider embeds from autoplaying on narrow or touch-first devices while leaving controls, progress tracking, completion behavior, and desktop autoplay unchanged."
+msgstr ""
+
+#: src/Modules/Registry.php:308
+msgid "Empty Course Message"
+msgstr ""
+
+#: src/Modules/Registry.php:309
+msgid "Show a useful message when a LearnDash course list returns no results."
+msgstr ""
+
+#: src/Modules/Registry.php:316
+msgid "When a real LearnDash [ld_course_list] shortcode or Course List block returns an empty course container, Vital Addons adds this message inside that container. Non-empty lists, lesson/topic/quiz/group lists, category controls, wrappers, pagination markup, and unrelated WordPress loops are preserved. Safe basic formatting and links are supported."
+msgstr ""
+
+#: src/Modules/Registry.php:320
+msgid "Empty course message"
+msgstr ""
+
+#: src/Modules/Registry.php:321
+msgid "Shown only when this individual LearnDash course list has no items. Basic formatting and links are allowed."
+msgstr ""
+
+#: src/Modules/Registry.php:322
+msgid "No courses found."
+msgstr ""
+
+#: src/Modules/Registry.php:329
+msgid "Prerequisite Message"
+msgstr ""
+
+#: src/Modules/Registry.php:330
+msgid "Customize prerequisite guidance without bypassing course access rules."
+msgstr ""
+
+#: src/Modules/Registry.php:338
+msgid "Optionally replace LearnDash’s locked-course guidance and/or add a CTA in LD30 Classic, LD30 Modern, and Legacy templates. ANY and ALL prerequisite rules keep their real meaning, and the default CTA links to the first unmet prerequisite course. A per-course same-site sales/help URL can be selected instead. Vital Addons never reruns or bypasses LearnDash access checks, never renders protected course content, and leaves unrelated alerts and the ordinary Modern requirements list untouched."
+msgstr ""
+
+#: src/Modules/Registry.php:342
+msgid "Guidance message"
+msgstr ""
+
+#: src/Modules/Registry.php:343
+msgid "Optional replacement for the locked-course explanation. Vital Addons keeps the incomplete prerequisite course links below it."
+msgstr ""
+
+#: src/Modules/Registry.php:348
+msgid "CTA label"
+msgstr ""
+
+#: src/Modules/Registry.php:349
+msgid "Optional button text. By default it links to the first incomplete prerequisite course."
+msgstr ""
+
+#: src/Modules/Registry.php:354
+msgid "Use a course-specific CTA destination"
+msgstr ""
+
+#: src/Modules/Registry.php:355
+msgid "After saving, set a same-site sales or help page in the Vital Addons Prerequisite CTA panel on each course."
+msgstr ""
+
+#: src/Modules/Registry.php:362
+msgid "Course Steps in Menus"
+msgstr ""
+
+#: src/Modules/Registry.php:363
+msgid "Choose which LearnDash step types WordPress menu builders expose."
+msgstr ""
+
+#: src/Modules/Registry.php:370
+msgid "Checked step types appear in Classic Menus, Customizer navigation, and named Navigation Link choices; unchecked types are removed from those type-specific builders while the module is enabled. Existing saved menu items and front-end LearnDash access rules are unchanged. Generic block-editor link search is a separate REST surface and may still find an unchecked type when LearnDash exposes it through REST. When Shared Course Steps is enabled or cannot be verified, Vital Addons hides all three type-specific choices because a generic menu URL cannot retain the correct course context."
+msgstr ""
+
+#: src/Modules/Registry.php:375
+msgid "Show published LearnDash lessons in WordPress menu builders."
+msgstr ""
+
+#: src/Modules/Registry.php:381
+msgid "Show published LearnDash topics in WordPress menu builders."
+msgstr ""
+
+#: src/Modules/Registry.php:387
+msgid "Show published LearnDash quizzes in WordPress menu builders."
+msgstr ""
+
+#: src/Modules/Registry.php:394
+msgid "Taxonomy Archives"
+msgstr ""
+
+#: src/Modules/Registry.php:395
+msgid "Control public course, lesson, topic, and quiz category and tag archives safely."
+msgstr ""
+
+#: src/Modules/Registry.php:402
+msgid "Control eight LearnDash archives independently without removing their editing interfaces. Existing permalink bases are preserved and routing changes trigger one rewrite refresh. Course archives expose only published courses; lesson, topic, and quiz archives additionally remove steps the current visitor cannot access, hide unreleased drip content, and retain an access-approved course context for Shared Course Steps links."
+msgstr ""
+
+#: src/Modules/Registry.php:408
+msgid "Enable exposes the registered LearnDash category archive; Disable closes its public route; Native leaves LearnDash unchanged."
+msgstr ""
+
+#: src/Modules/Registry.php:411
+#: src/Modules/Registry.php:423
+#: src/Modules/Registry.php:435
+#: src/Modules/Registry.php:447
+#: src/Modules/Registry.php:459
+#: src/Modules/Registry.php:471
+#: src/Modules/Registry.php:483
+#: src/Modules/Registry.php:495
+msgid "Enable public archives"
+msgstr ""
+
+#: src/Modules/Registry.php:412
+#: src/Modules/Registry.php:424
+#: src/Modules/Registry.php:436
+#: src/Modules/Registry.php:448
+#: src/Modules/Registry.php:460
+#: src/Modules/Registry.php:472
+#: src/Modules/Registry.php:484
+#: src/Modules/Registry.php:496
+msgid "Use LearnDash behavior"
+msgstr ""
+
+#: src/Modules/Registry.php:413
+#: src/Modules/Registry.php:425
+#: src/Modules/Registry.php:437
+#: src/Modules/Registry.php:449
+#: src/Modules/Registry.php:461
+#: src/Modules/Registry.php:473
+#: src/Modules/Registry.php:485
+#: src/Modules/Registry.php:497
+msgid "Disable public archives"
+msgstr ""
+
+#: src/Modules/Registry.php:420
+msgid "Control the public course-tag URL independently from course categories."
+msgstr ""
+
+#: src/Modules/Registry.php:432
+msgid "Public results are limited to published lessons the current visitor may access."
+msgstr ""
+
+#: src/Modules/Registry.php:444
+msgid "Control the access-aware public lesson-tag URL independently."
+msgstr ""
+
+#: src/Modules/Registry.php:456
+msgid "Public results are limited to published topics the current visitor may access."
+msgstr ""
+
+#: src/Modules/Registry.php:468
+msgid "Control the access-aware public topic-tag URL independently."
+msgstr ""
+
+#: src/Modules/Registry.php:480
+msgid "Public results are limited to published quizzes the current visitor may access."
+msgstr ""
+
+#: src/Modules/Registry.php:492
+msgid "Control the access-aware public quiz-tag URL independently."
+msgstr ""
+
+#: src/Modules/Registry.php:504
+msgid "Hide Course Price"
+msgstr ""
+
+#: src/Modules/Registry.php:505
+msgid "Hide only the native LearnDash course-price segment without affecting checkout."
+msgstr ""
+
+#: src/Modules/Registry.php:512
+msgid "On Classic LD30 course pages, Vital Addons marks and hides only the queried course’s native price cell. On Modern course pages, it prevents only that same course’s dedicated pricing template from rendering. Enrollment status, access details, login links, payment buttons, checkout, stored pricing, other embedded courses, Course Grid cards, group pricing, and theme sidebar prices remain unchanged. If PowerPack’s broad Remove Price Section module is active, Vital Addons stays unavailable until that competing owner is disabled."
+msgstr ""
+
+#: src/Modules/Registry.php:517
+msgid "Sample Lesson Controls"
+msgstr ""
+
+#: src/Modules/Registry.php:518
+msgid "Require login for sample content and customize its badge label."
+msgstr ""
+
+#: src/Modules/Registry.php:525
+msgid "Require logged-out visitors to sign in before opening sample lessons or inherited topics and quizzes on restricted courses. Vital Addons protects Classic and Modern output, content tabs, direct quiz shortcodes, and guest quiz requests without changing stored sample identity. Exact Shared Steps context remains authoritative; a truly context-free step stays public when any genuine sample-course membership is public. When protection first becomes active, purge any full-page cache or CDN as the save notice explains. A custom plain-text badge is optional."
+msgstr ""
+
+#: src/Modules/Registry.php:529
+msgid "Require login for sample content"
+msgstr ""
+
+#: src/Modules/Registry.php:530
+msgid "Remove anonymous sample access on restricted courses. Open courses keep their normal public access."
+msgstr ""
+
+#: src/Modules/Registry.php:535
+msgid "Sample content label"
+msgstr ""
+
+#: src/Modules/Registry.php:536
+msgid "Optional short plain-text badge, such as Preview. Leave blank to keep LearnDash’s native label."
+msgstr ""
+
+#: src/Modules/Registry.php:544
+msgid "Not-Enrolled Redirect"
+msgstr ""
+
+#: src/Modules/Registry.php:545
+msgid "Send non-enrolled visitors to a safe, course-specific destination."
+msgstr ""
+
+#: src/Modules/Registry.php:552
+msgid "Enable the module here, then open a LearnDash course and set its destination under Settings → Display and Content Options. Vital Addons redirects only canonical course requests when LearnDash’s current product access decision denies access. Administrators, accessible courses, preview/system requests, external or malformed URLs, and direct or cross-course loops retain native output. If Uncanny Toolkit’s equivalent module is active, Vital Addons reports a conflict and registers no competing redirect. Purge cached course pages after enabling the module or changing a destination."
+msgstr ""
+
+#: src/Modules/Registry.php:557
+msgid "Focus Mode"
+msgstr ""
+
+#: src/Modules/Registry.php:558
+msgid "Manage welcome names, lesson expansion, quiz comments, and comment-form titles."
+msgstr ""
+
+#: src/Modules/Registry.php:566
+msgid "Four focused controls in one card: use a learner’s non-empty first name in LD30 and Breezy greetings; expand lesson rows only while the Focus Mode sidebar is rendering, without changing ordinary navigation widgets; remove LD30 Focus Mode’s extra comment restriction only for quizzes that already have LearnDash Comments support and an open comment status (Breezy follows that native state directly); and customize the Focus Mode reply title. Vital Addons reports missing native prerequisites, never rewrites post settings or comments, and reports a conflict instead of competing when any matching PowerPack Focus Mode owner is active."
+msgstr ""
+
+#: src/Modules/Registry.php:570
+msgid "Use first name in welcome message"
+msgstr ""
+
+#: src/Modules/Registry.php:571
+msgid "Use a non-empty first name in LD30 and Breezy Focus Mode; otherwise keep LearnDash’s native name."
+msgstr ""
+
+#: src/Modules/Registry.php:576
+msgid "Expand lesson sections"
+msgstr ""
+
+#: src/Modules/Registry.php:577
+msgid "Start expandable lesson rows open in the Focus Mode sidebar."
+msgstr ""
+
+#: src/Modules/Registry.php:582
+msgid "Enable quiz comments"
+msgstr ""
+
+#: src/Modules/Registry.php:583
+msgid "Allow native Quiz comments through LD30 Focus Mode when LearnDash Comments support and the quiz’s comment status are already enabled. Breezy follows the native state directly."
+msgstr ""
+
+#: src/Modules/Registry.php:588
+msgid "Comment form title"
+msgstr ""
+
+#: src/Modules/Registry.php:589
+msgid "Optional short plain-text replacement for Leave a Comment in Focus Mode."
+msgstr ""
+
+#: src/Modules/Registry.php:597
+msgid "Next-Step Controls"
+msgstr ""
+
+#: src/Modules/Registry.php:598
+msgid "Control valid Next Step navigation without changing completion records."
+msgstr ""
+
+#: src/Modules/Registry.php:605
+msgid "Controls Classic and Modern next navigation. Native links remain authoritative unless Hide is selected. Vital Addons can add a missing link only when the destination is currently accessible, repairs only an empty final-topic or successful-quiz destination, and offers an administrator-only runtime progression override for testing. Read-only access and drip checks never mark content complete, remove expired access, or rewrite course settings. Vital Addons reports a conflict instead of competing when matching PowerPack or Uncanny Toolkit progression owners are active."
+msgstr ""
+
+#: src/Modules/Registry.php:609
+msgid "Next Step link visibility"
+msgstr ""
+
+#: src/Modules/Registry.php:610
+msgid "Native keeps LearnDash unchanged. Add-missing options restore only an accessible destination when LearnDash omitted the link; Hide removes forward navigation."
+msgstr ""
+
+#: src/Modules/Registry.php:613
+msgid "Native LearnDash behavior"
+msgstr ""
+
+#: src/Modules/Registry.php:614
+msgid "Hide Next Step links"
+msgstr ""
+
+#: src/Modules/Registry.php:615
+msgid "Add missing accessible links for administrators"
+msgstr ""
+
+#: src/Modules/Registry.php:616
+msgid "Add missing accessible links for enrolled learners"
+msgstr ""
+
+#: src/Modules/Registry.php:621
+msgid "Repair final topic to lesson quiz"
+msgstr ""
+
+#: src/Modules/Registry.php:622
+msgid "If LearnDash supplies no completion URL, use the first incomplete, accessible quiz attached to the same lesson."
+msgstr ""
+
+#: src/Modules/Registry.php:627
+msgid "Repair successful quiz to next step"
+msgstr ""
+
+#: src/Modules/Registry.php:628
+msgid "If LearnDash supplies no URL after a completed quiz, use the next accessible course step."
+msgstr ""
+
+#: src/Modules/Registry.php:633
+msgid "Let administrators browse out of order"
+msgstr ""
+
+#: src/Modules/Registry.php:634
+msgid "Disable linear progression only during authorized administrator front-end requests. Learners and saved course settings are unchanged."
+msgstr ""
+
+#: src/Modules/Registry.php:641
+msgid "Breadcrumbs"
+msgstr ""
+
+#: src/Modules/Registry.php:642
+msgid "Add configurable course hierarchy breadcrumbs with a shortcode or block."
+msgstr ""
+
+#: src/Modules/Registry.php:649
+msgid "Add the Vital Addons LearnDash Breadcrumbs block or [vital_breadcrumbs] shortcode to a LearnDash template or page. The trail uses the current course context, including Shared Steps, and can include Home, an optional dashboard page, course, lesson, topic, and quiz. Vital Addons does not replace theme or SEO-plugin breadcrumbs."
+msgstr ""
+
+#: src/Modules/Registry.php:653
+msgid "Separator"
+msgstr ""
+
+#: src/Modules/Registry.php:654
+msgid "Short text shown visually between breadcrumb items."
+msgstr ""
+
+#: src/Modules/Registry.php:660
+msgid "Include current page"
+msgstr ""
+
+#: src/Modules/Registry.php:661
+msgid "Show the current course or step as the final, non-linked item."
+msgstr ""
+
+#: src/Modules/Registry.php:666
+msgid "Dashboard page"
+msgstr ""
+
+#: src/Modules/Registry.php:667
+msgid "Optional page shown after Home. Select None to omit it."
+msgstr ""
+
+#: src/Modules/Registry.php:672
+msgid "Dashboard label"
+msgstr ""
+
+#: src/Modules/Registry.php:673
+msgid "Short label used when a dashboard page is selected."
+msgstr ""
+
+#: src/Modules/Registry.php:681
+#: assets/resume-learning.js:44
+#: assets/resume-learning.js:85
+msgid "Resume Learning"
+msgstr ""
+
+#: src/Modules/Registry.php:682
+msgid "Return learners to their last visited, still-accessible course step."
+msgstr ""
+
+#: src/Modules/Registry.php:689
+msgid "Use the Vital Addons Resume Learning block or [vital_resume] shortcode for a global button. Add course_id for a course-specific destination. Vital Addons records canonical course, lesson, topic, and quiz visits, preserves Shared Course Steps context, revalidates access, expiry, release dates, and progression without render-time LearnDash writes, falls back from stale or completed steps, and isolates course resets."
+msgstr ""
+
+#: src/Modules/Registry.php:693
+msgid "Button text"
+msgstr ""
+
+#: src/Modules/Registry.php:694
+msgid "Keep this short; the destination title can appear beside it."
+msgstr ""
+
+#: src/Modules/Registry.php:700
+#: assets/resume-learning.js:67
+msgid "Show destination title"
+msgstr ""
+
+#: src/Modules/Registry.php:701
+msgid "Show the saved course or step title beside the button label."
+msgstr ""
+
+#: src/Modules/Registry.php:706
+msgid "Hide for completed courses"
+msgstr ""
+
+#: src/Modules/Registry.php:707
+msgid "Do not render a resume destination when LearnDash reports the course complete."
+msgstr ""
+
+#: src/Modules/Registry.php:714
+msgid "Admin Quiz Testing"
+msgstr ""
+
+#: src/Modules/Registry.php:715
+msgid "Let administrators retest quizzes without altering stored attempt limits."
+msgstr ""
+
+#: src/Modules/Registry.php:722
+msgid "When LearnDash reports that the evaluated user has exhausted a quiz’s attempts, Vital Addons permits the render-time attempt and LearnDash’s completion-time attempt recheck only if that exact user can manage site options and the supplied content is a real LearnDash quiz. Learners and Group Leaders keep native limits. Attempt history, quiz settings, course progress, and LearnDash’s broader administrator bypass setting are unchanged. LearnDash routes its quiz-page prerequisite and step-progression checks through the same bypass filter, so an administrator taking a quiz also skips those checks on that quiz; learners are never affected. If PowerPack’s overlapping Unlimited Quiz Attempts owner is active, disable it first because it authorizes the current viewer rather than LearnDash’s evaluated user."
+msgstr ""
+
+#: src/Modules/Registry.php:727
+msgid "Continue After Failed Quiz"
+msgstr ""
+
+#: src/Modules/Registry.php:728
+msgid "Use LearnDash’s native Continue control after failure while preserving access rules."
+msgstr ""
+
+#: src/Modules/Registry.php:735
+msgid "Vital Addons reveals LearnDash’s own course-aware Click here to continue link after the truthful failed-result browser event. It deliberately avoids LearnDash’s older failed-button switch because that switch restyles failures as passed and fires passed events. The native quiz redirect remains authoritative: an incomplete quiz returns to the quiz, while only a canonically complete quiz can continue to the next valid step. Scores, pass state, progress, prerequisites, attempt limits, and stored quiz settings remain unchanged."
+msgstr ""
+
+#: src/Modules/Registry.php:740
+msgid "Assignment & Essay Comments"
+msgstr ""
+
+#: src/Modules/Registry.php:741
+msgid "Close assignment comments and clean Dashboard Activity without deleting data."
+msgstr ""
+
+#: src/Modules/Registry.php:749
+msgid "Close comments on LearnDash assignments for learners while retaining administrator moderation and Group Leader feedback on their own learners’ assignments, and/or hide assignment and essay comments from WordPress Dashboard Activity for users who cannot moderate comments. Existing comments remain stored and ordinary post comments, essay comment availability, and the full Comments screen are unchanged."
+msgstr ""
+
+#: src/Modules/Registry.php:753
+msgid "Close assignment comments for learners"
+msgstr ""
+
+#: src/Modules/Registry.php:754
+msgid "Prevent new learner comments on LearnDash assignments. Administrators, and Group Leaders on assignments from learners in their groups, can still comment. Existing comments remain stored."
+msgstr ""
+
+#: src/Modules/Registry.php:759
+msgid "Hide assignment and essay comments from Dashboard Activity"
+msgstr ""
+
+#: src/Modules/Registry.php:760
+msgid "Clean the Recent Comments list for users who cannot moderate comments. Moderators still see the native list and no comments are deleted."
+msgstr ""
+
+#: src/Modules/Registry.php:767
+msgid "Profile Controls"
+msgstr ""
+
+#: src/Modules/Registry.php:768
+msgid "Control LearnDash groups, course points, and selected profile sections."
+msgstr ""
+
+#: src/Modules/Registry.php:776
+msgid "Show a read-only LearnDash group-membership list on WordPress user profiles, hide course points from the LearnDash profile shortcode, and independently retain or remove LearnDash’s enrolled courses, enrolled groups, Group Leader groups, course information, and permanent data-deletion sections. Native capabilities, saves, progress, memberships, and points data remain unchanged."
+msgstr ""
+
+#: src/Modules/Registry.php:780
+msgid "Show group memberships in WordPress profiles"
+msgstr ""
+
+#: src/Modules/Registry.php:781
+msgid "Add a read-only LearnDash group list. Group edit links appear only when the viewer can edit that group."
+msgstr ""
+
+#: src/Modules/Registry.php:786
+msgid "Show course points in the LearnDash profile"
+msgstr ""
+
+#: src/Modules/Registry.php:787
+msgid "Controls the native course-points statistic in [ld_profile] across current and legacy templates."
+msgstr ""
+
+#: src/Modules/Registry.php:792
+msgid "Show enrolled courses control"
+msgstr ""
+
+#: src/Modules/Registry.php:793
+msgid "Retain LearnDash’s native enrolled-courses control on WordPress user edit screens."
+msgstr ""
+
+#: src/Modules/Registry.php:798
+msgid "Show enrolled groups control"
+msgstr ""
+
+#: src/Modules/Registry.php:799
+msgid "Retain LearnDash’s native enrolled-groups control for authorized profile editors."
+msgstr ""
+
+#: src/Modules/Registry.php:804
+msgid "Show Group Leader groups control"
+msgstr ""
+
+#: src/Modules/Registry.php:805
+msgid "Retain the native group-leadership selector when LearnDash and the current viewer allow it."
+msgstr ""
+
+#: src/Modules/Registry.php:810
+msgid "Show course information"
+msgstr ""
+
+#: src/Modules/Registry.php:811
+msgid "Retain LearnDash’s course progress, quiz history, and course-points information section."
+msgstr ""
+
+#: src/Modules/Registry.php:816
+msgid "Show permanent data-deletion control"
+msgstr ""
+
+#: src/Modules/Registry.php:817
+msgid "Retain LearnDash’s destructive course-data deletion section for viewers who can edit users."
+msgstr ""
+
+#: src/Modules/Registry.php:824
+msgid "Certificate Controls"
+msgstr ""
+
+#: src/Modules/Registry.php:825
+msgid "Display earned certificates with a shortcode, block, widget, and safe link controls."
+msgstr ""
+
+#: src/Modules/Registry.php:833
+msgid "Show the current learner’s earned course, quiz, and group certificates through [vital_certificates], the Earned Certificates block, or a classic widget. Choose source or certificate titles, default heading, empty state, ordering, and same-tab/new-tab behavior. Vital Addons also applies that tab preference to LearnDash’s native certificate shortcodes while preserving LearnDash completion checks and user-specific certificate nonces."
+msgstr ""
+
+#: src/Modules/Registry.php:837
+msgid "Show course certificates"
+msgstr ""
+
+#: src/Modules/Registry.php:838
+msgid "Include certificates earned by completing LearnDash courses."
+msgstr ""
+
+#: src/Modules/Registry.php:843
+msgid "Show quiz certificates"
+msgstr ""
+
+#: src/Modules/Registry.php:844
+msgid "Include every quiz attempt that reached its certificate threshold."
+msgstr ""
+
+#: src/Modules/Registry.php:849
+msgid "Show group certificates"
+msgstr ""
+
+#: src/Modules/Registry.php:850
+msgid "Include completed certificates from the current learner’s LearnDash groups."
+msgstr ""
+
+#: src/Modules/Registry.php:855
+msgid "Link title"
+msgstr ""
+
+#: src/Modules/Registry.php:856
+msgid "Match Uncanny’s source-title default, or display the assigned certificate post title."
+msgstr ""
+
+#: src/Modules/Registry.php:859
+msgid "Course, quiz, or group title"
+msgstr ""
+
+#: src/Modules/Registry.php:860
+msgid "Certificate title"
+msgstr ""
+
+#: src/Modules/Registry.php:865
+msgid "Default list heading"
+msgstr ""
+
+#: src/Modules/Registry.php:866
+msgid "Optional heading for the shortcode. Blocks and widgets can set their own heading."
+msgstr ""
+
+#: src/Modules/Registry.php:871
+#: src/Widgets/CertificateWidget.php:115
+msgid "No certificates message"
+msgstr ""
+
+#: src/Modules/Registry.php:872
+msgid "Shown to logged-in learners when the selected certificate types have no earned results. Basic formatting and links are allowed."
+msgstr ""
+
+#: src/Modules/Registry.php:877
+msgid "Default order by"
+msgstr ""
+
+#: src/Modules/Registry.php:878
+msgid "The shortcode and block can override this default."
+msgstr ""
+
+#: src/Modules/Registry.php:881
+#: src/Widgets/CertificateWidget.php:122
+#: assets/certificate-controls.js:224
+msgid "Date earned"
+msgstr ""
+
+#: src/Modules/Registry.php:882
+#: src/Modules/WordPress/FrontEndLogin.php:133
+#: src/Modules/WordPress/FrontEndLogin.php:180
+#: src/Modules/WordPress/FrontEndLogin.php:192
+#: src/Widgets/CertificateWidget.php:111
+#: src/Widgets/CertificateWidget.php:121
+#: assets/certificate-controls.js:231
+msgid "Title"
+msgstr ""
+
+#: src/Modules/Registry.php:887
+msgid "Default sort direction"
+msgstr ""
+
+#: src/Modules/Registry.php:888
+msgid "Descending shows the newest certificate first when ordering by date."
+msgstr ""
+
+#: src/Modules/Registry.php:891
+#: src/Widgets/CertificateWidget.php:129
+msgid "Descending"
+msgstr ""
+
+#: src/Modules/Registry.php:892
+#: src/Widgets/CertificateWidget.php:128
+msgid "Ascending"
+msgstr ""
+
+#: src/Modules/Registry.php:897
+msgid "Open certificate links in a new tab"
+msgstr ""
+
+#: src/Modules/Registry.php:898
+msgid "Applies to Vital Addons lists and LearnDash’s native certificate shortcodes. New-tab links receive secure rel attributes."
+msgstr ""
+
+#: src/Modules/Registry.php:905
+msgid "Email Sandbox"
+msgstr ""
+
+#: src/Modules/Registry.php:906
+msgid "Temporarily intercept outgoing email with prominent safety and recovery notices."
+msgstr ""
+
+#: src/Modules/Registry.php:913
+msgid "Matches Uncanny Toolkit’s successful no-send behavior for WordPress mail and its BuddyPress and Events Manager routing coverage. Vital Addons uses WordPress’s supported pre_wp_mail boundary instead of replacing wp_mail(), never logs recipient or message content, and adds automatic expiry, a protected core recovery-email bypass, persistent toolbar, admin-notice, and Site Health warnings. If Uncanny Toolkit’s Disable Emails module is active, Vital Addons reports a conflict and registers no competing mail or status hooks. Mail sent outside wp_mail() cannot be intercepted."
+msgstr ""
+
+#: src/Modules/Registry.php:918
+msgid "Front End Login"
+msgstr ""
+
+#: src/Modules/Registry.php:919
+msgid "Provide secure front-end login, password reset, and supported 2FA flows, with CAPTCHA hooks for a separate provider integration."
+msgstr ""
+
+#: src/Modules/Registry.php:927
+msgid "Adds namespaced login, complete login UI, and modal-login shortcodes plus a dynamic block. It matches Uncanny’s form, reset, verification, template, and message controls while requiring nonces, generic public reset responses, same-site redirects, and WordPress-owned WP 2FA sessions."
+msgstr ""
+
+#: src/Modules/Registry.php:932
+msgid "Hide Admin Bar"
+msgstr ""
+
+#: src/Modules/Registry.php:933
+msgid "Choose which non-administrator roles can see the WordPress admin bar."
+msgstr ""
+
+#: src/Modules/Registry.php:941
+msgid "Matches Uncanny Toolkit’s role-based behavior: select any installed non-administrator role to hide the front-end WordPress toolbar. Logged-out visitors have no toolbar, users with multiple roles are hidden when any selected role matches, and administrators or multisite super administrators preserve WordPress behavior."
+msgstr ""
+
+#: src/Modules/Registry.php:946
+msgid "Log In/Log Out Menu Links"
+msgstr ""
+
+#: src/Modules/Registry.php:947
+msgid "Add dynamic login, logout, and registration links to WordPress navigation."
+msgstr ""
+
+#: src/Modules/Registry.php:954
+msgid "Matches Uncanny Toolkit’s Log In, Log Out, Log In / Log Out, and Register menu placeholders and shortcode behavior. Classic menus receive a Vital Addons Menu Links box; the same placeholders work in core Navigation Link blocks. Registration is hidden when unavailable or already signed in, and optional shortcode redirects are restricted to this site. If Uncanny’s equivalent module is active, Vital Addons stays unavailable so only one plugin resolves header-menu placeholders."
+msgstr ""
+
+#: src/Modules/Registry.php:959
+msgid "Login/Logout Redirects"
+msgstr ""
+
+#: src/Modules/Registry.php:960
+msgid "Send non-administrator users to safe destinations after login or logout."
+msgstr ""
+
+#: src/Modules/Registry.php:968
+msgid "Set a same-site full URL or root-relative path for login, logout, or both. Administrators, super administrators, failed logins, REST/XML-RPC/cron requests, external URLs, malformed URLs, and wp-login.php loop targets preserve WordPress’s destination. Safe explicit redirect_to destinations are honored by default for checkout, membership, and supported 2FA flows."
+msgstr ""
+
+#: src/Modules/Registry.php:972
+msgid "After login"
+msgstr ""
+
+#: src/Modules/Registry.php:973
+msgid "Same-site full URL or path, such as /my-courses/. Leave blank to keep WordPress behavior."
+msgstr ""
+
+#: src/Modules/Registry.php:978
+msgid "After logout"
+msgstr ""
+
+#: src/Modules/Registry.php:979
+msgid "Same-site full URL or path, such as /goodbye/. Leave blank to keep WordPress behavior."
+msgstr ""
+
+#: src/Modules/Registry.php:984
+msgid "Honor safe requested destinations"
+msgstr ""
+
+#: src/Modules/Registry.php:985
+msgid "Preserve explicit same-site redirect_to requests from checkout, membership, and authentication flows."
+msgstr ""
+
+#: src/Modules/Registry.php:992
+msgid "Menu Item Visibility"
+msgstr ""
+
+#: src/Modules/Registry.php:993
+msgid "Show navigation items to logged-in users, visitors, or everyone."
+msgstr ""
+
+#: src/Modules/Registry.php:1000
+msgid "Matches Uncanny Toolkit’s classic-menu behavior. Every menu item receives Logged-in users, Logged-out users, and Everyone choices in Appearance → Menus. Hidden parents also hide all descendants. Vital Addons uses WordPress’s current custom-fields hook, verifies saves, and preserves the established Nav Menu Roles compatibility filter. If Uncanny’s equivalent module is active, Vital Addons stays unavailable so only one plugin filters the site header and navigation tree."
+msgstr ""
+
+#: src/Modules/Registry.php:1005
+msgid "Login-State Content"
+msgstr ""
+
+#: src/Modules/Registry.php:1006
+msgid "Show server-rendered content to logged-in users or logged-out visitors."
+msgstr ""
+
+#: src/Modules/Registry.php:1013
+msgid "Matches Uncanny Toolkit’s conditional-content behavior with [vital_show for=\"loggedin\"] and [vital_show for=\"loggedout\"]. Visible nested shortcodes render normally; hidden content is never sent in the response. A server-rendered Login-State Content block provides the same behavior for block layouts."
+msgstr ""
+
+#: src/Modules/Registry.php:1101
+msgid "Use the Classic Editor for this LearnDash content type."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:53
+msgid "Automatically restore email delivery after"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:54
+msgid "The timer starts when this module is enabled, when this duration changes, or when you choose to restart it below. Delivery resumes automatically when it expires."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:57
+msgid "15 minutes"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:58
+msgid "1 hour"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:59
+msgid "4 hours"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:60
+msgid "24 hours"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:61
+msgid "Only when manually disabled"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:66
+msgid "Restart the timer when I save"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:67
+msgid "Starts a fresh timer with the selected duration on the next save, then turns itself off. Saving other modules never restarts an expired timer."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:72
+msgid "Allow WordPress fatal-error recovery emails"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:73
+msgid "Recommended. Only WordPress core recovery-mode messages bypass the sandbox; password resets, store notices, and learner email remain paused."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:239
+msgid "Email Sandbox Active"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:240
+msgid "WordPress email delivery is currently paused by Vital Addons."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:242
+msgid "Email Sandbox Bypassed"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:243
+msgid "The emergency code-level bypass is active, so WordPress email delivery is running."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:245
+msgid "Email Sandbox Expired"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:246
+msgid "The safety timer ended and WordPress email delivery has resumed."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:292
+msgid "Vital Addons Email Sandbox is active"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:293
+msgid "Delivery paused"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:294
+msgid "Messages sent through wp_mail() are intercepted and reported as successful. Password resets, store notices, learner emails, and other WordPress mail will not leave this site."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:296
+#: src/Modules/WordPress/EmailSandbox.php:361
+msgid "Email Sandbox emergency bypass is active"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:297
+msgid "Delivery running"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:298
+msgid "LMSCFP_EMAIL_SANDBOX_BYPASS is enabled, so Vital Addons is not intercepting WordPress mail. Remove the code-level bypass only when it is safe to pause delivery again."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:300
+msgid "Email Sandbox timer has expired"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:301
+msgid "Delivery restored"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:302
+msgid "The safety window ended and normal WordPress email delivery has resumed. Save a new timer to restart the sandbox, or disable the module to remove this reminder."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:316
+msgid "WordPress fatal-error recovery emails remain deliverable."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:320
+msgid "WP 2FA email-code lockout risk"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:321
+msgid "Email Sandbox also intercepts WP 2FA email codes while reporting successful delivery. Disable Email Sandbox before any learner uses email-based two-factor authentication."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:324
+#: src/Modules/WordPress/EmailSandbox.php:377
+msgid "Review Email Sandbox"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:341
+msgid "Vital Addons email delivery status"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:353
+msgid "Email Sandbox can block WP 2FA email codes"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:355
+msgid "WP 2FA is detected while Email Sandbox is intercepting wp_mail() messages. Email-code users can be told a code was sent even though it was blocked. Disable Email Sandbox before using email-based two-factor authentication."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:357
+msgid "WordPress email delivery is paused"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:359
+msgid "Email Sandbox is intentionally intercepting wp_mail() messages. Disable it before using this site for production email."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:363
+msgid "The LMSCFP_EMAIL_SANDBOX_BYPASS constant is restoring normal WordPress mail delivery. Vital Addons is not intercepting messages."
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:365
+msgid "WordPress email delivery has resumed"
+msgstr ""
+
+#: src/Modules/WordPress/EmailSandbox.php:367
+msgid "Email Sandbox is enabled, but its safety timer ended. Mail is not being intercepted."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:87
+msgid "General"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:88
+msgid "User verification email"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:89
+msgid "Login form"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:90
+msgid "Modal login"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:91
+msgid "Bot protection"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:92
+msgid "Forgot password form"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:93
+msgid "Forgot password email"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:94
+msgid "Reset password form"
+msgstr ""
+
+#. translators: 1: display-name token, 2: first-name token, 3: last-name token, 4: home-URL token.
+#: src/Modules/WordPress/FrontEndLogin.php:97
+#, php-format
+msgid "Available variables: %1$s, %2$s, %3$s, and %4$s."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:103
+msgid "Your account has been approved! Please visit"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:103
+msgid "to log in."
+msgstr ""
+
+#. translators: 1: user-login token, 2: password-reset-link token.
+#: src/Modules/WordPress/FrontEndLogin.php:106
+#, php-format
+msgid "Available variables: %1$s and %2$s."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:110
+msgid "Someone requested a password reset for"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:110
+#: src/Modules/WordPress/FrontEndLogin.php:192
+#: src/Modules/WordPress/FrontEndLogin.php:196
+#: src/Modules/WordPress/FrontEndLogin.php:1070
+#: src/Modules/WordPress/FrontEndLogin.php:1083
+msgid "Reset Password"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:110
+msgid "If you did not request this, you may safely ignore this email."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:113
+msgid "Enable AJAX"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:113
+msgid "Submit Vital Addons forms without a page reload. Vital Addons automatically preserves the normal WordPress flow when WP 2FA owns the challenge."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:116
+msgid "Select template"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:117
+msgid "Choose the visual treatment used by all Vital Addons authentication forms."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:121
+msgid "Default"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:122
+msgid "Boxed with shadow"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:123
+msgid "Modern"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:126
+msgid "Login page"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:126
+msgid "Optional public, published page containing the Vital Addons Login UI block or shortcode. Password-protected pages are rejected to prevent learner lockout."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:127
+msgid "Manual user verification"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:127
+msgid "New users must be approved by an administrator before they can sign in. Existing users without verification metadata remain allowed."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:129
+msgid "Disable user verification email"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:129
+msgid "Do not email a user when an administrator changes the account to verified."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:130
+#: src/Modules/WordPress/FrontEndLogin.php:188
+msgid "Subject"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:130
+msgid "Available variable: %Site Name%."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:131
+#: src/Modules/WordPress/FrontEndLogin.php:189
+msgid "Body"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:133
+msgid "Heading shown above the login form."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:133
+#: src/Modules/WordPress/FrontEndLogin.php:374
+#: src/Modules/WordPress/FrontEndLogin.php:1007
+msgid "Login"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:134
+msgid "Hide the title"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:134
+msgid "Remove the login heading while keeping an accessible form label."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:135
+#: src/Modules/WordPress/FrontEndLogin.php:181
+#: src/Modules/WordPress/FrontEndLogin.php:193
+msgid "Description"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:135
+msgid "Introductory text shown above the fields."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:135
+#: src/Modules/WordPress/FrontEndLogin.php:1010
+msgid "Log in below to access your courses."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:136
+msgid "Hide the description"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:136
+msgid "Remove the introductory login text."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:137
+msgid "Login field label"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:137
+msgid "Label for the username or email field."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:137
+#: src/Modules/WordPress/FrontEndLogin.php:182
+#: src/Modules/WordPress/FrontEndLogin.php:1016
+#: src/Modules/WordPress/FrontEndLogin.php:1053
+msgid "Username or Email Address"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:138
+#: src/Modules/WordPress/FrontEndLogin.php:194
+msgid "Password field label"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:138
+msgid "Label for the password field."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:138
+#: src/Modules/WordPress/FrontEndLogin.php:1017
+msgid "Password"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:139
+msgid "Disable Remember Me checkbox"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:139
+msgid "Hide WordPress’s persistent-login choice."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:140
+msgid "Remember Me checkbox label"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:140
+msgid "Text beside the persistent-login checkbox."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:140
+#: src/Modules/WordPress/FrontEndLogin.php:1019
+msgid "Remember Me"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:141
+msgid "Return to login link"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:141
+msgid "Link used on password-recovery and reset views."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:141
+#: src/Modules/WordPress/FrontEndLogin.php:1056
+msgid "Return to login"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:142
+msgid "Forgot Password link text"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:142
+msgid "Link that opens the password-recovery form."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:142
+#: src/Modules/WordPress/FrontEndLogin.php:1024
+#: src/Modules/WordPress/FrontEndLogin.php:1072
+msgid "Forgot Password?"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:143
+#: src/Modules/WordPress/FrontEndLogin.php:183
+#: src/Modules/WordPress/FrontEndLogin.php:196
+msgid "Button label"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:143
+msgid "Login form submit-button text."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:143
+#: src/Modules/WordPress/FrontEndLogin.php:154
+#: src/Modules/WordPress/FrontEndLogin.php:380
+#: src/Modules/WordPress/FrontEndLogin.php:1023
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:293
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:306
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:488
+#: assets/login-logout-menu-links-editor.js:24
+msgid "Log In"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:144
+msgid "Register link text"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:144
+msgid "Registration link text when WordPress registration is enabled."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:144
+#: src/Modules/WordPress/FrontEndLogin.php:1027
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:332
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:491
+#: assets/login-logout-menu-links-editor.js:57
+msgid "Register"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:145
+msgid "Register link"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:145
+msgid "Optional registration URL. Blank uses WordPress’s registration URL."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:146
+msgid "Show Register link"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:146
+msgid "Show registration only when site registration is also enabled."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:147
+#: src/Modules/WordPress/FrontEndLogin.php:184
+msgid "Invalid credentials message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:147
+msgid "Generic message for empty or incorrect credentials; no raw WordPress authentication errors are exposed."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:147
+#: src/Modules/WordPress/FrontEndLogin.php:520
+#: src/Modules/WordPress/FrontEndLogin.php:544
+#: src/Modules/WordPress/FrontEndLogin.php:1211
+msgid "Invalid username and/or password."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:148
+msgid "Account not verified message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:148
+msgid "Shown only after otherwise valid credentials are rejected by manual verification."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:149
+msgid "Logged out message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:149
+msgid "Confirmation shown after a successful logout."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:149
+#: src/Modules/WordPress/FrontEndLogin.php:1213
+msgid "You are logged out."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:150
+msgid "Log Out link text"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:150
+msgid "Link text shown to authenticated users."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:150
+#: src/Modules/WordPress/FrontEndLogin.php:991
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:298
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:307
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:489
+#: assets/login-logout-menu-links-editor.js:34
+msgid "Log Out"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:151
+msgid "Hide all for logged-in users"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:151
+msgid "Return no form or message when the visitor is already signed in."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:152
+msgid "Message for logged-in users"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:152
+msgid "Safe formatted content shown before the logout link."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:152
+msgid "You are logged in."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:154
+msgid "Modal login button label [vital_login_modal]"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:154
+msgid "Text on the trigger that opens the accessible login dialog."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:155
+msgid "Do not dim the background"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:155
+msgid "Keep the page backdrop visually undimmed while still preventing interaction behind the dialog."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:156
+msgid "Ignore login redirect for modal login"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:156
+msgid "Reload the current page after modal login instead of using the standard requested destination."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:160
+msgid "Provider"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:161
+msgid "Choose one provider so visitors never receive two simultaneous challenges."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:166
+msgid "Google reCAPTCHA v2"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:167
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:170
+msgid "Google site key"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:170
+msgid "Public reCAPTCHA v2 checkbox key."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:171
+msgid "Google secret key"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:171
+#: src/Modules/WordPress/FrontEndLogin.php:175
+msgid "Stored server-side and never printed in front-end markup or diagnostics."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:172
+msgid "reCAPTCHA not checked message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:172
+msgid "Shown when the checkbox token is missing."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:172
+msgid "Please verify that you are not a robot."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:173
+msgid "reCAPTCHA error message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:173
+#: src/Modules/WordPress/FrontEndLogin.php:177
+msgid "Shown when server-side validation fails or times out."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:173
+#: src/Modules/WordPress/FrontEndLogin.php:177
+#: src/Modules/WordPress/FrontEndLogin.php:1177
+#: src/Modules/WordPress/FrontEndLogin.php:1221
+msgid "There was an error validating the form. Please contact the site administrator."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:174
+msgid "Turnstile site key"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:174
+msgid "Public Cloudflare Turnstile widget key."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:175
+msgid "Turnstile secret key"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:176
+msgid "Turnstile not checked message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:176
+msgid "Shown when the challenge token is missing."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:176
+msgid "Verify you are human."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:177
+msgid "Turnstile error message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:178
+msgid "Turnstile render error message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:178
+msgid "Accessible status text shown if the widget cannot render."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:178
+msgid "An error has occurred while displaying Turnstile. Please contact the site administrator."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:180
+msgid "Heading above the password-recovery form."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:180
+#: src/Modules/WordPress/FrontEndLogin.php:1049
+msgid "Forgot Password"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:181
+msgid "Instructions above the recovery field."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:181
+msgid "Enter your email address or username and we’ll send you instructions to reset your password."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:182
+msgid "Field label"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:182
+msgid "Label for the recovery username/email field."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:183
+msgid "Recovery form submit-button text."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:183
+#: src/Modules/WordPress/FrontEndLogin.php:1055
+msgid "Recover Account"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:184
+msgid "Not shown to visitors: to prevent account enumeration, recovery requests always receive the generic success message. Kept only so imported Uncanny settings are preserved."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:184
+msgid "That is not a registered username or email address."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:185
+msgid "Email failed message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:185
+msgid "Passed to the lmscfp_frontend_login_reset_delivery_error hook for logging or alerts; public requests always receive the generic success message."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:185
+#: src/Modules/WordPress/FrontEndLogin.php:620
+msgid "Password reset email failed to send."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:186
+msgid "Email success message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:186
+msgid "Always used as the public response whether or not an account matched."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:186
+#: src/Modules/WordPress/FrontEndLogin.php:623
+#: src/Modules/WordPress/FrontEndLogin.php:1214
+msgid "Check your email for a password reset link."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:188
+msgid "Password-recovery email subject."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:191
+msgid "Require strong password"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:191
+msgid "Minimum 8 characters with 1 uppercase letter, 1 lowercase letter, and 1 number."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:192
+msgid "Heading above the reset-password form."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:193
+msgid "Instructions shown above the new-password fields."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:193
+#: src/Modules/WordPress/FrontEndLogin.php:1077
+msgid "Enter a new password below."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:194
+msgid "Label for the new password."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:194
+#: src/Modules/WordPress/FrontEndLogin.php:1080
+msgid "New Password"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:195
+msgid "Confirm password field label"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:195
+msgid "Label for the confirmation field."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:195
+#: src/Modules/WordPress/FrontEndLogin.php:1081
+msgid "Confirm New Password"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:196
+msgid "Reset form submit-button text."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:197
+msgid "Passwords do not match message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:197
+msgid "Shown when the two password fields differ."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:197
+#: src/Modules/WordPress/FrontEndLogin.php:663
+#: src/Modules/WordPress/FrontEndLogin.php:1217
+msgid "The passwords you entered do not match."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:198
+msgid "Password is not strong message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:198
+msgid "Shown when strong-password enforcement fails."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:198
+msgid "The password must contain at least 8 characters, including uppercase, lowercase, and a number."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:199
+msgid "Invalid reset link message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:199
+msgid "Shown for invalid or expired WordPress reset keys."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:199
+#: src/Modules/WordPress/FrontEndLogin.php:659
+#: src/Modules/WordPress/FrontEndLogin.php:1072
+#: src/Modules/WordPress/FrontEndLogin.php:1216
+msgid "Invalid password reset link."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:200
+msgid "Password reset successful message"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:200
+msgid "Confirmation displayed after WordPress updates the password."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:200
+#: src/Modules/WordPress/FrontEndLogin.php:688
+#: src/Modules/WordPress/FrontEndLogin.php:1215
+msgid "Your password was successfully reset. Please log in."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:296
+msgid "Please wait…"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:297
+msgid "The request could not be completed. Please try again."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:382
+msgid "Close login"
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:505
+#: src/Modules/WordPress/FrontEndLogin.php:599
+#: src/Modules/WordPress/FrontEndLogin.php:634
+#: src/Modules/WordPress/FrontEndLogin.php:1223
+msgid "Security check failed. Refresh the page and try again."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:514
+msgid "Too many login attempts. Wait a few minutes and try again."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:604
+msgid "Too many recovery requests. Wait a few minutes and try again."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:639
+msgid "Too many reset attempts. Request a new link or wait a few minutes."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:667
+#: src/Modules/WordPress/FrontEndLogin.php:1218
+msgid "The password is not strong enough."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:678
+#: src/Modules/WordPress/FrontEndLogin.php:1219
+msgid "The new password does not meet this site’s password requirements."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:1050
+msgid "Enter your username or email address."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:1165
+#: src/Modules/WordPress/FrontEndLogin.php:1220
+msgid "Please complete the verification challenge."
+msgstr ""
+
+#: src/Modules/WordPress/FrontEndLogin.php:1222
+msgid "Too many attempts. Wait a few minutes and try again."
+msgstr ""
+
+#. translators: %s: WordPress role name.
+#: src/Modules/WordPress/HideAdminBar.php:61
+#, php-format
+msgid "Hide the front-end WordPress admin bar for users with the %s role."
+msgstr ""
+
+#: src/Modules/WordPress/HideAdminBar.php:164
+msgid "Subscriber"
+msgstr ""
+
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:83
+msgid "Vital Addons Menu Links"
+msgstr ""
+
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:127
+msgid "Add to Menu"
+msgstr ""
+
+#. translators: %s: dynamic link type.
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:147
+#, php-format
+msgid "Vital Addons — %s"
+msgstr ""
+
+#: src/Modules/WordPress/LoginLogoutMenuLinks.php:490
+#: assets/login-logout-menu-links-editor.js:47
+msgid "Log In / Log Out"
+msgstr ""
+
+#: src/Modules/WordPress/MenuItemVisibility.php:72
+#: src/Modules/WordPress/MenuItemVisibility.php:281
+msgid "Display mode"
+msgstr ""
+
+#: src/Modules/WordPress/MenuItemVisibility.php:74
+#: src/Modules/WordPress/MenuItemVisibility.php:293
+msgid "Everyone"
+msgstr ""
+
+#: src/Modules/WordPress/MenuItemVisibility.php:75
+#: src/Modules/WordPress/MenuItemVisibility.php:285
+#: assets/login-state-content-block.js:94
+msgid "Logged-in users"
+msgstr ""
+
+#: src/Modules/WordPress/MenuItemVisibility.php:76
+#: src/Modules/WordPress/MenuItemVisibility.php:289
+msgid "Logged-out users"
+msgstr ""
+
+#: src/Modules/WordPress/MenuItemVisibility.php:125
+msgid "Choose Everyone, Logged-in users, or Logged-out users."
+msgstr ""
+
+#: src/Modules/WordPress/ProPanelEmailSender.php:27
+msgid "From email"
+msgstr ""
+
+#: src/Modules/WordPress/ProPanelEmailSender.php:28
+msgid "Use an address authorized by your sending domain. Blank preserves ProPanel’s sender."
+msgstr ""
+
+#: src/Modules/WordPress/ProPanelEmailSender.php:33
+msgid "From name"
+msgstr ""
+
+#: src/Modules/WordPress/ProPanelEmailSender.php:34
+msgid "Optional display name; used only with a valid From email."
+msgstr ""
+
+#: src/Modules/WordPress/ProPanelEmailSender.php:40
+msgid "Reply-To email"
+msgstr ""
+
+#: src/Modules/WordPress/ProPanelEmailSender.php:41
+msgid "Blank preserves ProPanel’s reply address. SMTP plugins may override the sender; this does not configure email delivery."
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:38
+#: src/Privacy/PrivacyIntegration.php:50
+#: src/Privacy/PrivacyIntegration.php:116
+msgid "Vital Addons learner data"
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:82
+msgid "Completed-step review permission"
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:92
+msgid "Administrator bulk access operation"
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:99
+msgid "Manual account verification status"
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:107
+msgid "Resume Learning visit"
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:161
+msgid "The manual-verification state was removed. If verification is enabled, an account without this state follows the existing-account policy and is allowed to authenticate."
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:182
+msgid "When Resume Learning is enabled, Vital Addons stores the user, course and last visited course-step identifiers plus the visit time in user metadata. When manual account verification is enabled, Vital Addons stores whether the account was explicitly verified. These records are available to WordPress personal-data export and erasure tools."
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:183
+msgid "Front End Login rate limiting stores one-way, site-salted fingerprints of the visitor IP address and of the submitted username or email, each with an attempt count, for up to 15 minutes. Vital Addons does not store the plain IP address or login in those records. If an external bot-protection provider is configured, that provider receives the challenge token and request data described in its own privacy policy."
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:184
+msgid "Completed-Step Access retains up to 100 course-expiry review records per learner. Bulk Course Access retains one operation journal per administrator per site, containing selected course IDs, before/after access modes and timestamps. These records are retained until cleared, erased through WordPress privacy tools, or removed by the optional uninstall cleanup. Erasing a bulk journal removes rollback history but does not reverse its course changes. ProPanel Email Sender only adjusts configured mail headers and does not log message content."
+msgstr ""
+
+#: src/Privacy/PrivacyIntegration.php:238
+msgid "Unknown"
+msgstr ""
+
+#. translators: 1: course title/ID, 2: step title/ID, 3: ISO-8601 visit time.
+#: src/Privacy/PrivacyIntegration.php:242
+#, php-format
+msgid "Course: %1$s; step: %2$s; visited: %3$s"
+msgstr ""
+
+#: src/Settings/DesignRepository.php:82
+msgid "These design settings were created by a newer Vital Addons version and cannot be safely changed by this version."
+msgstr ""
+
+#: src/Settings/DesignRepository.php:85
+msgid "These design settings changed in another tab. Reload the page and try again."
+msgstr ""
+
+#: src/Settings/Repository.php:206
+msgid "These settings were created by a newer Vital Addons version and cannot be safely changed by this version."
+msgstr ""
+
+#: src/Settings/Repository.php:213
+msgid "These settings changed in another tab. Reload the page and try again."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:40
+msgid "Preset"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:41
+msgid "Colors"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:42
+msgid "Typography"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:43
+msgid "Shape and spacing"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:44
+msgid "Buttons and messages"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:48
+msgid "Visual preset"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:49
+msgid "Use the active site theme, the LMS Crafter visual system, or a custom palette."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:53
+msgid "Site Theme"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:54
+msgid "LMS Crafter"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:55
+msgid "Custom"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:58
+#: src/Support/FrontendAppearance.php:310
+msgid "Accent color"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:58
+msgid "Used for links, icons, and focus indicators."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:59
+#: src/Support/FrontendAppearance.php:311
+msgid "Button color"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:59
+msgid "Used for primary learner-facing actions. Vital Addons chooses readable button text automatically."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:60
+#: src/Support/FrontendAppearance.php:312
+msgid "Text color"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:60
+msgid "Used for headings and primary component copy."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:61
+#: src/Support/FrontendAppearance.php:313
+msgid "Muted text color"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:61
+msgid "Used for descriptions and supporting information."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:62
+msgid "Surface color"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:62
+msgid "Used for Vital Addons cards, forms, and messages."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:63
+#: src/Support/FrontendAppearance.php:314
+msgid "Border color"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:63
+msgid "Used for component borders and quiet dividers."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:65
+msgid "Font family"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:66
+msgid "Inherit the active theme, use bundled Outfit, or use the visitor’s system interface font."
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:70
+msgid "Inherit site theme"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:71
+msgid "Outfit"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:72
+msgid "System interface font"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:75
+msgid "Body text size"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:76
+msgid "Heading size"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:77
+msgid "Button text size"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:79
+msgid "Body text weight"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:84
+#: src/Support/FrontendAppearance.php:95
+#: src/Support/FrontendAppearance.php:106
+#: src/Support/FrontendAppearance.php:117
+#: src/Support/FrontendAppearance.php:379
+msgid "Inherit"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:90
+msgid "Heading weight"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:101
+msgid "Button weight"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:112
+msgid "Line height"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:118
+#: src/Support/FrontendAppearance.php:131
+msgid "Compact"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:119
+msgid "Comfortable"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:120
+msgid "Relaxed"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:123
+msgid "Component corners"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:124
+msgid "Button corners"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:126
+msgid "Component spacing"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:132
+msgid "Standard"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:133
+msgid "Roomy"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:137
+msgid "Component shadow"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:142
+msgid "Use theme default"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:144
+msgid "Subtle"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:145
+msgid "Elevated"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:149
+msgid "Button style"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:154
+msgid "Solid"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:155
+msgid "Outline"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:156
+msgid "Soft"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:160
+msgid "Notice style"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:165
+msgid "Accent edge"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:166
+msgid "Soft fill"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:167
+msgid "Minimal"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:389
+msgid "Use theme radius"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:390
+msgid "Square"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:391
+msgid "Soft — 8px"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:392
+msgid "Rounded — 16px"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:393
+msgid "Extra rounded — 24px"
+msgstr ""
+
+#: src/Support/FrontendAppearance.php:396
+msgid "Pill"
+msgstr ""
+
+#: src/Widgets/CertificateWidget.php:23
+msgid "Earned Certificates — Vital Addons"
+msgstr ""
+
+#: src/Widgets/CertificateWidget.php:25
+msgid "Displays LearnDash certificates earned by the current user."
+msgstr ""
+
+#: src/Widgets/CertificateWidget.php:38
+#: src/Widgets/CertificateWidget.php:96
+#: src/Widgets/CertificateWidget.php:103
+msgid "Your certificates"
+msgstr ""
+
+#: src/Widgets/CertificateWidget.php:119
+#: assets/certificate-controls.js:217
+msgid "Order by"
+msgstr ""
+
+#: src/Widgets/CertificateWidget.php:126
+#: assets/certificate-controls.js:250
+msgid "Order"
+msgstr ""
+
+#: assets/breadcrumbs.js:10
+msgid "Vital Addons LearnDash Breadcrumbs"
+msgstr ""
+
+#: assets/breadcrumbs.js:14
+msgid "Show the current LearnDash course and step hierarchy."
+msgstr ""
+
+#: assets/breadcrumbs.js:28
+msgid "LearnDash Breadcrumbs"
+msgstr ""
+
+#: assets/breadcrumbs.js:33
+msgid "The breadcrumb trail uses the current LearnDash page and the module settings."
+msgstr ""
+
+#: assets/bulk-access.js:16
+msgid "Changed to Closed"
+msgstr ""
+
+#: assets/bulk-access.js:17
+msgid "Skipped: settings changed or access lost"
+msgstr ""
+
+#: assets/bulk-access.js:21
+msgid "Restored to Open"
+msgstr ""
+
+#: assets/bulk-access.js:25
+msgid "Not restored: settings changed or access lost"
+msgstr ""
+
+#: assets/bulk-access.js:65
+msgid "Selected courses: Open → Closed"
+msgstr ""
+
+#: assets/bulk-access.js:72
+msgid "Result"
+msgstr ""
+
+#: assets/bulk-access.js:97
+msgid "Delete this operation’s history? Course changes will remain and this tool will no longer be able to roll them back."
+msgstr ""
+
+#: assets/bulk-access.js:107
+msgid "Processing… Keep this window open."
+msgstr ""
+
+#: assets/bulk-access.js:129
+msgid "Request failed. Load the saved operation before retrying."
+msgstr ""
+
+#: assets/bulk-access.js:138
+msgid "Operation loaded. Review the results below. Confirm again to process another batch or roll back."
+msgstr ""
+
+#: assets/bulk-access.js:142
+msgid "No saved operation. Enter course IDs to create a preview."
+msgstr ""
+
+#: assets/bulk-access.js:149
+msgid "Network error. Load the saved operation before retrying."
+msgstr ""
+
+#: assets/certificate-controls.js:84
+#: assets/certificate-controls.js:282
+msgid "Earned Certificates"
+msgstr ""
+
+#: assets/certificate-controls.js:85
+msgid "Display the current learner’s earned LearnDash certificates."
+msgstr ""
+
+#: assets/certificate-controls.js:152
+msgid "Certificate list"
+msgstr ""
+
+#: assets/certificate-controls.js:159
+msgid "Heading"
+msgstr ""
+
+#: assets/certificate-controls.js:172
+msgid "Course certificates"
+msgstr ""
+
+#: assets/certificate-controls.js:187
+msgid "Quiz certificates"
+msgstr ""
+
+#: assets/certificate-controls.js:202
+msgid "Group certificates"
+msgstr ""
+
+#: assets/certificate-controls.js:254
+msgid "Newest or Z–A first"
+msgstr ""
+
+#: assets/certificate-controls.js:261
+msgid "Oldest or A–Z first"
+msgstr ""
+
+#: assets/certificate-controls.js:290
+msgid "The current learner’s earned certificates are rendered securely on the front end."
+msgstr ""
+
+#: assets/front-end-login-block.js:19
+#: assets/front-end-login-block.js:68
+msgid "Vital Addons Front End Login"
+msgstr ""
+
+#: assets/front-end-login-block.js:23
+msgid "Display the secure Vital Addons login and password-recovery interface."
+msgstr ""
+
+#: assets/front-end-login-block.js:43
+msgid "Login destination"
+msgstr ""
+
+#: assets/front-end-login-block.js:49
+msgid "Redirect after login (optional)"
+msgstr ""
+
+#: assets/front-end-login-block.js:53
+msgid "Use a URL on this WordPress site. External destinations are rejected on the server."
+msgstr ""
+
+#: assets/front-end-login-block.js:73
+msgid "The configured login or logged-in state is rendered securely on the front end."
+msgstr ""
+
+#: assets/login-logout-menu-links-editor.js:18
+msgid "Vital Addons Log In"
+msgstr ""
+
+#: assets/login-logout-menu-links-editor.js:19
+msgid "A Navigation link shown with the current WordPress login URL."
+msgstr ""
+
+#: assets/login-logout-menu-links-editor.js:28
+msgid "Vital Addons Log Out"
+msgstr ""
+
+#: assets/login-logout-menu-links-editor.js:29
+msgid "A nonce-protected WordPress logout link."
+msgstr ""
+
+#: assets/login-logout-menu-links-editor.js:38
+msgid "Vital Addons Log In / Log Out"
+msgstr ""
+
+#: assets/login-logout-menu-links-editor.js:42
+msgid "Automatically switches its destination and label for the current visitor."
+msgstr ""
+
+#: assets/login-logout-menu-links-editor.js:51
+msgid "Vital Addons Register"
+msgstr ""
+
+#: assets/login-logout-menu-links-editor.js:52
+msgid "Shown only when WordPress registration is available to the visitor."
+msgstr ""
+
+#: assets/login-state-content-block.js:37
+msgid "Vital Addons Login-State Content"
+msgstr ""
+
+#: assets/login-state-content-block.js:41
+msgid "Show nested blocks only to members or only to logged-out visitors."
+msgstr ""
+
+#: assets/login-state-content-block.js:80
+msgid "Audience"
+msgstr ""
+
+#: assets/login-state-content-block.js:87
+msgid "Show this content to"
+msgstr ""
+
+#: assets/login-state-content-block.js:101
+msgid "Logged-out visitors"
+msgstr ""
+
+#: assets/login-state-content-block.js:120
+msgid "Visible to logged-out visitors"
+msgstr ""
+
+#: assets/login-state-content-block.js:124
+msgid "Visible to logged-in users"
+msgstr ""
+
+#: assets/resume-learning.js:19
+msgid "Vital Addons Resume Learning"
+msgstr ""
+
+#: assets/resume-learning.js:23
+msgid "Return the signed-in learner to their last accessible LearnDash step."
+msgstr ""
+
+#: assets/resume-learning.js:50
+msgid "Course ID (optional)"
+msgstr ""
+
+#: assets/resume-learning.js:91
+msgid "Course-specific resume button"
+msgstr ""
+
+#: assets/resume-learning.js:95
+msgid "Global resume button"
+msgstr ""

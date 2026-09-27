@@ -1,0 +1,299 @@
+@font-face {
+	font-family: "LMSCFP Outfit";
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url(fonts/outfit/Outfit-Variable.woff2) format("woff2");
+}
+
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox > .ab-item {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	min-height: 32px;
+	padding-inline: 11px;
+	background: #9f1731;
+	color: #fff;
+	font-family: "LMSCFP Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	font-weight: 700;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox > .ab-item:hover,
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox > .ab-item:focus {
+	background: #7e1026;
+	color: #fff;
+}
+
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox > .ab-item .ab-icon {
+	display: grid;
+	place-items: center;
+	width: 18px;
+	height: 18px;
+	margin: 0;
+}
+
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox > .ab-item .ab-icon::before {
+	top: auto;
+	color: currentcolor;
+	font-size: 17px;
+}
+
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox.lmscfp-email-sandbox-toolbar--expired > .ab-item {
+	background: #73510b;
+}
+
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox.lmscfp-email-sandbox-toolbar--bypassed > .ab-item {
+	background: #116149;
+}
+
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox.lmscfp-email-sandbox-toolbar--expired > .ab-item:hover,
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox.lmscfp-email-sandbox-toolbar--expired > .ab-item:focus {
+	background: #593d06;
+}
+
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox.lmscfp-email-sandbox-toolbar--bypassed > .ab-item:hover,
+#wpadminbar #wp-admin-bar-lmscfp-email-sandbox.lmscfp-email-sandbox-toolbar--bypassed > .ab-item:focus {
+	background: #0a4836;
+}
+
+.lmscfp-email-sandbox-notice.notice {
+	display: grid;
+	grid-template-columns: 44px minmax(0, 1fr);
+	gap: 14px;
+	max-width: 1180px;
+	margin-block: 16px;
+	padding: 18px 20px;
+	border: 1px solid #f1bcc7;
+	border-inline-start: 4px solid #fb4365;
+	border-radius: 10px;
+	background: linear-gradient(120deg, #fff 0%, #fff8fa 100%);
+	box-shadow: 0 8px 24px rgb(17 24 39 / 7%);
+	color: #273143;
+	font-family: "LMSCFP Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.lmscfp-email-sandbox-notice button,
+.lmscfp-email-sandbox-notice .button {
+	font-family: inherit;
+}
+
+.lmscfp-email-sandbox-notice--expired.notice {
+	border-color: #ead9a9;
+	border-inline-start-color: #a27316;
+	background: linear-gradient(120deg, #fff 0%, #fffbef 100%);
+}
+
+.lmscfp-email-sandbox-notice--bypassed.notice {
+	border-color: #b7dacd;
+	border-inline-start-color: #168060;
+	background: linear-gradient(120deg, #fff 0%, #f4fbf8 100%);
+}
+
+.lmscfp-email-sandbox-notice__icon {
+	display: grid;
+	place-items: center;
+	width: 42px;
+	height: 42px;
+	border-radius: 12px;
+	background: #ffe8ed;
+	color: #bd2442;
+}
+
+.lmscfp-email-sandbox-notice--expired .lmscfp-email-sandbox-notice__icon {
+	background: #fff1c7;
+	color: #805b0d;
+}
+
+.lmscfp-email-sandbox-notice--bypassed .lmscfp-email-sandbox-notice__icon {
+	background: #dbf3ea;
+	color: #116149;
+}
+
+.lmscfp-email-sandbox-notice__icon .dashicons {
+	width: 22px;
+	height: 22px;
+	font-size: 22px;
+}
+
+.lmscfp-email-sandbox-notice__content {
+	min-width: 0;
+}
+
+.lmscfp-email-sandbox-notice__heading-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.lmscfp-email-sandbox-notice.notice p {
+	margin: 0;
+	padding: 0;
+}
+
+.lmscfp-email-sandbox-notice.notice .lmscfp-email-sandbox-notice__title {
+	color: #1f2937;
+	font-size: 15px;
+	line-height: 1.4;
+}
+
+.lmscfp-email-sandbox-notice__state {
+	flex: 0 0 auto;
+	padding: 4px 9px;
+	border-radius: 999px;
+	background: #ffe0e7;
+	color: #971a33;
+	font-size: 11px;
+	font-weight: 700;
+	line-height: 1.35;
+	letter-spacing: 0.02em;
+}
+
+.lmscfp-email-sandbox-notice--expired .lmscfp-email-sandbox-notice__state {
+	background: #ffedb5;
+	color: #684905;
+}
+
+.lmscfp-email-sandbox-notice--bypassed .lmscfp-email-sandbox-notice__state {
+	background: #d4efe5;
+	color: #0b513c;
+}
+
+.lmscfp-email-sandbox-notice.notice .lmscfp-email-sandbox-notice__message {
+	max-width: 930px;
+	margin-top: 6px !important;
+	color: #4a5568;
+	font-size: 14px;
+	line-height: 1.55;
+}
+
+.lmscfp-email-sandbox-notice.notice .lmscfp-email-sandbox-notice__detail {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin-top: 9px !important;
+	color: #334155;
+	font-size: 13px;
+	line-height: 1.45;
+}
+
+.lmscfp-email-sandbox-notice__detail .dashicons {
+	width: 17px;
+	height: 17px;
+	color: #168060;
+	font-size: 17px;
+}
+
+.lmscfp-email-sandbox-notice__risk {
+	display: grid;
+	gap: 3px;
+	max-width: 930px;
+	margin-top: 10px;
+	padding: 10px 12px;
+	border-radius: 7px;
+	background: #fff0f3;
+	color: #621527;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.lmscfp-email-sandbox-notice.notice .lmscfp-email-sandbox-notice__actions {
+	margin-top: 12px !important;
+}
+
+.lmscfp-email-sandbox-notice__actions .button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 34px;
+	padding-inline: 13px;
+	border-color: #c9ced8;
+	border-radius: 7px;
+	background: #fff;
+	color: #273143;
+	font-weight: 600;
+}
+
+.lmscfp-email-sandbox-notice__actions .button:hover,
+.lmscfp-email-sandbox-notice__actions .button:focus-visible {
+	border-color: #fb4365;
+	color: #b31f3d;
+}
+
+.lmscfp-email-sandbox-notice__actions .button:focus-visible {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px #fb4365;
+	outline: 0;
+}
+
+@media (max-width: 782px) {
+
+	#wpadminbar #wp-admin-bar-lmscfp-email-sandbox {
+		display: block !important;
+	}
+
+	#wpadminbar #wp-admin-bar-lmscfp-email-sandbox > .ab-item {
+		width: 44px;
+		padding: 0;
+		justify-content: center;
+	}
+
+	#wpadminbar #wp-admin-bar-lmscfp-email-sandbox .ab-label {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+
+	.lmscfp-email-sandbox-notice.notice {
+		grid-template-columns: 36px minmax(0, 1fr);
+		gap: 11px;
+		margin-inline: 10px;
+		padding: 15px;
+	}
+
+	.lmscfp-email-sandbox-notice__icon {
+		width: 36px;
+		height: 36px;
+		border-radius: 10px;
+	}
+
+	.lmscfp-email-sandbox-notice__heading-row {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 7px;
+	}
+}
+
+@media (max-width: 480px) {
+
+	.lmscfp-email-sandbox-notice.notice {
+		grid-template-columns: 1fr;
+	}
+
+	.lmscfp-email-sandbox-notice__heading-row {
+		align-items: flex-start;
+	}
+}
+
+@media (forced-colors: active) {
+
+	#wpadminbar #wp-admin-bar-lmscfp-email-sandbox > .ab-item,
+	.lmscfp-email-sandbox-notice.notice,
+	.lmscfp-email-sandbox-notice__icon,
+	.lmscfp-email-sandbox-notice__state,
+	.lmscfp-email-sandbox-notice__risk {
+		forced-color-adjust: auto;
+		border-color: CanvasText;
+		background: Canvas;
+		color: CanvasText;
+	}
+}

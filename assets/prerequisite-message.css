@@ -1,0 +1,170 @@
+/* stylelint-disable selector-id-pattern -- LearnDash owns this Legacy ID. */
+/* stylelint-disable no-descending-specificity -- Template parity. */
+
+.learndash-wrapper .lmscfp-prerequisite-guidance {
+	flex: 1 1 calc(100% - 58px);
+	box-sizing: border-box;
+	min-width: 0;
+	color: var(--lmscfp-ui-muted);
+	font-family: var(--lmscfp-ui-font);
+	font-size: var(--lmscfp-ui-body-size) !important;
+	font-weight: var(--lmscfp-ui-body-weight) !important;
+	line-height: var(--lmscfp-ui-line-height) !important;
+}
+
+.learndash-wrapper .lmscfp-prerequisite-guidance > :first-child {
+	margin-top: 0;
+}
+
+.learndash-wrapper .lmscfp-prerequisite-guidance > :last-child {
+	margin-bottom: 0;
+}
+
+.learndash-wrapper .lmscfp-prerequisite-guidance strong {
+	color: var(--lmscfp-ui-text);
+	font-weight: var(--lmscfp-ui-heading-weight);
+}
+
+.learndash-wrapper .lmscfp-prerequisite-guidance__courses {
+	display: block;
+	margin-block-start: calc(var(--lmscfp-ui-space) * 0.5);
+	line-height: inherit;
+}
+
+.learndash-wrapper .ld-alert .ld-alert-content .lmscfp-prerequisite-guidance__courses a,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance__courses a {
+	color: var(--lmscfp-ui-accent-dark) !important;
+	font-weight: var(--lmscfp-ui-body-weight);
+	text-decoration: underline;
+	text-decoration-thickness: 1.5px;
+	text-underline-offset: 3px;
+}
+
+.learndash-wrapper .ld-alert .ld-alert-content .lmscfp-prerequisite-guidance__courses a:hover,
+.learndash-wrapper .ld-alert .ld-alert-content .lmscfp-prerequisite-guidance__courses a:focus-visible,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance__courses a:hover,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance__courses a:focus-visible {
+	color: var(--lmscfp-ui-accent) !important;
+	text-decoration-thickness: 2px;
+}
+
+.learndash-wrapper .lmscfp-prerequisite-guidance__courses a:focus-visible,
+.learndash-wrapper a.lmscfp-prerequisite-cta:focus-visible {
+	border-radius: var(--lmscfp-ui-radius);
+	outline: 2px solid var(--lmscfp-ui-accent);
+	outline-offset: 3px;
+}
+
+.learndash-wrapper .lmscfp-prerequisite-guidance--cta {
+	flex: 0 0 100%;
+	margin: calc(var(--lmscfp-ui-space) * 0.75) 0 0;
+	padding: 0;
+}
+
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content a.lmscfp-prerequisite-cta.ld-button,
+#learndash_complete_prerequisites a.lmscfp-prerequisite-cta.ld-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: auto !important;
+	max-width: none !important;
+	min-width: 0;
+	min-height: 42px;
+	padding: calc(var(--lmscfp-ui-space) * 0.5) var(--lmscfp-ui-space);
+	margin: 0 !important;
+	border: 1px solid var(--lmscfp-ui-action) !important;
+	border-radius: var(--lmscfp-ui-button-radius);
+	color: var(--lmscfp-ui-action-text) !important;
+	background: var(--lmscfp-ui-action) !important;
+	box-shadow: var(--lmscfp-ui-shadow) !important;
+	font-size: var(--lmscfp-ui-button-size);
+	font-weight: var(--lmscfp-ui-button-weight);
+	line-height: 1.2;
+	text-decoration: none;
+	transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content a.lmscfp-prerequisite-cta.ld-button:hover,
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content a.lmscfp-prerequisite-cta.ld-button:focus-visible,
+#learndash_complete_prerequisites a.lmscfp-prerequisite-cta.ld-button:hover,
+#learndash_complete_prerequisites a.lmscfp-prerequisite-cta.ld-button:focus-visible {
+	border-color: var(--lmscfp-ui-action-hover) !important;
+	color: var(--lmscfp-ui-action-text) !important;
+	background: var(--lmscfp-ui-action-hover) !important;
+	box-shadow: var(--lmscfp-ui-shadow) !important;
+}
+
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content a.lmscfp-prerequisite-cta.ld-button:hover,
+#learndash_complete_prerequisites a.lmscfp-prerequisite-cta.ld-button:hover {
+	transform: translateY(-1px);
+}
+
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-outline a.lmscfp-prerequisite-cta.ld-button,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-outline a.lmscfp-prerequisite-cta.ld-button {
+	border-color: var(--lmscfp-ui-action-contrast) !important;
+	color: var(--lmscfp-ui-action-contrast) !important;
+	background: transparent !important;
+}
+
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-outline a.lmscfp-prerequisite-cta.ld-button:hover,
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-outline a.lmscfp-prerequisite-cta.ld-button:focus-visible,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-outline a.lmscfp-prerequisite-cta.ld-button:hover,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-outline a.lmscfp-prerequisite-cta.ld-button:focus-visible {
+	border-color: var(--lmscfp-ui-action-contrast) !important;
+	color: var(--lmscfp-ui-action-contrast) !important;
+	background: var(--lmscfp-ui-soft) !important;
+}
+
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-soft a.lmscfp-prerequisite-cta.ld-button,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-soft a.lmscfp-prerequisite-cta.ld-button {
+	border-color: var(--lmscfp-ui-border) !important;
+	color: var(--lmscfp-ui-action-contrast) !important;
+	background: var(--lmscfp-ui-soft) !important;
+}
+
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-soft a.lmscfp-prerequisite-cta.ld-button:hover,
+.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-soft a.lmscfp-prerequisite-cta.ld-button:focus-visible,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-soft a.lmscfp-prerequisite-cta.ld-button:hover,
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance--cta.lmscfp-appearance--button-style-soft a.lmscfp-prerequisite-cta.ld-button:focus-visible {
+	border-color: var(--lmscfp-ui-action-contrast) !important;
+	color: var(--lmscfp-ui-action-contrast) !important;
+	background: var(--lmscfp-ui-soft) !important;
+}
+
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance {
+	margin-bottom: 10px;
+}
+
+#learndash_complete_prerequisites .lmscfp-prerequisite-guidance--cta {
+	margin-left: 0;
+}
+
+@media (max-width: 600px) {
+
+	.learndash-wrapper .lmscfp-prerequisite-guidance {
+		flex-basis: 100%;
+	}
+
+	.learndash-wrapper .lmscfp-prerequisite-guidance--cta {
+		margin: calc(var(--lmscfp-ui-space) * 0.75) 0 0;
+	}
+
+	.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content a.lmscfp-prerequisite-cta.ld-button,
+	#learndash_complete_prerequisites a.lmscfp-prerequisite-cta.ld-button {
+		width: 100% !important;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content a.lmscfp-prerequisite-cta.ld-button,
+	#learndash_complete_prerequisites a.lmscfp-prerequisite-cta.ld-button {
+		transition: none;
+	}
+
+	.learndash-wrapper .ld-alert.ld-alert-warning .ld-alert-content a.lmscfp-prerequisite-cta.ld-button:hover,
+	#learndash_complete_prerequisites a.lmscfp-prerequisite-cta.ld-button:hover {
+		transform: none;
+	}
+}

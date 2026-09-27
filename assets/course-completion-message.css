@@ -1,0 +1,30 @@
+.lmscfp-course-completion-message {
+	box-sizing: border-box;
+	width: 100%;
+	margin-block: 1rem;
+	padding: var(--lmscfp-ui-space);
+	border: 1px solid var(--lmscfp-ui-border);
+	border-inline-start: 4px solid var(--lmscfp-ui-accent);
+	border-radius: var(--lmscfp-ui-radius);
+	color: var(--lmscfp-ui-text);
+	font-family: var(--lmscfp-ui-font);
+	font-size: var(--lmscfp-ui-body-size) !important;
+	font-weight: var(--lmscfp-ui-body-weight) !important;
+	line-height: var(--lmscfp-ui-line-height) !important;
+	background: var(--lmscfp-ui-soft);
+	box-shadow: var(--lmscfp-ui-shadow);
+	overflow-wrap: anywhere;
+}
+
+.lmscfp-course-completion-message > :first-child {
+	margin-block-start: 0;
+}
+
+.lmscfp-course-completion-message > :last-child {
+	margin-block-end: 0;
+}
+
+.lmscfp-course-completion-message a:focus-visible {
+	outline: 2px solid var(--lmscfp-ui-accent);
+	outline-offset: 3px;
+}

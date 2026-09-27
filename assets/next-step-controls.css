@@ -1,0 +1,4 @@
+/* stylelint-disable-next-line selector-class-pattern -- LearnDash. */
+.lmscfp-next-step-hide .learndash_next_prev_link > a.next-link[rel="next"] {
+	display: none !important;
+}

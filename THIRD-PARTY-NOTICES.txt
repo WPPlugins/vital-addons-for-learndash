@@ -1,0 +1,50 @@
+Vital Addons for LearnDash — Third-Party Notices
+================================================
+
+Outfit font
+-----------
+
+Bundled file:
+  assets/fonts/outfit/Outfit-Variable.woff2
+
+Copyright:
+  Copyright 2021 The Outfit Project Authors
+  (https://github.com/Outfitio/Outfit-Fonts)
+
+License:
+  SIL Open Font License, Version 1.1
+
+License text:
+  assets/fonts/outfit/OFL.txt
+
+License source:
+  https://github.com/Outfitio/Outfit-Fonts/blob/main/OFL.txt
+
+Upstream project:
+  https://github.com/Outfitio/Outfit-Fonts
+
+Embedded font metadata:
+  Family: Outfit
+  Version: Version 1.100;gftools[0.9.27]
+  Designer: Rodrigo Fuenzalida
+  License URL: https://scripts.sil.org/OFL
+
+Bundled file SHA-256:
+  36f97f06943fa16e52464cf6f7ad51b482ecd661de663f6839afd1407861d881
+
+Bundled license file SHA-256:
+  e2a6bbb2589b85bac1690ec8f220b22a9c3af9bfda56df6391f7ab491c7a039f
+
+Provenance note:
+  The copyright, project URL, version, designer, and license information above
+  are embedded in the bundled WOFF2 file. The exact upstream build commit is
+  not encoded in that binary and was not recorded with this copy, so this
+  notice does not claim an exact source commit.
+
+Original plugin materials
+-------------------------
+Vital Addons PHP, JavaScript, CSS, inline icons, and LmsCrafter.com logo artwork
+are distributed under GPL-2.0-or-later (see LICENSE). JavaScript and CSS ship
+as readable source; no compilation or downloaded runtime library is required.
+WordPress supplies the WordPress and block-editor libraries used by the plugin.
+LearnDash and optional integration plugins are not bundled.

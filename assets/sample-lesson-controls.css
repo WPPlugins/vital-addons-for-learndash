@@ -1,0 +1,158 @@
+.lmscfp-sample-login-required {
+	position: relative;
+	box-sizing: border-box;
+	width: min(100%, 680px);
+	min-width: 0;
+	margin: clamp(20px, 4vw, 36px) auto;
+	padding: clamp(24px, 5vw, 34px);
+	overflow: hidden;
+	border: 1px solid var(--lmscfp-ui-border);
+	border-top: 4px solid var(--lmscfp-ui-accent);
+	border-radius: var(--lmscfp-ui-radius);
+	color: var(--lmscfp-ui-muted);
+	font-family: var(--lmscfp-ui-font);
+	font-size: 16px;
+	font-weight: 400;
+	letter-spacing: normal;
+	line-height: 1.55;
+	background: var(--lmscfp-ui-surface);
+	box-shadow: var(--lmscfp-ui-shadow);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.lmscfp-sample-login-required *,
+.lmscfp-sample-login-required *::before,
+.lmscfp-sample-login-required *::after {
+	box-sizing: border-box;
+}
+
+.lmscfp-sample-login-required::before {
+	display: block;
+	width: 48px;
+	height: 48px;
+	margin-bottom: 18px;
+	border: 1px solid var(--lmscfp-ui-border);
+	border-radius: calc(var(--lmscfp-ui-radius) * 0.75);
+	background-color: var(--lmscfp-ui-soft);
+	content: "";
+}
+
+.lmscfp-sample-login-required::after {
+	position: absolute;
+	inset-block-start: calc(clamp(24px, 5vw, 34px) + 12px);
+	inset-inline-start: calc(clamp(24px, 5vw, 34px) + 12px);
+	width: 24px;
+	height: 24px;
+	background: var(--lmscfp-ui-accent);
+	content: "";
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='10' width='14' height='10' rx='2'/%3E%3Cpath d='M8 10V7a4 4 0 0 1 8 0v3'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='10' width='14' height='10' rx='2'/%3E%3Cpath d='M8 10V7a4 4 0 0 1 8 0v3'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.lmscfp-sample-login-required p {
+	margin: 0;
+	color: inherit;
+	font: inherit;
+}
+
+.lmscfp-sample-login-required p:first-of-type {
+	max-width: 32rem;
+	color: var(--lmscfp-ui-text);
+	font-size: clamp(20px, 4vw, 24px);
+	font-weight: 650;
+	line-height: 1.3;
+}
+
+.lmscfp-sample-login-required p:last-of-type {
+	margin-top: 22px;
+}
+
+.lmscfp-sample-login-required__link {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	min-width: 124px;
+	min-height: 46px;
+	padding: 11px 20px;
+	border: 1px solid var(--lmscfp-ui-action);
+	border-radius: var(--lmscfp-ui-radius);
+	color: var(--lmscfp-ui-action-text);
+	font-family: inherit;
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1;
+	text-decoration: none;
+	background: var(--lmscfp-ui-action);
+	box-shadow: var(--lmscfp-ui-shadow);
+	transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.lmscfp-sample-login-required__link:hover {
+	border-color: var(--lmscfp-ui-action-hover);
+	color: var(--lmscfp-ui-action-text);
+	text-decoration: none;
+	background: var(--lmscfp-ui-action-hover);
+	box-shadow: var(--lmscfp-ui-shadow);
+	transform: translateY(-1px);
+}
+
+.lmscfp-sample-login-required__link:focus-visible {
+	border-color: var(--lmscfp-ui-action-hover);
+	color: var(--lmscfp-ui-action-text);
+	outline: 3px solid var(--lmscfp-ui-accent);
+	outline-offset: 3px;
+	background: var(--lmscfp-ui-action-hover);
+}
+
+.lmscfp-sample-login-required__link:active {
+	box-shadow: none;
+	transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+
+	.lmscfp-sample-login-required {
+		margin: 18px auto;
+		padding: 22px;
+		border-radius: 14px;
+	}
+
+	.lmscfp-sample-login-required::before {
+		width: 42px;
+		height: 42px;
+		margin-bottom: 16px;
+		border-radius: 12px;
+	}
+
+	.lmscfp-sample-login-required::after {
+		inset-block-start: 32px;
+		inset-inline-start: 32px;
+		width: 21px;
+		height: 21px;
+	}
+
+	.lmscfp-sample-login-required__link {
+		width: 100%;
+		min-height: 48px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.lmscfp-sample-login-required__link {
+		transition: none;
+	}
+}
+
+@media (forced-colors: active) {
+
+	.lmscfp-sample-login-required,
+	.lmscfp-sample-login-required__link {
+		border: 1px solid CanvasText;
+	}
+
+	.lmscfp-sample-login-required__link:focus-visible {
+		outline: 3px solid Highlight;
+	}
+}

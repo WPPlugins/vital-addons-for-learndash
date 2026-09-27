@@ -1,0 +1,8 @@
+/*
+ * LearnDash emits the Vital Addons marker immediately before the queried
+ * course's Classic price cell.
+ */
+.lmscfp-hide-course-price-marker,
+.lmscfp-hide-course-price-marker + .ld-course-status-seg-price {
+	display: none !important;
+}

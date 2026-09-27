@@ -1,0 +1,386 @@
+.lmscfp-login,
+.lmscfp-login-logged-in {
+	--lmscfp-login-primary: var(--lmscfp-ui-accent);
+	--lmscfp-login-primary-dark: var(--lmscfp-ui-accent-dark);
+	--lmscfp-login-action: var(--lmscfp-ui-action);
+	--lmscfp-login-action-hover: var(--lmscfp-ui-action-hover);
+	--lmscfp-login-text: var(--lmscfp-ui-text);
+	--lmscfp-login-muted: var(--lmscfp-ui-muted);
+	--lmscfp-login-background: var(--lmscfp-ui-surface);
+	--lmscfp-login-border: var(--lmscfp-ui-border);
+	--lmscfp-login-soft: var(--lmscfp-ui-soft);
+	--lmscfp-login-focus: var(--lmscfp-ui-accent);
+	--lmscfp-login-shadow: var(--lmscfp-ui-shadow);
+	box-sizing: border-box;
+	width: min(100%, 480px);
+	max-width: 100%;
+	color: var(--lmscfp-login-text);
+	font-family: var(--lmscfp-ui-font);
+	font-size: 16px;
+	font-weight: 400;
+	letter-spacing: normal;
+	line-height: 1.55;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.lmscfp-login *,
+.lmscfp-login *::before,
+.lmscfp-login *::after,
+.lmscfp-login-logged-in *,
+.lmscfp-login-logged-in *::before,
+.lmscfp-login-logged-in *::after {
+	box-sizing: border-box;
+}
+
+.lmscfp-login--boxed,
+.lmscfp-login--modern {
+	position: relative;
+	padding: clamp(28px, 6vw, 42px);
+	border: 1px solid var(--lmscfp-login-border);
+	border-radius: var(--lmscfp-ui-radius);
+	background: var(--lmscfp-login-background);
+}
+
+.lmscfp-login--boxed {
+	box-shadow: var(--lmscfp-login-shadow);
+}
+
+.lmscfp-login--modern {
+	overflow: hidden;
+	box-shadow: var(--lmscfp-ui-shadow);
+}
+
+.lmscfp-login--modern::before {
+	position: absolute;
+	top: 0;
+	right: 0;
+	left: 0;
+	height: 5px;
+	background: var(--lmscfp-login-primary);
+	content: "";
+}
+
+.lmscfp-login h2 {
+	margin: 0 0 12px;
+	color: inherit;
+	font-family: inherit;
+	font-size: clamp(26px, 5vw, 32px);
+	font-weight: 650;
+	letter-spacing: normal;
+	line-height: 1.2;
+}
+
+.lmscfp-login--modern h2,
+.lmscfp-login--modern a {
+	color: var(--lmscfp-login-primary);
+}
+
+.lmscfp-login-description {
+	margin: 0 0 28px;
+	color: var(--lmscfp-login-muted);
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 1.55;
+}
+
+.lmscfp-auth-form > p {
+	margin: 0 0 20px;
+}
+
+.lmscfp-auth-form label {
+	display: block;
+	margin-bottom: 8px;
+	color: var(--lmscfp-login-text);
+	font-size: 14px;
+	font-weight: 600;
+	letter-spacing: normal;
+	line-height: 1.4;
+}
+
+.lmscfp-auth-form input[type="text"],
+.lmscfp-auth-form input[type="password"] {
+	display: block;
+	width: 100%;
+	min-height: 50px;
+	padding: 11px 14px;
+	border: 1px solid var(--lmscfp-login-border);
+	border-radius: var(--lmscfp-ui-radius);
+	color: var(--lmscfp-login-text);
+	font: 400 16px/1.4 var(--lmscfp-ui-font);
+	background: var(--lmscfp-login-background);
+	box-shadow: 0 1px 2px rgba(24, 32, 51, 0.03);
+	transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+.lmscfp-auth-form input[type="text"]:hover,
+.lmscfp-auth-form input[type="password"]:hover {
+	border-color: color-mix(in srgb, var(--lmscfp-login-border) 45%, var(--lmscfp-login-text));
+}
+
+.lmscfp-auth-form input[type="text"]:focus,
+.lmscfp-auth-form input[type="password"]:focus {
+	border-color: var(--lmscfp-login-primary);
+	outline: 0;
+	box-shadow: 0 0 0 4px var(--lmscfp-login-focus);
+}
+
+.lmscfp-auth-form__remember label {
+	display: inline-flex;
+	align-items: center;
+	gap: 9px;
+	margin: 0;
+	color: var(--lmscfp-login-muted);
+	font-weight: 450;
+	cursor: pointer;
+}
+
+.lmscfp-auth-form__remember input {
+	width: 18px;
+	height: 18px;
+	margin: 0;
+	accent-color: var(--lmscfp-login-primary);
+}
+
+.lmscfp-auth-form__submit button,
+.lmscfp-login-modal-trigger {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 50px;
+	padding: 12px 22px;
+	border: 1px solid transparent;
+	border-radius: var(--lmscfp-ui-radius);
+	color: var(--lmscfp-ui-action-text);
+	font: 600 15px/1 var(--lmscfp-ui-font);
+	letter-spacing: normal;
+	text-decoration: none;
+	background: var(--lmscfp-ui-action);
+	box-shadow: var(--lmscfp-ui-shadow);
+	cursor: pointer;
+	transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.lmscfp-login--boxed .lmscfp-auth-form__submit button,
+.lmscfp-login--modern .lmscfp-auth-form__submit button {
+	width: 100%;
+}
+
+.lmscfp-auth-form__submit button:hover,
+.lmscfp-login-modal-trigger:hover {
+	color: var(--lmscfp-ui-action-text);
+	text-decoration: none;
+	background: var(--lmscfp-ui-action-hover);
+	box-shadow: var(--lmscfp-ui-shadow);
+	transform: translateY(-1px);
+}
+
+.lmscfp-auth-form__submit button:active,
+.lmscfp-login-modal-trigger:active {
+	box-shadow: none;
+	transform: translateY(0);
+}
+
+.lmscfp-auth-form__submit button:disabled {
+	opacity: 0.58;
+	cursor: wait;
+	transform: none;
+}
+
+.lmscfp-auth-form__links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 12px 20px;
+	margin-top: 4px;
+	padding-top: 20px;
+	border-top: 1px solid var(--lmscfp-login-border);
+	font-size: 14px;
+}
+
+.lmscfp-auth-form__links a,
+.lmscfp-login-logged-in a {
+	color: var(--lmscfp-ui-accent-dark);
+	font-weight: 600;
+	text-decoration-line: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 3px;
+}
+
+.lmscfp-auth-form__links a:hover,
+.lmscfp-login-logged-in a:hover {
+	color: var(--lmscfp-ui-action-hover);
+	text-decoration-thickness: 2px;
+}
+
+.lmscfp-auth-notice,
+.lmscfp-auth-form__status:not(:empty) {
+	margin: 0 0 20px;
+	padding: 13px 15px;
+	border: 1px solid transparent;
+	border-radius: var(--lmscfp-ui-radius);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 1.5;
+}
+
+.lmscfp-auth-notice--error,
+.lmscfp-auth-form__status--error {
+	border-color: #f7c8ce;
+	border-inline-start: 4px solid #c52f45;
+	color: #852033;
+	background: #fff2f4;
+}
+
+.lmscfp-auth-notice--success,
+.lmscfp-auth-form__status--success {
+	border-color: #bfe5d3;
+	border-inline-start: 4px solid #17805c;
+	color: #126145;
+	background: #effaf5;
+}
+
+.lmscfp-login-logged-in {
+	padding: 20px 22px;
+	border: 1px solid var(--lmscfp-login-border);
+	border-radius: var(--lmscfp-ui-radius);
+	background: var(--lmscfp-login-background);
+	box-shadow: var(--lmscfp-ui-shadow);
+}
+
+.lmscfp-login-logged-in > :first-child {
+	margin-top: 0;
+}
+
+.lmscfp-login-logged-in > :last-child {
+	margin-bottom: 0;
+}
+
+.lmscfp-login-dialog {
+	width: min(560px, calc(100vw - 28px));
+	max-height: calc(100dvh - 28px);
+	padding: 0;
+	border: 0;
+	border-radius: var(--lmscfp-ui-radius);
+	background: transparent;
+	box-shadow: var(--lmscfp-ui-shadow);
+}
+
+.lmscfp-login-dialog::backdrop {
+	background: rgba(13, 19, 38, 0.6);
+	backdrop-filter: blur(2px);
+}
+
+.lmscfp-login-dialog--undimmed::backdrop {
+	background: transparent;
+	backdrop-filter: none;
+}
+
+.lmscfp-login-dialog__surface {
+	position: relative;
+	max-height: calc(100dvh - 28px);
+	padding: clamp(30px, 7vw, 48px);
+	overflow: auto;
+	border-radius: var(--lmscfp-ui-radius);
+	background: var(--lmscfp-ui-surface);
+	overscroll-behavior: contain;
+}
+
+.lmscfp-login-dialog__surface .lmscfp-login {
+	width: 100%;
+}
+
+.lmscfp-login-dialog__close {
+	position: absolute;
+	top: 12px;
+	right: 14px;
+	z-index: 2;
+	display: grid;
+	place-items: center;
+	width: 38px;
+	height: 38px;
+	padding: 0;
+	border: 1px solid var(--lmscfp-ui-border);
+	border-radius: 50%;
+	color: var(--lmscfp-ui-muted);
+	font-family: Arial, sans-serif;
+	font-size: 24px;
+	line-height: 1;
+	background: var(--lmscfp-ui-soft);
+	cursor: pointer;
+	transition: color 150ms ease, background-color 150ms ease, transform 150ms ease;
+}
+
+.lmscfp-login-dialog__close:hover {
+	color: var(--lmscfp-ui-text);
+	background: var(--lmscfp-ui-soft);
+	transform: rotate(4deg);
+}
+
+.lmscfp-auth-form button:focus-visible,
+.lmscfp-auth-form a:focus-visible,
+.lmscfp-login-logged-in a:focus-visible,
+.lmscfp-login-modal-trigger:focus-visible,
+.lmscfp-login-dialog__close:focus-visible {
+	outline: 3px solid var(--lmscfp-ui-accent);
+	outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+
+	.lmscfp-login--boxed,
+	.lmscfp-login--modern {
+		padding: 28px 22px;
+		border-radius: 16px;
+	}
+
+	.lmscfp-login h2 {
+		font-size: 26px;
+	}
+
+	.lmscfp-login-dialog__surface {
+		padding: 38px 18px 24px;
+		border-radius: 18px;
+	}
+
+	.lmscfp-auth-form__links {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+}
+
+@media (forced-colors: active) {
+
+	.lmscfp-login--boxed,
+	.lmscfp-login--modern,
+	.lmscfp-login-logged-in,
+	.lmscfp-auth-form input[type="text"],
+	.lmscfp-auth-form input[type="password"],
+	.lmscfp-auth-notice,
+	.lmscfp-auth-form__status:not(:empty),
+	.lmscfp-login-dialog__close {
+		border: 1px solid CanvasText;
+	}
+
+	.lmscfp-login--modern::before {
+		background: Highlight;
+	}
+
+	.lmscfp-auth-form__submit button,
+	.lmscfp-login-modal-trigger {
+		border-color: CanvasText;
+		color: Canvas;
+		background: CanvasText;
+		box-shadow: none;
+		forced-color-adjust: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.lmscfp-login-dialog,
+	.lmscfp-login-dialog * {
+		scroll-behavior: auto !important;
+		transition: none !important;
+	}
+}

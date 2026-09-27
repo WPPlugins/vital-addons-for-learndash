@@ -1,0 +1,35 @@
+.lmscfp-user-groups {
+	box-sizing: border-box;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+}
+
+.lmscfp-user-groups .form-table {
+	table-layout: fixed;
+	width: 100%;
+}
+
+.lmscfp-user-groups .form-table th {
+	width: 220px;
+}
+
+.lmscfp-user-groups .form-table td,
+.lmscfp-user-groups .form-table th {
+	box-sizing: border-box;
+}
+
+.lmscfp-user-groups ul {
+	margin-bottom: 0;
+	margin-top: 0;
+}
+
+@media screen and (max-width: 782px) {
+
+	.lmscfp-user-groups .form-table td,
+	.lmscfp-user-groups .form-table th {
+		display: block;
+		padding-left: 0;
+		padding-right: 0;
+		width: 100%;
+	}
+}

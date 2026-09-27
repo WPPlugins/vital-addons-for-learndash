@@ -1,0 +1,272 @@
+@font-face {
+	font-family: "LMSCFP Outfit";
+	font-display: swap;
+	font-style: normal;
+	font-weight: 100 900;
+	src: url(fonts/outfit/Outfit-Variable.woff2) format("woff2");
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance {
+	--lmscfp-ui-accent: var(--ld-color-brand-primary, var(--wp--preset--color--primary, #235af3));
+	--lmscfp-ui-accent-dark: #1746c4;
+	--lmscfp-ui-action: var(--ld-color-brand-primary, var(--wp--preset--color--primary, #235af3));
+	--lmscfp-ui-action-contrast: var(--lmscfp-ui-accent-dark);
+	--lmscfp-ui-action-hover: color-mix(in srgb, var(--lmscfp-ui-action) 82%, #111827);
+	--lmscfp-ui-action-text: var(--ld-color-text-white, #fff);
+	--lmscfp-ui-text: var(--ld-color-text, var(--wp--preset--color--contrast, inherit));
+	--lmscfp-ui-muted: color-mix(in srgb, currentcolor 70%, transparent);
+	--lmscfp-ui-surface: var(--ld-color-system-light-3, var(--wp--preset--color--base, #fff));
+	--lmscfp-ui-soft: var(--ld-color-system-light-2, color-mix(in srgb, var(--lmscfp-ui-accent) 7%, transparent));
+	--lmscfp-ui-border: var(--ld-color-system-border, color-mix(in srgb, currentcolor 22%, transparent));
+	--lmscfp-ui-font: inherit;
+	--lmscfp-ui-radius: var(--ld-border-radius, 8px);
+	--lmscfp-ui-button-radius: var(--ld-border-radius, 8px);
+	--lmscfp-ui-body-size: inherit;
+	--lmscfp-ui-heading-size: inherit;
+	--lmscfp-ui-button-size: inherit;
+	--lmscfp-ui-body-weight: inherit;
+	--lmscfp-ui-heading-weight: inherit;
+	--lmscfp-ui-button-weight: inherit;
+	--lmscfp-ui-line-height: inherit;
+	--lmscfp-ui-space: 1rem;
+	--lmscfp-ui-shadow: none;
+	color: var(--lmscfp-ui-text);
+	font-family: var(--lmscfp-ui-font);
+	font-size: var(--lmscfp-ui-body-size);
+	font-weight: var(--lmscfp-ui-body-weight);
+	line-height: var(--lmscfp-ui-line-height);
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--brand {
+	--lmscfp-ui-accent: #fb4365;
+	--lmscfp-ui-accent-dark: #d52d4d;
+	--lmscfp-ui-action: #d52d4d;
+	--lmscfp-ui-action-contrast: #d52d4d;
+	--lmscfp-ui-action-hover: #b82443;
+	--lmscfp-ui-action-text: #fff;
+	--lmscfp-ui-text: #202638;
+	--lmscfp-ui-muted: #596276;
+	--lmscfp-ui-surface: #fff;
+	--lmscfp-ui-soft: #fff2f5;
+	--lmscfp-ui-border: #e3e8f1;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--custom {
+	--lmscfp-ui-action-hover: var(--lmscfp-ui-accent-dark);
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--font-outfit {
+	--lmscfp-ui-font: "LMSCFP Outfit", -apple-system, "BlinkMacSystemFont", "Segoe UI", sans-serif;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--font-system {
+	--lmscfp-ui-font: -apple-system, "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica", "Arial", sans-serif;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--radius-square {
+	--lmscfp-ui-radius: 0;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--radius-soft {
+	--lmscfp-ui-radius: 8px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--radius-rounded {
+	--lmscfp-ui-radius: 16px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--radius-extra {
+	--lmscfp-ui-radius: 24px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-radius-square {
+	--lmscfp-ui-button-radius: 0;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-radius-soft {
+	--lmscfp-ui-button-radius: 8px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-radius-rounded {
+	--lmscfp-ui-button-radius: 16px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-radius-extra {
+	--lmscfp-ui-button-radius: 24px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-radius-pill {
+	--lmscfp-ui-button-radius: 999px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--body-14 {
+	--lmscfp-ui-body-size: 14px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--body-16 {
+	--lmscfp-ui-body-size: 16px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--body-18 {
+	--lmscfp-ui-body-size: 18px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--body-20 {
+	--lmscfp-ui-body-size: 20px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--heading-22 {
+	--lmscfp-ui-heading-size: 22px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--heading-26 {
+	--lmscfp-ui-heading-size: 26px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--heading-30 {
+	--lmscfp-ui-heading-size: 30px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--heading-36 {
+	--lmscfp-ui-heading-size: 36px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--heading-42 {
+	--lmscfp-ui-heading-size: 42px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-13 {
+	--lmscfp-ui-button-size: 13px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-14 {
+	--lmscfp-ui-button-size: 14px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-15 {
+	--lmscfp-ui-button-size: 15px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-16 {
+	--lmscfp-ui-button-size: 16px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-18 {
+	--lmscfp-ui-button-size: 18px;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--body-weight-400 {
+	--lmscfp-ui-body-weight: 400;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--body-weight-500 {
+	--lmscfp-ui-body-weight: 500;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--heading-weight-600 {
+	--lmscfp-ui-heading-weight: 600;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--heading-weight-700 {
+	--lmscfp-ui-heading-weight: 700;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-weight-600 {
+	--lmscfp-ui-button-weight: 600;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-weight-700 {
+	--lmscfp-ui-button-weight: 700;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--line-compact {
+	--lmscfp-ui-line-height: 1.35;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--line-comfortable {
+	--lmscfp-ui-line-height: 1.55;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--line-relaxed {
+	--lmscfp-ui-line-height: 1.75;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--spacing-compact {
+	--lmscfp-ui-space: 0.75rem;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--spacing-standard {
+	--lmscfp-ui-space: 1rem;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--spacing-roomy {
+	--lmscfp-ui-space: 1.5rem;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance :is(h1, h2, h3, h4, h5, h6),
+:where([data-lmscfp-component]).lmscfp-appearance:is(h1, h2, h3, h4, h5, h6) {
+	font-size: var(--lmscfp-ui-heading-size);
+	font-weight: var(--lmscfp-ui-heading-weight);
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance :is(button, [type="button"], [type="submit"], .button),
+:where([data-lmscfp-component]).lmscfp-appearance:is(button, [type="button"], [type="submit"], .button) {
+	border-radius: var(--lmscfp-ui-button-radius);
+	font-size: var(--lmscfp-ui-button-size);
+	font-weight: var(--lmscfp-ui-button-weight);
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-style-outline :is(button, [type="button"], [type="submit"], .button),
+:where([data-lmscfp-component]).lmscfp-appearance--button-style-outline:is(button, [type="button"], [type="submit"], .button) {
+	background: transparent;
+	border-color: var(--lmscfp-ui-action-contrast);
+	color: var(--lmscfp-ui-action-contrast);
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--button-style-soft :is(button, [type="button"], [type="submit"], .button),
+:where([data-lmscfp-component]).lmscfp-appearance--button-style-soft:is(button, [type="button"], [type="submit"], .button) {
+	background: var(--lmscfp-ui-soft);
+	border-color: var(--lmscfp-ui-border);
+	color: var(--lmscfp-ui-action-contrast);
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--notice-style-soft {
+	border-color: transparent;
+	background: var(--lmscfp-ui-soft);
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--notice-style-minimal {
+	border-color: transparent;
+	background: transparent;
+	box-shadow: none;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--shadow-none {
+	--lmscfp-ui-shadow: none;
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--shadow-subtle {
+	--lmscfp-ui-shadow: 0 8px 24px color-mix(in srgb, var(--lmscfp-ui-text) 10%, transparent);
+}
+
+:where([data-lmscfp-component]).lmscfp-appearance--shadow-elevated {
+	--lmscfp-ui-shadow: 0 18px 48px color-mix(in srgb, var(--lmscfp-ui-text) 16%, transparent);
+}
+
+@media (forced-colors: active) {
+
+	:where([data-lmscfp-component]).lmscfp-appearance {
+		--lmscfp-ui-accent: LinkText;
+		--lmscfp-ui-accent-dark: LinkText;
+		--lmscfp-ui-action: ButtonFace;
+		--lmscfp-ui-action-contrast: LinkText;
+		--lmscfp-ui-action-hover: ButtonFace;
+		--lmscfp-ui-action-text: ButtonText;
+		--lmscfp-ui-text: CanvasText;
+		--lmscfp-ui-muted: CanvasText;
+		--lmscfp-ui-surface: Canvas;
+		--lmscfp-ui-soft: Canvas;
+		--lmscfp-ui-border: CanvasText;
+		--lmscfp-ui-shadow: none;
+	}
+}
