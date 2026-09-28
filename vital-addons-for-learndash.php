@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       Vital Addons for LearnDash
+ * Plugin Name:       Vital Addons for LearnDash – Free Course Toolkit
  * Description:       Practical, modular controls for LearnDash sites, managed from one focused screen.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Author:            LmsCrafter.com
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LMSCFP_VERSION', '1.0.1' );
+define( 'LMSCFP_VERSION', '1.0.2' );
 define( 'LMSCFP_FILE', __FILE__ );
 define( 'LMSCFP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'LMSCFP_URL', plugin_dir_url( __FILE__ ) );

@@ -1,10 +1,10 @@
-=== Vital Addons for LearnDash ===
+=== Vital Addons for LearnDash – Free Course Toolkit ===
 Contributors: lmscrafter, mmubashirtaqi
 Tags: learndash, lms, course completion, certificates, login
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -175,11 +175,20 @@ PHP, JavaScript and CSS are included as readable source in the plugin ZIP. No co
 
 == Screenshots ==
 
-1. Explore 36 free modules with search and category filters, starting with course completion automation.
-2. Module settings with Cancel and Apply controls; page-level Save persists staged settings.
-3. Shared Design settings and the learner preview.
+1. 36 free add-ons in one searchable dashboard. Choose individual modules and review settings before saving.
+2. Visit-based and form-triggered completion are included free in Vital Addons; comparable workflows are offered in Uncanny Toolkit Pro. Form integrations differ, and LearnDash and any paid form builder are separate.
+3. Front-end login and password recovery using the plugin's Boxed template and LMS Crafter styling. Component demonstration.
+4. Resume Learning, Breadcrumbs and Certificate Controls help learners navigate courses and find certificates they have earned.
+5. Course messages, button labels and supported Focus Mode settings, with the Focus Mode controls shown.
+6. Bulk Course Access provides preview, explicit confirmation, batched Open-to-Closed conversion and rollback. Setup view shown; no conversion has been run.
+7. Shared colors and a responsive component preview. Design settings apply to learner-facing components owned by Vital Addons.
 
 == Changelog ==
+
+= 1.0.2 =
+* Updated the plugin display name to Vital Addons for LearnDash – Free Course Toolkit.
+* Refreshed the WordPress.org screenshot gallery to introduce the 36 free modules and their settings.
+* Module behavior and saved settings are unchanged.
 
 = 1.0.1 =
 * Hardened verification, authentication throttling, password reset and redirect handling.
@@ -195,6 +204,9 @@ PHP, JavaScript and CSS are included as readable source in the plugin ZIP. No co
 * Included privacy export/erasure, preserve-by-default uninstall and readable source with third-party license notices.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Updated plugin display name and WordPress.org gallery. All 36 free modules and your saved settings are unchanged.
 
 = 1.0.0 =
 Initial submission. Existing settings are retained; newly added modules default to disabled. Back up your site before upgrading.

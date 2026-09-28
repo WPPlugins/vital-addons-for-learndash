@@ -2,7 +2,7 @@
 # This file is distributed under GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Vital Addons for LearnDash 1.0.1\n"
+"Project-Id-Version: Vital Addons for LearnDash 1.0.2\n"
 "Report-Msgid-Bugs-To: https://lmscrafter.com/\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,12 +16,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: vital-addons-for-learndash.php
-#: src/Admin/ControlsPage.php:81
-#: src/Admin/ControlsPage.php:131
-#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:159
-#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:382
-#: src/Privacy/PrivacyIntegration.php:186
-msgid "Vital Addons for LearnDash"
+msgid "Vital Addons for LearnDash – Free Course Toolkit"
 msgstr ""
 
 #. Description of the plugin
@@ -38,6 +33,14 @@ msgstr ""
 #. Author URI of the plugin
 #: vital-addons-for-learndash.php
 msgid "https://lmscrafter.com/"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:81
+#: src/Admin/ControlsPage.php:131
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:159
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:382
+#: src/Privacy/PrivacyIntegration.php:186
+msgid "Vital Addons for LearnDash"
 msgstr ""
 
 #: src/Admin/ControlsPage.php:82
