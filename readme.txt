@@ -4,7 +4,7 @@ Tags: education, elearning, learndash, learning, lms
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -202,6 +202,11 @@ PHP, JavaScript and CSS are included as readable source in the plugin ZIP, and n
 
 == Changelog ==
 
+= 1.0.3.1 =
+* Keep the settings header above notices and collect other plugins' page notices in a collapsible Site notices section.
+* Keep Vital Addons save, error and Email Sandbox safety notices visible below the header.
+* Rename the Installed Plugins action link from Modules to Settings.
+
 = 1.0.3 =
 * Renamed the plugin to Vital Addons for LearnDash.
 * Added WordPress.org support forum links to the Help menu and to every module's Details dialog.
@@ -229,6 +234,9 @@ PHP, JavaScript and CSS are included as readable source in the plugin ZIP, and n
 * Included privacy export/erasure, preserve-by-default uninstall and readable source with third-party license notices.
 
 == Upgrade Notice ==
+
+= 1.0.3.1 =
+Keeps the settings header clear and adds a Settings link on the Installed Plugins screen. Module behavior and saved settings are unchanged.
 
 = 1.0.3 =
 Adds support forum links and makes more labels translatable. Module behavior and saved settings are unchanged.

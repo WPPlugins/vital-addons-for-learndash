@@ -8,6 +8,48 @@
 
 	root.classList.add( 'lmscfp-js' );
 
+	// Keep the product header first without removing any plugin's notice hooks.
+	const noticePanel = root.querySelector( '[data-lmscfp-site-notices]' );
+	const noticeList = root.querySelector( '[data-lmscfp-site-notice-list]' );
+	const pageNotices = root.querySelector( '[data-lmscfp-page-notices]' );
+	const noticeCount = root.querySelector( '[data-lmscfp-notice-count]' );
+	const adminContent = root.closest( '#wpbody-content' );
+	if ( noticePanel && noticeList && pageNotices && adminContent ) {
+		const collectNotices = () => {
+			adminContent
+				.querySelectorAll( '.notice, .updated, .error, .update-nag' )
+				.forEach( ( notice ) => {
+					// Only collect page-level notices, never messages inside a form,
+					// module, dialog or an unrelated plugin's nested interface.
+					if (
+						notice.parentElement !== adminContent &&
+						notice.parentElement !== root
+					) {
+						return;
+					}
+					notice.classList.add( 'inline' );
+					const owned = notice.matches(
+						'.lmscfp-notice, .lmscfp-email-sandbox-notice'
+					);
+					( owned ? pageNotices : noticeList ).appendChild( notice );
+				} );
+			pageNotices.querySelectorAll( '.notice' ).forEach( ( notice ) => {
+				notice.classList.add( 'inline' );
+			} );
+			const count = noticeList.children.length;
+			noticePanel.hidden = count === 0;
+			if ( noticeCount ) {
+				noticeCount.textContent = count ? `(${ count })` : '';
+			}
+		};
+		collectNotices();
+		// WordPress and other plugins can insert notices after page load.
+		const noticeObserver = new window.MutationObserver( collectNotices );
+		[ adminContent, root, noticeList ].forEach( ( container ) => {
+			noticeObserver.observe( container, { childList: true } );
+		} );
+	}
+
 	const designForm = root.querySelector( '[data-design-form]' );
 	if ( designForm ) {
 		const designInputs = Array.from(

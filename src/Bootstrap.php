@@ -147,7 +147,7 @@ final class Bootstrap {
 	}
 
 	/**
-	 * Add a direct Modules link on the Plugins screen.
+	 * Add a direct Settings link on the Plugins screen.
 	 *
 	 * @param array $links Existing action links.
 	 * @return array
@@ -160,7 +160,7 @@ final class Bootstrap {
 			sprintf(
 				'<a href="%1$s">%2$s</a>',
 				esc_url( $url ),
-				esc_html__( 'Modules', 'vital-addons-for-learndash' )
+				esc_html__( 'Settings', 'vital-addons-for-learndash' )
 			)
 		);
 

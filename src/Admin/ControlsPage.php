@@ -165,9 +165,6 @@ final class ControlsPage {
 			data-state-inactive="<?php echo esc_attr__( 'Inactive', 'vital-addons-for-learndash' ); ?>"
 			data-state-needs-setup="<?php echo esc_attr__( 'Needs setup', 'vital-addons-for-learndash' ); ?>"
 		>
-			<h1 class="screen-reader-text"><?php echo esc_html( $product_name ); ?></h1>
-			<?php $this->render_notice( $notice ); ?>
-			<?php $this->maybe_render_rating_prompt( $view, $counts['active'] ); ?>
 
 			<header class="lmscfp-hero">
 				<div class="lmscfp-hero-copy">
@@ -198,6 +195,16 @@ final class ControlsPage {
 					<div><strong><?php echo esc_html( $this->compatibility->learndash_version() ? $this->compatibility->learndash_version() : '—' ); ?></strong><span><?php esc_html_e( 'LearnDash', 'vital-addons-for-learndash' ); ?></span></div>
 				</div>
 			</header>
+			<h1 class="screen-reader-text"><?php echo esc_html( $product_name ); ?></h1>
+			<hr class="wp-header-end">
+			<div class="lmscfp-page-notices" data-lmscfp-page-notices>
+				<?php $this->render_notice( $notice ); ?>
+				<?php $this->maybe_render_rating_prompt( $view, $counts['active'] ); ?>
+			</div>
+			<details class="lmscfp-site-notices" data-lmscfp-site-notices hidden>
+				<summary><?php esc_html_e( 'Site notices', 'vital-addons-for-learndash' ); ?> <span data-lmscfp-notice-count></span></summary>
+				<div data-lmscfp-site-notice-list></div>
+			</details>
 
 			<nav class="lmscfp-primary-tabs" aria-label="<?php echo esc_attr__( 'Vital Addons sections', 'vital-addons-for-learndash' ); ?>">
 				<a href="<?php echo esc_url( admin_url( 'admin.php?page=vital-addons-for-learndash' ) ); ?>" <?php echo 'modules' === $view ? 'aria-current="page"' : ''; ?>><?php echo empty( $extension_tabs ) ? esc_html__( 'Modules', 'vital-addons-for-learndash' ) : esc_html__( 'Free Modules', 'vital-addons-for-learndash' ); ?></a>
