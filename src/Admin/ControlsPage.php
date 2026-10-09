@@ -15,10 +15,26 @@ use LMSCrafter\FeaturePack\Modules\Registry;
 use LMSCrafter\FeaturePack\Settings\DesignRepository;
 use LMSCrafter\FeaturePack\Settings\Repository;
 use LMSCrafter\FeaturePack\Settings\SchemaValidator;
+use LMSCrafter\FeaturePack\Support\SiteScopedUserMeta;
 
 defined( 'ABSPATH' ) || exit;
 
 final class ControlsPage {
+	/** WordPress.org support forum, the free plugin's public help channel. */
+	const SUPPORT_URL = 'https://wordpress.org/support/plugin/vital-addons-for-learndash/';
+
+	/** WordPress.org review form for the free plugin. */
+	const REVIEW_URL = 'https://wordpress.org/support/plugin/vital-addons-for-learndash/reviews/#new-post';
+
+	/** Site option recording when this screen first showed an active module. */
+	const RATING_STARTED_OPTION = 'lmscfp_rating_prompt_started';
+
+	/** Site-scoped user meta recording that an administrator dismissed the review prompt. */
+	const RATING_DISMISSED_META = '_lmscfp_rating_prompt_dismissed';
+
+	/** Fourteen days, in seconds, before the review prompt can appear. */
+	const RATING_DELAY = 1209600;
+
 	/** @var Registry */
 	private $registry;
 	/** @var Repository */
@@ -67,6 +83,7 @@ final class ControlsPage {
 	 */
 	public function register() {
 		add_action( 'admin_menu', array( $this, 'add_menu' ), 90 );
+		add_action( 'admin_post_lmscfp_dismiss_rating_prompt', array( $this, 'dismiss_rating_prompt' ) );
 	}
 
 	/**
@@ -150,6 +167,7 @@ final class ControlsPage {
 		>
 			<h1 class="screen-reader-text"><?php echo esc_html( $product_name ); ?></h1>
 			<?php $this->render_notice( $notice ); ?>
+			<?php $this->maybe_render_rating_prompt( $view, $counts['active'] ); ?>
 
 			<header class="lmscfp-hero">
 				<div class="lmscfp-hero-copy">
@@ -294,6 +312,7 @@ final class ControlsPage {
 				<div class="lmscfp-resource-popover lmscfp-resource-popover--help">
 					<strong><?php esc_html_e( 'Using Vital Addons', 'vital-addons-for-learndash' ); ?></strong>
 					<p><?php esc_html_e( 'Enable a module, open Settings when available, then use Save changes. Details gives a short explanation without leaving this screen.', 'vital-addons-for-learndash' ); ?></p>
+					<a href="<?php echo esc_url( self::SUPPORT_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Ask in the support forum', 'vital-addons-for-learndash' ); ?><span class="screen-reader-text"> <?php esc_html_e( '(opens in a new tab)', 'vital-addons-for-learndash' ); ?></span></a>
 					<?php if ( $this->compatibility->has_learndash() ) : ?>
 						<a href="<?php echo esc_url( admin_url( 'admin.php?page=learndash-help' ) ); ?>"><?php esc_html_e( 'Open LearnDash Help', 'vital-addons-for-learndash' ); ?></a>
 					<?php endif; ?>
@@ -467,6 +486,7 @@ final class ControlsPage {
 							</dl>
 						</div>
 						<footer class="lmscfp-settings-dialog__footer lmscfp-details-dialog__footer">
+							<a class="lmscfp-details-dialog__help" href="<?php echo esc_url( self::SUPPORT_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Questions? Ask in the support forum', 'vital-addons-for-learndash' ); ?><span class="screen-reader-text"> <?php esc_html_e( '(opens in a new tab)', 'vital-addons-for-learndash' ); ?></span></a>
 							<button type="button" class="button button-primary" data-details-close><?php esc_html_e( 'Close', 'vital-addons-for-learndash' ); ?></button>
 						</footer>
 					</div>
@@ -1232,6 +1252,72 @@ final class ControlsPage {
 		);
 
 		return isset( $labels[ $state ] ) ? $labels[ $state ] : $state;
+	}
+
+	/**
+	 * Ask for a WordPress.org review once Vital Addons has been in use for two weeks.
+	 *
+	 * The prompt appears only on this screen, only to administrators who can
+	 * manage the plugin, and never again once dismissed. No reward is offered.
+	 *
+	 * @param string $view   Current Vital Addons view.
+	 * @param int    $active Number of active modules on this screen.
+	 * @return void
+	 */
+	private function maybe_render_rating_prompt( $view, $active ) {
+		if ( 'modules' !== $view || (int) $active < 1 ) {
+			return;
+		}
+
+		$started = absint( get_option( self::RATING_STARTED_OPTION, 0 ) );
+		if ( $started <= 0 ) {
+			add_option( self::RATING_STARTED_OPTION, time(), '', false );
+			return;
+		}
+
+		if ( time() - $started < self::RATING_DELAY ) {
+			return;
+		}
+
+		$user_id = get_current_user_id();
+		if ( $user_id <= 0 || '' !== (string) get_user_meta( $user_id, SiteScopedUserMeta::key( self::RATING_DISMISSED_META ), true ) ) {
+			return;
+		}
+		?>
+		<div class="notice notice-info lmscfp-notice lmscfp-rating-prompt">
+			<p>
+				<strong><?php esc_html_e( 'Is Vital Addons helping your LearnDash site?', 'vital-addons-for-learndash' ); ?></strong>
+				<?php esc_html_e( 'A short review on WordPress.org helps other course creators find it. It takes about a minute.', 'vital-addons-for-learndash' ); ?>
+			</p>
+			<form class="lmscfp-rating-prompt__actions" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+				<input type="hidden" name="action" value="lmscfp_dismiss_rating_prompt">
+				<?php wp_nonce_field( 'lmscfp_dismiss_rating_prompt', 'lmscfp_rating_nonce' ); ?>
+				<a class="button button-primary" href="<?php echo esc_url( self::REVIEW_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Leave a review', 'vital-addons-for-learndash' ); ?><span class="screen-reader-text"> <?php esc_html_e( '(opens in a new tab)', 'vital-addons-for-learndash' ); ?></span></a>
+				<button type="submit" class="button-link"><?php esc_html_e( 'Don’t show this again', 'vital-addons-for-learndash' ); ?></button>
+			</form>
+		</div>
+		<?php
+	}
+
+	/**
+	 * Remember that the current administrator dismissed the review prompt on this site.
+	 *
+	 * @return void
+	 */
+	public function dismiss_rating_prompt() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_die(
+				esc_html__( 'You are not allowed to manage Vital Addons.', 'vital-addons-for-learndash' ),
+				'',
+				array( 'response' => 403 )
+			);
+		}
+
+		check_admin_referer( 'lmscfp_dismiss_rating_prompt', 'lmscfp_rating_nonce' );
+		update_user_meta( get_current_user_id(), SiteScopedUserMeta::key( self::RATING_DISMISSED_META ), time() );
+
+		wp_safe_redirect( admin_url( 'admin.php?page=vital-addons-for-learndash' ) );
+		exit;
 	}
 
 	/**

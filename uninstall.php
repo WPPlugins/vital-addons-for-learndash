@@ -80,13 +80,14 @@ $lmscfp_cleanup_current_site = static function () use ( $lmscfp_site_meta_key ) 
 
 	delete_option( 'lmscfp_settings' );
 	delete_option( 'lmscfp_design' );
+	delete_option( 'lmscfp_rating_prompt_started' );
 	delete_option( 'widget_lmscfp_earned_certificates' );
 
 	foreach ( array( '_lmscfp_autocomplete_on_visit', '_lmscfp_not_enrolled_redirect', '_lmscfp_prerequisite_cta_destination', '_lmscfp_nav_visibility', '_lmscfp_bulk_access_token' ) as $lmscfp_post_meta_key ) {
 		delete_post_meta_by_key( $lmscfp_post_meta_key );
 	}
 
-	foreach ( array( '_lmscfp_resume_learning', '_lmscfp_account_verified', '_lmscfp_expired_review', '_lmscfp_bulk_access_job' ) as $lmscfp_user_meta_key ) {
+	foreach ( array( '_lmscfp_resume_learning', '_lmscfp_account_verified', '_lmscfp_expired_review', '_lmscfp_bulk_access_job', '_lmscfp_rating_prompt_dismissed' ) as $lmscfp_user_meta_key ) {
 		delete_metadata( 'user', 0, $lmscfp_site_meta_key( $lmscfp_user_meta_key ), '', true );
 	}
 };

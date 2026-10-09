@@ -1,11 +1,11 @@
 <?php
 /**
- * Plugin Name:       Vital Addons for LearnDash – Free Course Toolkit
- * Description:       Practical, modular controls for LearnDash sites, managed from one focused screen.
- * Version:           1.0.2
+ * Plugin Name:       Vital Addons for LearnDash
+ * Description:       Free LearnDash toolkit with 36 add-ons: autocomplete lessons, front-end login and redirects, certificates, resume button, breadcrumbs, Focus Mode.
+ * Version:           1.0.3
  * Requires at least: 6.7
  * Requires PHP:      7.4
- * Author:            LmsCrafter.com
+ * Author:            LMSCrafter
  * Author URI:        https://lmscrafter.com/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LMSCFP_VERSION', '1.0.2' );
+define( 'LMSCFP_VERSION', '1.0.3' );
 define( 'LMSCFP_FILE', __FILE__ );
 define( 'LMSCFP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'LMSCFP_URL', plugin_dir_url( __FILE__ ) );

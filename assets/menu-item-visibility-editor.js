@@ -27,7 +27,7 @@
 	const InspectorControls = wp.blockEditor.InspectorControls;
 	const PanelBody = wp.components.PanelBody;
 	const SelectControl = wp.components.SelectControl;
-	const translate = wp.i18n.__;
+	const { __ } = wp.i18n;
 
 	wp.hooks.addFilter(
 		'blocks.registerBlockType',
@@ -74,14 +74,14 @@
 					createElement(
 						PanelBody,
 						{
-							title: translate(
+							title: __(
 								'Vital Addons visibility',
 								'vital-addons-for-learndash'
 							),
 							initialOpen: true,
 						},
 						createElement( SelectControl, {
-							label: translate(
+							label: __(
 								'Display mode',
 								'vital-addons-for-learndash'
 							),
@@ -92,21 +92,21 @@
 								: 'everyone',
 							options: [
 								{
-									label: translate(
+									label: __(
 										'Everyone',
 										'vital-addons-for-learndash'
 									),
 									value: 'everyone',
 								},
 								{
-									label: translate(
+									label: __(
 										'Logged-in users',
 										'vital-addons-for-learndash'
 									),
 									value: 'logged-in',
 								},
 								{
-									label: translate(
+									label: __(
 										'Logged-out users',
 										'vital-addons-for-learndash'
 									),
@@ -121,7 +121,7 @@
 										? value
 										: 'everyone',
 								} ),
-							help: translate(
+							help: __(
 								'Hidden submenus also hide every nested item.',
 								'vital-addons-for-learndash'
 							),

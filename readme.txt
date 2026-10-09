@@ -1,189 +1,214 @@
-=== Vital Addons for LearnDash – Free Course Toolkit ===
+=== Vital Addons for LearnDash ===
 Contributors: lmscrafter, mmubashirtaqi
-Tags: learndash, lms, course completion, certificates, login
+Tags: education, elearning, learndash, learning, lms
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-36 free LearnDash add-ons for course completion, certificates, front-end login, Focus Mode and navigation. Create your own learner experience.
+Free LearnDash toolkit with 36 add-ons: autocomplete lessons, front-end login and redirects, certificates, resume button, breadcrumbs, Focus Mode.
 
 == Description ==
 
-Vital Addons for LearnDash is a free LearnDash toolkit with 36 optional add-ons for course completion, learner navigation, front-end login, certificates and site administration. Build the learning experience your courses need from one searchable dashboard.
+**Vital Addons is a free LearnDash toolkit: 36 add-ons you switch on one at a time.** Autocomplete lessons and topics, keep login on your own site, send learners back to where they left off, show their earned certificates and fine-tune LearnDash Focus Mode, without installing a separate LearnDash extension for every small change.
 
-Automate repetitive course tasks, help students pick up where they left off, and customize your course site without managing a separate plugin for every small change. Every module starts disabled, so you choose which tools to enable.
+Every module starts disabled. Turn on the ones you need, read the setup notes in each module's Details dialog, and save. There is no license key, trial period or usage quota: all 36 modules are free.
 
-All 36 modules are included without a license key, trial period or usage quota. LearnDash is a separate commercial plugin required for course-related modules. Some optional integrations require their own paid plugins. The general WordPress utilities also work without LearnDash.
+= The modules people turn on first =
 
-= What can you do with Vital Addons? =
+* **Autocomplete lessons and topics.** Mark LearnDash lessons and topics complete automatically when a learner visits them, passes a quiz, has a quiz graded manually, or submits a connected form (Gravity Forms, Elementor Pro Forms or Contact Form 7). Per-step overrides let you exclude any step.
+* **Front-end login.** Put the login, lost-password and password-reset forms on your own pages, add an optional modal login, login/logout menu links and safe login and logout redirects.
+* **Resume Learning and Breadcrumbs.** Give learners a resume button that returns them to their last course step, and a breadcrumb trail from course to lesson to topic, as a shortcode or block.
+* **Certificate Controls.** Show each learner the LearnDash certificates they have earned with a shortcode, block or widget.
+* **Focus Mode controls.** Set the welcome text, lesson expansion and comments in LearnDash Focus Mode, and control next-step navigation.
+* **Bulk Course Access.** Switch many Open courses to Closed in previewed, bounded batches, with a rollback if you change your mind.
 
-* **Automate lesson and topic completion.** Choose completion on eligible visits, after a quiz pass, after manual quiz grading or after an opted-in, supported form submission.
-* **Help learners find their next step.** Add resume links and breadcrumbs, adjust Focus Mode, and configure next-step navigation.
-* **Keep login on your course site.** Add front-end login, password recovery and reset forms, optional modal login, and login/logout menu links.
-* **Show learners their earned certificates.** Display certificates using a shortcode, block or widget, and choose which supported profile sections appear.
-* **Make course administration easier.** Customize messages and labels, control selected course settings, and preview bulk access-mode changes with a rollback option.
+Visit-based and manual-grading autocomplete are included free. See the FAQ for how Vital Addons compares with Uncanny Toolkit for LearnDash.
 
-= One dashboard, only the modules you choose =
+= Built to stay out of your way =
 
-Search and filter the module screen, open Details for setup guidance and limitations, and configure each module's Settings. Changes can be staged, reviewed and undone before saving. Bulk Course Access has its own explicit preview, confirmation and rollback workflow.
+* **One searchable dashboard.** Search and filter all 36 modules, open Details for setup guidance and limits, then configure Settings. Changes are staged, so you can review and undo them before saving.
+* **Only what you enable runs.** The module loader starts enabled modules when their dependencies are available. Admin scripts and styles load only on the Vital Addons settings screen.
+* **No phoning home.** No telemetry, license checks or remote asset requests. Fonts, scripts and styles are bundled locally.
+* **Consistent design.** The Design tab gives learner-facing components one look, with theme inheritance, presets and a responsive preview. Controls that change native LearnDash output keep LearnDash's own appearance.
+* **Privacy built in.** WordPress personal-data export and erasure cover Vital Addons learner data, and settings are preserved on uninstall unless you choose to delete them.
 
-Use the Design tab to give Vital Addons learner components a consistent appearance, with theme inheritance, presets and a responsive preview.
+= All 36 LearnDash add-ons =
 
-= LearnDash course completion automation =
+**Course completion automation**
 
-* Autocomplete on Visit — complete eligible lessons and topics, with per-step overrides.
-* Autocomplete After Quiz Grading — complete eligible parent steps after manual grading.
-* Autocomplete After Form Submission — connect opted-in forms to eligible course steps.
-* Autocomplete After Quiz Pass — complete eligible parent steps following a passing result.
+* Autocomplete on Visit: complete eligible lessons and topics when a learner visits, with per-step overrides.
+* Autocomplete After Quiz Pass: complete eligible parent steps after a passing quiz result.
+* Autocomplete After Quiz Grading: complete eligible parent steps after a quiz is graded manually.
+* Autocomplete After Form Submission: connect opted-in forms to eligible course steps.
 
-= Course controls =
+**Course controls**
 
-* Completion Message — customize the message after a course is complete.
-* Button Labels — configure Closed-course, Stripe and Course Grid labels.
-* Course Points Precision — format points using zero to four decimal places.
-* Classic Editor — choose LearnDash post types that use the Classic Editor.
-* Disable Mobile Autoplay — stop automatic LearnDash video playback on mobile.
-* Empty Course Message — customize empty course-list output.
-* Prerequisite Message — customize prerequisite text and an optional destination link.
-* Course Steps in Menus — expose supported lesson, topic and quiz types to menu management.
-* Course Taxonomy Archives — control supported category and tag archives.
-* Hide Course Price — hide the native course-price segment.
-* Sample Lesson Controls — require login and customize sample labels.
-* Not-Enrolled Redirect — choose a safe destination for a course's unenrolled visitors.
+* Completion Message: customize the message shown after a course is complete.
+* Button Labels: change Closed-course, Stripe and Course Grid button labels.
+* Course Points Precision: show course points with zero to four decimal places.
+* Classic Editor: choose which LearnDash post types use the Classic Editor.
+* Disable Mobile Autoplay: stop LearnDash videos autoplaying on mobile.
+* Empty Course Message: customize the text shown when a course list is empty.
+* Prerequisite Message: customize prerequisite text and add an optional link.
+* Course Steps in Menus: add lessons, topics and quizzes to navigation menus.
+* Course Taxonomy Archives: control LearnDash course category and tag archives.
+* Hide Course Price: hide the native course price.
+* Sample Lesson Controls: require login for sample lessons and rename the sample label.
+* Not-Enrolled Redirect: send visitors who are not enrolled in a course to a page you choose.
 
-= Focus Mode and navigation =
+**Focus Mode and navigation**
 
-* Focus Mode — configure welcome text, lesson expansion and comments.
-* Next-Step Controls — configure next-step navigation and optional runtime progression behavior.
-* Breadcrumbs — display the learning hierarchy using a shortcode or block.
-* Resume Learning — return learners to their last eligible course step.
+* Focus Mode: set welcome text, lesson expansion and comments.
+* Next-Step Controls: configure next-step navigation and optional progression behavior.
+* Breadcrumbs: show the course, lesson and topic trail with a shortcode or block.
+* Resume Learning: return learners to their last eligible course step.
 
-= Quiz, certificate and profile utilities =
+**Quizzes, certificates and profiles**
 
-* Admin Quiz Testing — allow administrator testing without changing saved quiz limits.
-* Continue After Failed Quiz — use LearnDash's native Continue button after failure.
-* Assignment & Essay Comments — control assignment comments and Dashboard Activity entries.
-* Profile Controls — choose which supported LearnDash profile sections are shown.
-* Certificate Controls — display earned certificates with a shortcode, block or widget.
+* Admin Quiz Testing: let administrators test quizzes without changing saved quiz limits.
+* Continue After Failed Quiz: show LearnDash's native Continue button after a failed attempt.
+* Assignment & Essay Comments: control assignment comments and Dashboard Activity entries.
+* Profile Controls: choose which LearnDash profile sections are shown.
+* Certificate Controls: display earned certificates with a shortcode, block or widget.
 
-= Login and WordPress utilities =
+**Login and WordPress utilities**
 
-* Email Sandbox — temporarily suppress outgoing email, with warnings and optional expiry.
-* Front End Login — provide login, password recovery, reset and optional modal forms.
-* Hide Admin Bar — control visibility for selected non-administrator roles.
-* Login/Logout Menu Links — provide dynamic authentication links.
-* Login/Logout Redirects — configure safe same-site destinations.
-* Menu Item Visibility — show items according to login state.
-* Login-State Content — display audience-specific shortcode or block content.
+* Front End Login: login, password recovery, reset and optional modal login forms.
+* Login/Logout Redirects: send users to safe same-site pages after login or logout.
+* Login/Logout Menu Links: add dynamic login and logout links to menus.
+* Menu Item Visibility: show menu items only to logged-in or logged-out users.
+* Login-State Content: show different shortcode or block content to logged-in and logged-out visitors.
+* Hide Admin Bar: hide the admin bar for selected non-administrator roles.
+* Email Sandbox: pause outgoing WordPress email while you test, with warnings and an optional expiry.
 
-= Access administration and email =
+**Access administration and email**
 
-* Completed-Step Access — allow selected completed-step review after native course expiry witnessed by the module.
-* Bulk Course Access — preview and convert selected Open courses to Closed in bounded batches, with conflict-aware rollback.
-* Access Mode Restrictions — restrict the access modes non-administrator course editors can choose.
-* ProPanel Email Sender — configure sender and Reply-To headers for the supported ProPanel email hook.
+* Completed-Step Access: let learners review completed steps after a course expires, for courses you select.
+* Bulk Course Access: preview and convert Open courses to Closed in batches, with conflict-aware rollback.
+* Access Mode Restrictions: limit which access modes non-administrator course editors can choose.
+* ProPanel Email Sender: set the sender and Reply-To for ProPanel emails.
 
-= Shared design controls =
+= Works with =
 
-Choose Use site theme, LMS Crafter or Custom. Adjust colors, typography, spacing, corners, shadows and messages with a responsive preview and contrast-safe fallbacks. The same settings appear in the Customizer when available. Controls that alter native LearnDash output inherit its existing appearance.
+LearnDash LMS is required for the course modules. Integrations have been verified with LearnDash 5.1.9 and 5.1.10. Optional modules work with LearnDash Course Grid, LearnDash ProPanel, Gravity Forms 2.5+, Elementor Pro Forms, Contact Form 7 and WP 2FA. The login, menu, admin bar and email utilities also work on sites without LearnDash.
 
-= Modular design and local assets =
+= Getting help =
 
-The module loader activates enabled modules when their dependencies are available. The control-panel scripts and styles load only on the Vital Addons settings page. Fonts, scripts and styles are bundled locally, with no telemetry or license checks.
+Ask in the [Vital Addons support forum](https://wordpress.org/support/plugin/vital-addons-for-learndash/). We answer questions there so the next person with the same question can find the answer. Each module also has setup notes and limits in its Details dialog.
 
-Vital Addons is developed by [LmsCrafter.com](https://lmscrafter.com/). It is not affiliated with, endorsed by, or sponsored by LearnDash.
+Vital Addons is developed by [LMSCrafter](https://lmscrafter.com/). It is not affiliated with, endorsed by, or sponsored by LearnDash.
 
 == Installation ==
 
-1. Upload the ZIP through Plugins → Add New → Upload Plugin, or upload the `vital-addons-for-learndash` directory to `/wp-content/plugins/`.
+1. In your dashboard, go to Plugins → Add New, search for "Vital Addons" and click Install Now. You can also upload the ZIP through Plugins → Add New → Upload Plugin.
 2. Activate Vital Addons for LearnDash.
-3. Open LearnDash LMS → Vital Addons. Without LearnDash, open Settings → Vital Addons.
-4. Read Details, configure Settings, enable the modules you need, and save.
-5. Use the Design tab to configure Vital Addons-owned learner components.
-6. Test the selected workflows on staging before enabling them for learners.
+3. Open LearnDash LMS → Vital Addons. On a site without LearnDash, open Settings → Vital Addons.
+4. Read a module's Details, configure its Settings, switch it on and save.
+5. Use the Design tab to style the learner-facing components that Vital Addons adds.
+6. Test new workflows on a staging site before enabling them for learners.
 
 == Frequently Asked Questions ==
 
 = Is Vital Addons a free alternative to Uncanny Toolkit for LearnDash? =
 
-Yes, for sites that need learner login, course navigation, earned certificates and lesson-completion automation. Vital Addons includes 36 free modules, including completion on eligible visits and after manual quiz grading — workflows offered in Uncanny Toolkit Pro. It also includes quiz-pass and supported form-submission completion, Focus Mode controls and shared design settings.
+Yes, for sites that need front-end login, course navigation, earned certificates and lesson autocomplete. All 36 modules are free, including completion on visit and after manual quiz grading, which Uncanny Toolkit offers in its Pro version. Vital Addons also includes quiz-pass and form-submission completion, Focus Mode controls and shared design settings.
 
-Feature details and supported integrations differ. Compare the modules your site uses before switching; settings and third-party shortcodes are not automatically migrated. See the form-builder requirements below.
+Feature details and supported integrations differ, so compare the modules your site uses before switching. Settings and third-party shortcodes are not migrated automatically.
 
-= Can I use Vital Addons with another LearnDash toolkit? =
+= Can LearnDash auto-complete a lesson when a learner opens it? =
 
-Vital Addons detects selected overlapping controls from Uncanny Toolkit and PowerPack for LearnDash. Enable one implementation of each behavior, disable overlapping controls, and test your chosen combination on staging.
+Yes. Turn on Autocomplete on Visit and eligible lessons and topics are marked complete when an enrolled learner opens them. Each lesson and topic can inherit the global setting, always autocomplete or never autocomplete, so steps that should keep the Mark Complete button still have it. LearnDash continues to enforce access, progression order, lesson timers, video progression, assignments and child quizzes; when it refuses completion, the native Mark Complete button stays in place.
+
+= Can I use Vital Addons alongside another LearnDash toolkit? =
+
+Yes. Vital Addons detects selected overlapping controls from Uncanny Toolkit and PowerPack for LearnDash. Keep one implementation of each behavior, turn off the overlapping control in the other plugin, and test the combination on staging.
+
+= Does it work without LearnDash? =
+
+The course modules need LearnDash, which is a separate commercial plugin. The login, menu visibility, admin bar, login-state content and email sandbox utilities also work on sites without LearnDash. Modules whose requirements are missing are shown as unavailable.
 
 = Are any modules enabled automatically? =
 
-No. All 36 modules default to disabled. Enabling a card does not run a bulk course conversion. Bulk Course Access requires a separate preview and explicit confirmation.
+No. All 36 modules start disabled. Enabling Bulk Course Access does not run a conversion: it requires its own preview and explicit confirmation.
 
 = What are the requirements? =
 
-WordPress 6.7 or newer and PHP 7.4 or newer. Course integrations have been verified with LearnDash 5.1.9 and 5.1.10; compatibility with older LearnDash releases has not been verified. Missing required APIs make the affected module unavailable. PHP 7.4 compatibility has been reviewed statically; local runtime verification uses PHP 8.1 and 8.2. LearnDash 5.1.9 has known upstream diagnostics on PHP 8.4–8.5, so use a PHP version supported by your LearnDash installation.
+WordPress 6.7 or newer and PHP 7.4 or newer. Course integrations have been verified with LearnDash 5.1.9 and 5.1.10; older LearnDash releases have not been verified. If a required API is missing, the affected module is unavailable. PHP 7.4 compatibility has been reviewed statically, and runtime testing uses PHP 8.1 and 8.2. LearnDash 5.1.9 has known upstream notices on PHP 8.4 and 8.5, so use a PHP version your LearnDash installation supports.
 
-Optional features require their owning plugin, such as Course Grid, supported form builders or ProPanel's email API. Settings show dependency availability.
+Optional modules need their own plugin, such as Course Grid, a supported form builder or ProPanel. The Settings screen shows which dependencies are available.
 
 = Which form builders are supported? =
 
-Adapters are included for Gravity Forms 2.5+, Elementor Pro's classic Form widget and Contact Form 7. Each form must explicitly opt in. Elementor Pro and Contact Form 7 have local integration evidence. The Gravity Forms adapter has not been verified against a licensed live installation; test your form workflow on staging. Elementor Atomic Forms, WPForms, Formidable Forms and Fluent Forms are not supported.
+Gravity Forms 2.5+, Elementor Pro's classic Form widget and Contact Form 7. Each form must opt in. Elementor Pro and Contact Form 7 have been tested locally; the Gravity Forms adapter has not yet been tested against a licensed live installation, so test your workflow on staging. Elementor Atomic Forms, WPForms, Formidable Forms and Fluent Forms are not supported.
 
 = Does Front End Login include CAPTCHA and two-factor authentication? =
 
-WordPress handles passwords, sessions and reset keys. CAPTCHA defaults to None. reCAPTCHA and Turnstile require a separate rendering and server-verification integration; Vital Addons does not include a working standalone provider connection. Selecting a provider without both adapters fails closed and shows Needs setup.
+WordPress still handles passwords, sessions and reset keys. CAPTCHA is off by default. reCAPTCHA and Turnstile need a separate rendering and server-verification integration; Vital Addons does not include a standalone provider connection, and a provider selected without both adapters fails closed and shows "Needs setup".
 
-CAPTCHA rendering adapters return allowlisted container, label, input and textarea markup. Inline scripts, event attributes and embedded frames are removed. Enqueue provider scripts through the WordPress script API; validate the submitted token in the server-verification adapter.
+CAPTCHA rendering adapters return allowlisted container, label, input and textarea markup. Inline scripts, event attributes and embedded frames are removed. Enqueue provider scripts through the WordPress script API and validate the submitted token in the server-verification adapter.
 
-The optional WP 2FA adapter hands authentication to that plugin's Native verification flow. REST verification, passkeys and arbitrary two-factor plugins are not claimed as supported. Test your enforcement policy and recovery route before replacing the core login page.
+The optional WP 2FA adapter hands authentication to that plugin's native verification flow. REST verification, passkeys and other two-factor plugins are not supported. Test your enforcement policy and recovery route before replacing the core login page.
 
 = What should I know about Email Sandbox? =
 
-It suppresses outgoing WordPress email while enabled. Persistent administrative warnings identify the active state. Do not enable it on a site where users depend on emailed login codes. Turn the module off to restore normal delivery. No email bodies or passwords are logged by Vital Addons.
+It stops outgoing WordPress email while it is on, and a persistent admin warning shows that it is active. Don't enable it on a site where users rely on emailed login codes. Turn the module off to restore normal delivery. Vital Addons does not log email bodies or passwords.
 
 = Does Completed-Step Access restore expired enrollments? =
 
-No. It permits review only for explicitly selected courses, completed published lessons/topics and a native expiry observed while the rule was active. It does not grant unfinished-step or quiz-attempt access, infer rights from old progress, or restore manually revoked enrollment. Configuration changes, deactivation and enrollment changes invalidate retained review rights.
+No. It allows review of completed, published lessons and topics only, for courses you select, after a native expiry that happened while the rule was active. It does not grant access to unfinished steps or quiz attempts, infer rights from old progress, or restore a manually revoked enrollment. Configuration changes, deactivation and enrollment changes remove retained review rights.
 
 = Can I undo Bulk Course Access? =
 
-The module keeps one operation journal per administrator and site. Confirm rollback to restore access modes that still match that operation. Intervening changes produce conflicts instead of being overwritten. Clearing history, erasing the administrator's Vital Addons data or choosing data deletion on uninstall removes that rollback journal. Page-level Undo does not undo an already applied bulk operation.
+Yes. The module keeps one operation journal per administrator and site. Confirm a rollback to restore access modes that still match that operation; changes made in between are reported as conflicts instead of being overwritten. Clearing history, erasing the administrator's Vital Addons data or deleting data on uninstall removes the journal. The page-level Undo does not undo a bulk operation that has already been applied.
 
 = How should I configure caching? =
 
-Exclude login/reset pages and personalized learner pages from shared full-page caching. Purge page caches after changing access, visibility, redirects or design. Supported purge integrations do not replace the cache configuration required by your host, CDN or authentication plugins. Login-state visibility controls presentation; it is not authorization for protected content. Nested block and shortcode output allows standard post HTML and form controls. Inline scripts, event handlers and embedded frames are removed; integrations must enqueue their scripts through WordPress.
+Exclude login and reset pages and personalized learner pages from shared full-page caching, and purge page caches after changing access, visibility, redirects or design. Supported purge integrations do not replace the cache rules your host, CDN or authentication plugins require. Login-state visibility controls presentation only; it is not a way to protect content. Nested block and shortcode output allows standard post HTML and form controls, while inline scripts, event handlers and embedded frames are removed.
 
-= Will existing shortcodes and settings continue to work? =
+= Will existing shortcodes and settings keep working? =
 
-Existing `featurepack_` shortcode tags remain supported alongside the new `vital_` aliases, such as `[vital_login]`, `[vital_resume]` and `[vital_certificates]`. Existing saved blocks and settings retain their internal identifiers. If replacing a prerelease FeaturePack installation, deactivate it before activating Vital Addons; do not activate both copies together.
+Yes. The original `featurepack_` shortcode tags remain supported alongside the `vital_` aliases, such as `[vital_login]`, `[vital_resume]` and `[vital_certificates]`, and saved blocks and settings keep their internal identifiers. If you are replacing a prerelease FeaturePack installation, deactivate it before activating Vital Addons and never run both together.
 
 = What data does Vital Addons store? =
 
-Vital Addons stores module and design settings, configured course/menu metadata, optional account-verification state, bounded per-user resume history and observed-expiry review records, and administrator bulk-operation journals. Authentication throttles use short-lived hashed fingerprints. WordPress personal-data export and erasure include Vital Addons learner data and bulk journals. The WordPress Privacy Policy Guide contains suggested text for site owners.
+Module and design settings, configured course and menu metadata, optional account-verification state, a bounded per-user resume history, observed-expiry review records and administrator bulk-operation journals. Authentication throttles use short-lived hashed fingerprints. WordPress personal-data export and erasure include Vital Addons learner data and bulk journals, and the WordPress Privacy Policy Guide contains suggested text for site owners.
 
-Settings and reusable metadata are preserved on uninstall by default. To remove Vital Addons-owned data, open Help → Data on uninstall and explicitly enable deletion before deleting the plugin. Short-lived safety markers and authentication throttles are cleared in either mode. User-authored posts, navigation items, shortcode/block content, third-party form configuration and unrelated data remain.
+Settings are kept on uninstall by default. To remove Vital Addons data, open Help → Data on uninstall and enable deletion before deleting the plugin. Short-lived safety markers and authentication throttles are cleared either way. Your posts, menu items, shortcode and block content, third-party form settings and unrelated data are never removed.
 
 = Does Vital Addons contact external services? =
 
-Vital Addons sends no telemetry, license checks or remote asset requests. Its font, scripts and styles are bundled locally. Email uses WordPress's configured mail transport. Optional integrations can contact their own providers under their own settings and policies; Vital Addons itself does not submit CAPTCHA requests. LearnDash is available separately at https://www.learndash.com/.
+No. Vital Addons sends no telemetry, license checks or remote asset requests, and its font, scripts and styles are bundled locally. Email uses your site's configured mail transport. Optional integrations may contact their own providers under their own settings and policies; Vital Addons itself does not submit CAPTCHA requests. LearnDash is available separately at https://www.learndash.com/.
+
+= Where do I get help or request a module? =
+
+Post in the [support forum](https://wordpress.org/support/plugin/vital-addons-for-learndash/). Bug reports, setup questions and module ideas are all welcome there.
 
 = Where is the source code? =
 
-PHP, JavaScript and CSS are included as readable source in the plugin ZIP. No compilation is needed to run or edit them. WordPress supplies its standard script libraries. LICENSE and THIRD-PARTY-NOTICES.txt describe the GPL and bundled Outfit font license.
+PHP, JavaScript and CSS are included as readable source in the plugin ZIP, and nothing needs compiling. WordPress supplies its standard script libraries. LICENSE and THIRD-PARTY-NOTICES.txt describe the GPL and the bundled Outfit font license.
 
 == Screenshots ==
 
-1. 36 free add-ons in one searchable dashboard. Choose individual modules and review settings before saving.
-2. Visit-based and form-triggered completion are included free in Vital Addons; comparable workflows are offered in Uncanny Toolkit Pro. Form integrations differ, and LearnDash and any paid form builder are separate.
-3. Front-end login and password recovery using the plugin's Boxed template and LMS Crafter styling. Component demonstration.
-4. Resume Learning, Breadcrumbs and Certificate Controls help learners navigate courses and find certificates they have earned.
-5. Course messages, button labels and supported Focus Mode settings, with the Focus Mode controls shown.
-6. Bulk Course Access provides preview, explicit confirmation, batched Open-to-Closed conversion and rollback. Setup view shown; no conversion has been run.
-7. Shared colors and a responsive component preview. Design settings apply to learner-facing components owned by Vital Addons.
+1. The module dashboard: 36 free LearnDash add-ons in one searchable screen, each with Details and Settings.
+2. Autocomplete lessons and topics on visit, after a quiz pass, after manual grading or after a connected form submission.
+3. Front-end login and password recovery on your own site, shown with the Boxed template and LMS Crafter style.
+4. Resume Learning, Breadcrumbs and Certificate Controls help learners find their next step and their earned certificates.
+5. Course messages, button labels and Focus Mode settings.
+6. Bulk Course Access: preview, confirm and roll back Open-to-Closed course changes.
+7. The Design tab: shared colors and typography with a responsive preview.
 
 == Changelog ==
+
+= 1.0.3 =
+* Renamed the plugin to Vital Addons for LearnDash.
+* Added WordPress.org support forum links to the Help menu and to every module's Details dialog.
+* Added a one-time, dismissible review request on the Vital Addons screen, shown two weeks after a module is first enabled.
+* Made the Menu Item Visibility block-editor labels translatable.
+* Rewrote the plugin description, FAQ and screenshot captions.
+* Module behavior and saved settings are unchanged.
 
 = 1.0.2 =
 * Updated the plugin display name to Vital Addons for LearnDash – Free Course Toolkit.
@@ -204,6 +229,9 @@ PHP, JavaScript and CSS are included as readable source in the plugin ZIP. No co
 * Included privacy export/erasure, preserve-by-default uninstall and readable source with third-party license notices.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Adds support forum links and makes more labels translatable. Module behavior and saved settings are unchanged.
 
 = 1.0.2 =
 Updated plugin display name and WordPress.org gallery. All 36 free modules and your saved settings are unchanged.

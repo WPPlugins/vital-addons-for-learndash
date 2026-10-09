@@ -53,6 +53,14 @@
 	margin: 0 0 16px;
 }
 
+.lmscfp-rating-prompt__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+	margin: 0 0 10px;
+}
+
 .lmscfp-hero {
 	display: grid;
 	grid-template-columns: minmax(0, 1fr) auto;
@@ -1345,8 +1353,20 @@
 }
 
 .lmscfp-details-dialog__footer {
-	justify-content: flex-end;
+	justify-content: space-between;
 	padding-left: 20px;
+}
+
+.lmscfp-details-dialog__help {
+	color: var(--lmscfp-primary-dark);
+	font-size: 13px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.lmscfp-details-dialog__help:hover,
+.lmscfp-details-dialog__help:focus {
+	text-decoration: underline;
 }
 
 .lmscfp-details-dialog__footer .button {

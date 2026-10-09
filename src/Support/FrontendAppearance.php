@@ -316,7 +316,7 @@ final class FrontendAppearance {
 		$warnings = array();
 		foreach ( $checks as $key => $check ) {
 			if ( $this->contrast_ratio( $this->settings[ $key ], $surface ) < $check[0] ) {
-				/* translators: %s is the label of a color setting. */
+				/* translators: %s: design control label, such as Accent color. */
 				$warnings[] = sprintf( __( '%s needed a contrast-safe fallback in the preview and on the frontend.', 'vital-addons-for-learndash' ), $check[1] );
 			}
 		}

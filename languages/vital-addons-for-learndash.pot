@@ -2,7 +2,7 @@
 # This file is distributed under GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Vital Addons for LearnDash 1.0.2\n"
+"Project-Id-Version: Vital Addons for LearnDash 1.0.3\n"
 "Report-Msgid-Bugs-To: https://lmscrafter.com/\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,18 +16,22 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: vital-addons-for-learndash.php
-msgid "Vital Addons for LearnDash – Free Course Toolkit"
+#: src/Admin/ControlsPage.php:98
+#: src/Admin/ControlsPage.php:148
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:159
+#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:382
+#: src/Privacy/PrivacyIntegration.php:186
+msgid "Vital Addons for LearnDash"
 msgstr ""
 
 #. Description of the plugin
 #: vital-addons-for-learndash.php
-msgid "Practical, modular controls for LearnDash sites, managed from one focused screen."
+msgid "Free LearnDash toolkit with 36 add-ons: autocomplete lessons, front-end login and redirects, certificates, resume button, breadcrumbs, Focus Mode."
 msgstr ""
 
 #. Author of the plugin
 #: vital-addons-for-learndash.php
-#: src/Admin/ControlsPage.php:161
-msgid "LmsCrafter.com"
+msgid "LMSCrafter"
 msgstr ""
 
 #. Author URI of the plugin
@@ -35,131 +39,127 @@ msgstr ""
 msgid "https://lmscrafter.com/"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:81
-#: src/Admin/ControlsPage.php:131
-#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:159
-#: src/Modules/Navigation/AutocompleteAfterFormSubmission.php:382
-#: src/Privacy/PrivacyIntegration.php:186
-msgid "Vital Addons for LearnDash"
-msgstr ""
-
-#: src/Admin/ControlsPage.php:82
+#: src/Admin/ControlsPage.php:99
 #: src/Modules/WordPress/EmailSandbox.php:373
 msgid "Vital Addons"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:143
+#: src/Admin/ControlsPage.php:160
 msgid "1 unsaved change"
 msgstr ""
 
 #. translators: %d is the number of unsaved module-setting changes.
-#: src/Admin/ControlsPage.php:145
+#: src/Admin/ControlsPage.php:162
 #, php-format
 msgid "%d unsaved changes"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:146
-#: src/Admin/ControlsPage.php:248
+#: src/Admin/ControlsPage.php:163
+#: src/Admin/ControlsPage.php:266
 msgid "No unsaved changes"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:147
-#: src/Admin/ControlsPage.php:178
-#: src/Admin/ControlsPage.php:1228
+#: src/Admin/ControlsPage.php:164
+#: src/Admin/ControlsPage.php:196
+#: src/Admin/ControlsPage.php:1248
 msgid "Active"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:148
-#: src/Admin/ControlsPage.php:1229
+#: src/Admin/ControlsPage.php:165
+#: src/Admin/ControlsPage.php:1249
 msgid "Inactive"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:149
-#: src/Admin/ControlsPage.php:950
-#: src/Admin/ControlsPage.php:1230
+#: src/Admin/ControlsPage.php:166
+#: src/Admin/ControlsPage.php:970
+#: src/Admin/ControlsPage.php:1250
 msgid "Needs setup"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:156
+#: src/Admin/ControlsPage.php:174
 msgid "LearnDash site toolkit"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:160
+#: src/Admin/ControlsPage.php:178
 msgid "by"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:164
+#: src/Admin/ControlsPage.php:179
+msgid "LmsCrafter.com"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:182
 msgid "Useful LearnDash controls, organized in one calm workspace."
 msgstr ""
 
 #. translators: %s: Vital Addons version.
-#: src/Admin/ControlsPage.php:170
+#: src/Admin/ControlsPage.php:188
 #, php-format
 msgid "Version %s"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:177
+#: src/Admin/ControlsPage.php:195
 msgid "Plugin status"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:179
-#: src/Admin/ControlsPage.php:185
+#: src/Admin/ControlsPage.php:197
+#: src/Admin/ControlsPage.php:203
 #: src/Bootstrap.php:163
 msgid "Modules"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:180
+#: src/Admin/ControlsPage.php:198
 #: src/Modules/Quiz/CertificateControls.php:605
 msgid "LearnDash"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:184
+#: src/Admin/ControlsPage.php:202
 msgid "Vital Addons sections"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:185
+#: src/Admin/ControlsPage.php:203
 msgid "Free Modules"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:198
+#: src/Admin/ControlsPage.php:216
 msgid "Design"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:218
+#: src/Admin/ControlsPage.php:236
 msgid "Filter modules"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:220
+#: src/Admin/ControlsPage.php:238
 msgid "Search modules"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:222
+#: src/Admin/ControlsPage.php:240
 msgid "Search modules…"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:225
+#: src/Admin/ControlsPage.php:243
 msgid "Filter modules by category"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:227
+#: src/Admin/ControlsPage.php:245
 msgid "All categories"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:228
+#: src/Admin/ControlsPage.php:246
 #: src/Modules/Quiz/CertificateControls.php:600
 #: assets/bulk-access.js:71
 msgid "Course"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:229
+#: src/Admin/ControlsPage.php:247
 msgid "Navigation"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:230
+#: src/Admin/ControlsPage.php:248
 msgid "Learner"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:231
+#: src/Admin/ControlsPage.php:249
 #: src/Compatibility/CompatibilityEvaluator.php:1041
 #: src/Compatibility/CompatibilityEvaluator.php:1057
 #: src/Compatibility/CompatibilityEvaluator.php:1082
@@ -167,461 +167,496 @@ msgstr ""
 msgid "WordPress"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:243
+#: src/Admin/ControlsPage.php:261
 msgid "No modules match those filters."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:249
+#: src/Admin/ControlsPage.php:267
 msgid "Changes apply only after saving."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:252
+#: src/Admin/ControlsPage.php:270
 #: src/Admin/DesignPage.php:120
 msgid "Undo changes"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:253
+#: src/Admin/ControlsPage.php:271
 msgid "Save changes"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:286
+#: src/Admin/ControlsPage.php:304
 msgid "Progress Reset"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:287
+#: src/Admin/ControlsPage.php:305
 msgid "LD Dashboard Pro"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:288
+#: src/Admin/ControlsPage.php:306
 msgid "LearnDash AI Copilot"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:291
+#: src/Admin/ControlsPage.php:309
 msgid "Vital Addons resources"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:293
+#: src/Admin/ControlsPage.php:311
 msgid "Help"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:295
+#: src/Admin/ControlsPage.php:313
 msgid "Using Vital Addons"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:296
+#: src/Admin/ControlsPage.php:314
 msgid "Enable a module, open Settings when available, then use Save changes. Details gives a short explanation without leaving this screen."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:298
+#: src/Admin/ControlsPage.php:315
+msgid "Ask in the support forum"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:315
+#: src/Admin/ControlsPage.php:489
+#: src/Admin/ControlsPage.php:1295
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:317
 msgid "Open LearnDash Help"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:301
+#: src/Admin/ControlsPage.php:320
 msgid "Data on uninstall"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:311
+#: src/Admin/ControlsPage.php:330
 msgid "Delete Vital Addons settings and module metadata when the plugin is deleted."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:313
+#: src/Admin/ControlsPage.php:332
 msgid "Off by default. User-authored blocks, menu items, and third-party form configurations are retained."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:318
+#: src/Admin/ControlsPage.php:337
 msgid "Other Plugins"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:326
+#: src/Admin/ControlsPage.php:345
 msgid "Manage plugins"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:348
+#: src/Admin/ControlsPage.php:367
 msgid "Conflict"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:348
+#: src/Admin/ControlsPage.php:367
 msgid "Needs plugin"
 msgstr ""
 
 #. translators: %s is a Vital Addons module title.
-#: src/Admin/ControlsPage.php:377
+#: src/Admin/ControlsPage.php:396
 #, php-format
 msgid "Enable %s"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:427
-#: src/Admin/ControlsPage.php:567
+#: src/Admin/ControlsPage.php:446
+#: src/Admin/ControlsPage.php:587
 msgid "Settings"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:437
+#: src/Admin/ControlsPage.php:456
 msgid "Details"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:450
+#: src/Admin/ControlsPage.php:469
 msgid "Module details"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:454
+#: src/Admin/ControlsPage.php:473
 msgid "Close module details"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:460
+#: src/Admin/ControlsPage.php:479
 msgid "Category"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:464
+#: src/Admin/ControlsPage.php:483
 msgid "Default state"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:465
+#: src/Admin/ControlsPage.php:484
 msgid "Disabled"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:470
-#: src/Admin/ControlsPage.php:501
-msgid "Close"
-msgstr ""
-
-#: src/Admin/ControlsPage.php:486
-msgid "Module settings"
+#: src/Admin/ControlsPage.php:489
+msgid "Questions? Ask in the support forum"
 msgstr ""
 
 #: src/Admin/ControlsPage.php:490
+#: src/Admin/ControlsPage.php:521
+msgid "Close"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:506
+msgid "Module settings"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:510
 msgid "Close settings without applying changes"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:496
+#: src/Admin/ControlsPage.php:516
 msgid "Bulk actions are immediate. Closing this window does not undo them. Your saved operation remains available here."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:496
+#: src/Admin/ControlsPage.php:516
 msgid "Apply keeps these edits in the page. Use Save changes to store all module changes."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:499
+#: src/Admin/ControlsPage.php:519
 msgid "Cancel"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:501
+#: src/Admin/ControlsPage.php:521
 msgid "Apply settings"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:528
+#: src/Admin/ControlsPage.php:548
 msgid "Shared Course Steps is on, so step choices stay hidden because menu items cannot retain a course context. Existing lesson, topic, or quiz menu items are not removed automatically; review them before use."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:530
+#: src/Admin/ControlsPage.php:550
 msgid "Vital Addons cannot verify Shared Course Steps, so step choices stay hidden. Existing menu items and REST-backed link search are unchanged."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:532
+#: src/Admin/ControlsPage.php:552
 msgid "Shared Course Steps is off. Checked types appear in Classic Menus, Customizer, and Navigation Link choices. Existing menu items and REST-backed link search remain unchanged."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:557
+#: src/Admin/ControlsPage.php:577
 msgid "No additional configuration is needed. Enable the module and save your changes."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:558
+#: src/Admin/ControlsPage.php:578
 msgid "Settings are unavailable for this module. Review Details for its requirements."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:644
+#: src/Admin/ControlsPage.php:664
 msgid "Saved — leave blank to keep"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:657
+#: src/Admin/ControlsPage.php:677
 msgid "Remove the saved key"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:667
+#: src/Admin/ControlsPage.php:687
 #: src/Modules/WordPress/FrontEndLogin.php:165
 #: src/Support/FrontendAppearance.php:143
 msgid "None"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:736
+#: src/Admin/ControlsPage.php:756
 msgid "LearnDash Focus Mode is enabled. These controls apply only while LearnDash renders its Focus Mode template."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:738
+#: src/Admin/ControlsPage.php:758
 msgid "LearnDash Focus Mode is currently disabled. Enable it in LearnDash Design settings before expecting these controls on lessons, topics, quizzes, or assignments."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:739
+#: src/Admin/ControlsPage.php:759
 msgid "Vital Addons could not verify the LearnDash Focus Mode setting. Confirm it is enabled in LearnDash Design settings before testing this module."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:743
+#: src/Admin/ControlsPage.php:763
 msgid "Review LearnDash Design settings"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:751
+#: src/Admin/ControlsPage.php:771
 msgid "LearnDash quiz comment support is enabled. Each quiz must also have an open comment status; Vital Addons then removes only Focus Mode’s additional quiz-comment restriction."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:753
+#: src/Admin/ControlsPage.php:773
 msgid "LearnDash quiz comment support is currently disabled. Enable Comments under Quiz Custom Post Type Options and keep each intended quiz’s comment status open. Vital Addons does not rewrite quiz settings."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:754
+#: src/Admin/ControlsPage.php:774
 msgid "Vital Addons could not verify LearnDash quiz comment support. Enable Comments under Quiz Custom Post Type Options and keep each intended quiz’s comment status open before using this control."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:766
+#: src/Admin/ControlsPage.php:786
 msgid "Review Quiz Custom Post Type Options"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:785
+#: src/Admin/ControlsPage.php:805
 msgid "Uncanny Toolkit Pro currently owns Gravity Forms completion. Disable its Gravity Forms autocomplete module before using Vital Addons for this provider."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:786
+#: src/Admin/ControlsPage.php:806
 msgid "Requires Gravity Forms 2.5 or newer. Open the form’s Settings screen and enable Complete LearnDash step in the Vital Addons section."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:792
+#: src/Admin/ControlsPage.php:812
 msgid "Edit the classic Form widget and add Complete LearnDash Step under Actions After Submit. Atomic Forms are not supported yet."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:798
+#: src/Admin/ControlsPage.php:818
 msgid "Edit the contact form, open the Vital Addons for LearnDash tab, and enable LearnDash completion."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:802
+#: src/Admin/ControlsPage.php:822
 msgid "Enable the module here, then opt in only the individual forms that should complete their containing lesson or topic."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:807
+#: src/Admin/ControlsPage.php:827
 #: assets/bulk-access.js:15
 msgid "Ready"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:809
+#: src/Admin/ControlsPage.php:829
 msgid "Owned by another module"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:811
+#: src/Admin/ControlsPage.php:831
 msgid "Needs update"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:812
+#: src/Admin/ControlsPage.php:832
 msgid "Not ready"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:812
+#: src/Admin/ControlsPage.php:832
 msgid "Not detected"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:825
+#: src/Admin/ControlsPage.php:845
 msgid "Only accepted, validated submissions by logged-in learners with current course access can change progress. Validation failures, spam, invalid context, and already-complete retries do nothing. Gravity Forms and Elementor acceptance is not proof of email delivery. Contact Form 7 waits for its mail-sent lifecycle. An intentional skip-mail submission may complete because Contact Form 7 treats it as accepted; Demo Mode never writes learner progress."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:841
+#: src/Admin/ControlsPage.php:861
 msgid "A CAPTCHA rendering and server-verification adapter is active. Test login, forgot-password, and reset-password forms after saving these credentials."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:842
+#: src/Admin/ControlsPage.php:862
 msgid "Credentials alone do not enable CAPTCHA protection. Without a compatible rendering and server-verification adapter, authentication fails closed. Choose None until an adapter is active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:856
+#: src/Admin/ControlsPage.php:876
 msgid "Verification adapter required."
 msgstr ""
 
 #. translators: %s: detected WP 2FA version.
-#: src/Admin/ControlsPage.php:883
+#: src/Admin/ControlsPage.php:903
 #, php-format
 msgid "WP 2FA %s is active. Vital Addons delegates the second-factor challenge to its native full-page flow and disables AJAX automatically."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:886
+#: src/Admin/ControlsPage.php:906
 msgid "WP 2FA is active. Vital Addons delegates the second-factor challenge to its native full-page flow and disables AJAX automatically."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:889
+#: src/Admin/ControlsPage.php:909
 msgid "WP 2FA is detected, but its native login integration is not ready. Keep Vital Addons login redirects disabled until WP 2FA loads correctly."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:891
+#: src/Admin/ControlsPage.php:911
 msgid "Review plugins"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:894
+#: src/Admin/ControlsPage.php:914
 msgid "WP 2FA is installed but inactive. Activate and configure it to use two-factor protection on the Vital Addons login form."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:896
+#: src/Admin/ControlsPage.php:916
 msgid "Review installed plugins"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:898
+#: src/Admin/ControlsPage.php:918
 msgid "WP 2FA is optional and is not installed. Vital Addons continues with normal WordPress password authentication."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:900
+#: src/Admin/ControlsPage.php:920
 msgid "Find WP 2FA"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:905
+#: src/Admin/ControlsPage.php:925
 msgid "Two-factor authentication"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:906
+#: src/Admin/ControlsPage.php:926
 msgid "Optional"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:910
+#: src/Admin/ControlsPage.php:930
 msgid "Supported integration: WP 2FA Native verification. REST verification and passkey sign-in are not currently supported on Vital Addons’s custom form."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:940
+#: src/Admin/ControlsPage.php:960
 msgid "No taxonomy is set to Enable public archives. Native and disabled modes do not require route compatibility setup."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:941
+#: src/Admin/ControlsPage.php:961
 msgid "Every selected LearnDash taxonomy is registered, and no duplicate taxonomy or post-type permalink base was detected. Vital Addons leaves third-party route order unchanged."
 msgstr ""
 
 #. translators: %d is the number of taxonomy route compatibility issues.
-#: src/Admin/ControlsPage.php:955
+#: src/Admin/ControlsPage.php:975
 #, php-format
 msgid "%d route issues detected"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:961
+#: src/Admin/ControlsPage.php:981
 msgid "Review exact conflicts"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:964
+#: src/Admin/ControlsPage.php:984
 msgid "The selected public archive modes below cannot all produce reliable routes in the current WordPress registration."
 msgstr ""
 
 #. translators: %s is a LearnDash taxonomy key.
-#: src/Admin/ControlsPage.php:974
+#: src/Admin/ControlsPage.php:994
 #, php-format
 msgid "LearnDash is not registering %s. Enable its native category or tag setting in LearnDash first."
 msgstr ""
 
 #. translators: %s is a LearnDash taxonomy key.
-#: src/Admin/ControlsPage.php:984
+#: src/Admin/ControlsPage.php:1004
 #, php-format
 msgid "%s has no usable permalink base. Save a unique LearnDash taxonomy base first."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:996
+#: src/Admin/ControlsPage.php:1016
 msgid "taxonomy"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:997
+#: src/Admin/ControlsPage.php:1017
 msgid "post type"
 msgstr ""
 
 #. translators: 1: permalink base, 2: conflicting registered taxonomies or post types.
-#: src/Admin/ControlsPage.php:1004
+#: src/Admin/ControlsPage.php:1024
 #, php-format
 msgid "%1$s is also claimed by %2$s."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1015
+#: src/Admin/ControlsPage.php:1035
 msgid "Give each affected route a unique base. Vital Addons will not reorder or take over another plugin’s rewrite rules."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1016
+#: src/Admin/ControlsPage.php:1036
 msgid "Review permalink bases"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1035
+#: src/Admin/ControlsPage.php:1055
 msgid "Remove the password from the selected Login page or choose a different public page. Logged-out learners cannot use a password-protected login page."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1038
+#: src/Admin/ControlsPage.php:1058
 msgid "Choose a public, published WordPress page for the Login page setting."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1047
+#: src/Admin/ControlsPage.php:1067
 msgid "Enable LearnDash Focus Mode and Quiz comments support before using the selected controls."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1051
+#: src/Admin/ControlsPage.php:1071
 msgid "Enable LearnDash Focus Mode before using these controls."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1052
+#: src/Admin/ControlsPage.php:1072
 msgid "Enable LearnDash Quiz comments support before using the quiz-comments control."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1063
+#: src/Admin/ControlsPage.php:1083
 msgid "Vital Addons cannot verify the Shared Course Steps state, so type-specific step choices remain hidden for safety."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1064
+#: src/Admin/ControlsPage.php:1084
 msgid "Disable LearnDash Shared Course Steps to use this module safely, then review any existing step menu items."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1067
+#: src/Admin/ControlsPage.php:1087
 msgid "Finish setup before using this module."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1231
+#: src/Admin/ControlsPage.php:1251
 msgid "Unavailable"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1243
+#: src/Admin/ControlsPage.php:1289
+msgid "Is Vital Addons helping your LearnDash site?"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1290
+msgid "A short review on WordPress.org helps other course creators find it. It takes about a minute."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1295
+msgid "Leave a review"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1296
+msgid "Don’t show this again"
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1310
+#: src/Admin/SaveHandler.php:39
+msgid "You are not allowed to manage Vital Addons."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1329
 msgid "Vital Addons design saved."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1247
+#: src/Admin/ControlsPage.php:1333
 msgid "The design changed in another tab. Reload this page before saving again."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1251
+#: src/Admin/ControlsPage.php:1337
 msgid "Vital Addons settings saved."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1255
+#: src/Admin/ControlsPage.php:1341
 msgid "Sample content login protection is now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1257
+#: src/Admin/ControlsPage.php:1343
 msgid "If this site uses full-page caching or a CDN, purge it now before relying on this protection. Vital Addons cannot invalidate or verify every external cache; pages cached before this save may still expose sample content to logged-out visitors."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1263
+#: src/Admin/ControlsPage.php:1349
 msgid "Not-Enrolled Redirect is now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1265
+#: src/Admin/ControlsPage.php:1351
 msgid "If this site uses full-page caching or a CDN, purge cached LearnDash course pages now. Vital Addons cannot invalidate or verify every external cache; a response cached before this save may bypass a retained per-course redirect."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1271
+#: src/Admin/ControlsPage.php:1357
 msgid "New course-access protections are now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1273
+#: src/Admin/ControlsPage.php:1359
 msgid "If this site uses full-page caching or a CDN, purge cached LearnDash course and sample-content pages now. Vital Addons cannot invalidate or verify every external cache; responses cached before this save may bypass the new protections."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1279
+#: src/Admin/ControlsPage.php:1365
 msgid "Personalized Resume Learning output is now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1281
+#: src/Admin/ControlsPage.php:1367
 msgid "If this site uses full-page caching or a CDN, purge pages containing the Resume Learning shortcode, block, widget, or page-builder content now. Fresh Vital Addons responses are private and non-cacheable, but Vital Addons cannot invalidate or verify every external cache; personalized pages cached before this save may still be served."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1287
+#: src/Admin/ControlsPage.php:1373
 msgid "New personalized and course-access boundaries are now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1289
+#: src/Admin/ControlsPage.php:1375
 msgid "If this site uses full-page caching or a CDN, purge cached LearnDash, sample-content, and Resume Learning pages now. Fresh protected responses use private cache controls, but Vital Addons cannot invalidate or verify every external cache; responses cached before this save may bypass the new boundaries."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1293
+#: src/Admin/ControlsPage.php:1379
 msgid "The settings changed in another tab. Reload this page before saving again."
 msgstr ""
 
@@ -636,7 +671,6 @@ msgid "%d unsaved design changes"
 msgstr ""
 
 #. translators: %s: design control label, such as Accent color.
-#. translators: %s is the label of a color setting.
 #: src/Admin/DesignPage.php:43
 #: src/Support/FrontendAppearance.php:320
 #, php-format
@@ -722,10 +756,6 @@ msgstr ""
 
 #: src/Admin/DesignSaveHandler.php:30
 msgid "You are not allowed to change Vital Addons design settings."
-msgstr ""
-
-#: src/Admin/SaveHandler.php:39
-msgid "You are not allowed to manage Vital Addons."
 msgstr ""
 
 #: src/Auth/ManualUserVerification.php:36
@@ -3467,22 +3497,26 @@ msgstr ""
 
 #: src/Modules/WordPress/MenuItemVisibility.php:72
 #: src/Modules/WordPress/MenuItemVisibility.php:281
+#: assets/menu-item-visibility-editor.js:84
 msgid "Display mode"
 msgstr ""
 
 #: src/Modules/WordPress/MenuItemVisibility.php:74
 #: src/Modules/WordPress/MenuItemVisibility.php:293
+#: assets/menu-item-visibility-editor.js:95
 msgid "Everyone"
 msgstr ""
 
 #: src/Modules/WordPress/MenuItemVisibility.php:75
 #: src/Modules/WordPress/MenuItemVisibility.php:285
 #: assets/login-state-content-block.js:94
+#: assets/menu-item-visibility-editor.js:102
 msgid "Logged-in users"
 msgstr ""
 
 #: src/Modules/WordPress/MenuItemVisibility.php:76
 #: src/Modules/WordPress/MenuItemVisibility.php:289
+#: assets/menu-item-visibility-editor.js:109
 msgid "Logged-out users"
 msgstr ""
 
@@ -4044,6 +4078,14 @@ msgstr ""
 
 #: assets/login-state-content-block.js:124
 msgid "Visible to logged-in users"
+msgstr ""
+
+#: assets/menu-item-visibility-editor.js:77
+msgid "Vital Addons visibility"
+msgstr ""
+
+#: assets/menu-item-visibility-editor.js:124
+msgid "Hidden submenus also hide every nested item."
 msgstr ""
 
 #: assets/resume-learning.js:19
