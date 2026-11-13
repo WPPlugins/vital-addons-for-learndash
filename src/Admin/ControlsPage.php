@@ -146,6 +146,7 @@ final class ControlsPage {
 		$view            = 'design' === $requested_view || isset( $extension_tabs[ $requested_view ] ) ? $requested_view : 'modules';
 		$module_total    = count( $definitions );
 		$product_name    = ! empty( $extension_tabs[ $view ]['product_name'] ) ? $extension_tabs[ $view ]['product_name'] : __( 'Vital Addons for LearnDash', 'vital-addons-for-learndash' );
+		$product_description = ! empty( $extension_tabs[ $view ]['description'] ) ? $extension_tabs[ $view ]['description'] : __( 'Useful LearnDash controls, organized in one calm workspace.', 'vital-addons-for-learndash' );
 		$product_version = ! empty( $extension_tabs[ $view ]['version'] ) ? $extension_tabs[ $view ]['version'] : LMSCFP_VERSION;
 		if ( isset( $extension_tabs[ $view ] ) ) {
 			$counts['active'] = $extension_tabs[ $view ]['active'];
@@ -176,7 +177,7 @@ final class ControlsPage {
 							<a href="<?php echo esc_url( 'https://lmscrafter.com/' ); ?>"><img src="<?php echo esc_url( LMSCFP_URL . 'assets/lmscrafter-logo.png' ); ?>" alt="<?php echo esc_attr__( 'LmsCrafter.com', 'vital-addons-for-learndash' ); ?>"></a>
 						</p>
 					</div>
-					<p class="lmscfp-hero-description"><?php esc_html_e( 'Useful LearnDash controls, organized in one calm workspace.', 'vital-addons-for-learndash' ); ?></p>
+					<p class="lmscfp-hero-description"><?php echo esc_html( $product_description ); ?></p>
 					<p class="lmscfp-hero-version">
 						<?php
 						echo esc_html(

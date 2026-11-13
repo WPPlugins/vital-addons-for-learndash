@@ -31,6 +31,7 @@ final class ExtensionTabs {
 				'label'        => sanitize_text_field( $tab['label'] ),
 				'render'       => $tab['render'],
 				'product_name' => isset( $tab['product_name'] ) && is_string( $tab['product_name'] ) ? sanitize_text_field( $tab['product_name'] ) : '',
+				'description'  => isset( $tab['description'] ) && is_string( $tab['description'] ) ? sanitize_text_field( $tab['description'] ) : '',
 				'version'      => isset( $tab['version'] ) && is_string( $tab['version'] ) ? sanitize_text_field( $tab['version'] ) : '',
 				'active'       => isset( $tab['active'] ) && is_numeric( $tab['active'] ) ? max( 0, (int) $tab['active'] ) : 0,
 				'total'        => isset( $tab['total'] ) && is_numeric( $tab['total'] ) ? max( 0, (int) $tab['total'] ) : 0,

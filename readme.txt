@@ -2,9 +2,9 @@
 Contributors: lmscrafter, mmubashirtaqi
 Tags: education, elearning, learndash, learning, lms
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.3.1
+Stable tag: 1.0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -186,6 +186,10 @@ No. Vital Addons sends no telemetry, license checks or remote asset requests, an
 
 Post in the [support forum](https://wordpress.org/support/plugin/vital-addons-for-learndash/). Bug reports, setup questions and module ideas are all welcome there.
 
+= Do you offer LearnDash setup and custom development? =
+
+Yes. LMS Crafter offers LearnDash website setup, custom development and integrations. [Explore our LearnDash services](https://lmscrafter.com/learndash-developer/).
+
 = Where is the source code? =
 
 PHP, JavaScript and CSS are included as readable source in the plugin ZIP, and nothing needs compiling. WordPress supplies its standard script libraries. LICENSE and THIRD-PARTY-NOTICES.txt describe the GPL and the bundled Outfit font license.
@@ -201,6 +205,10 @@ PHP, JavaScript and CSS are included as readable source in the plugin ZIP, and n
 7. The Design tab: shared colors and typography with a responsive preview.
 
 == Changelog ==
+
+= 1.0.3.2 =
+* Companion add-ons (such as Vital Add-ons Pro) can show their own description in the settings header when their tab is open.
+* Module behavior and saved settings are unchanged.
 
 = 1.0.3.1 =
 * Keep the settings header above notices and collect other plugins' page notices in a collapsible Site notices section.
@@ -234,6 +242,9 @@ PHP, JavaScript and CSS are included as readable source in the plugin ZIP, and n
 * Included privacy export/erasure, preserve-by-default uninstall and readable source with third-party license notices.
 
 == Upgrade Notice ==
+
+= 1.0.3.2 =
+Small settings-screen update for companion add-ons. Module behavior and saved settings are unchanged.
 
 = 1.0.3.1 =
 Keeps the settings header clear and adds a Settings link on the Installed Plugins screen. Module behavior and saved settings are unchanged.
