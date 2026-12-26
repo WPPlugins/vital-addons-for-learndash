@@ -169,6 +169,7 @@ final class ControlsPage {
 
 			<header class="lmscfp-hero">
 				<div class="lmscfp-hero-copy">
+					<img class="lmscfp-brand-mark" src="<?php echo esc_url( LMSCFP_URL . 'assets/vital-addons.svg' ); ?>" width="56" height="56" alt="">
 					<p class="lmscfp-eyebrow"><?php esc_html_e( 'LearnDash site toolkit', 'vital-addons-for-learndash' ); ?></p>
 					<div class="lmscfp-brand-lockup">
 						<p class="lmscfp-page-title"><?php echo esc_html( $product_name ); ?></p>

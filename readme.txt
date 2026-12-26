@@ -4,7 +4,7 @@ Tags: learndash, lms, elearning, course completion, certificates
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.3.3
+Stable tag: 1.0.3.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -203,6 +203,10 @@ The plugin ZIP includes readable PHP, JavaScript and CSS. No build step is requi
 
 == Changelog ==
 
+= 1.0.3.4 =
+* The Vital Addons admin header now shows the open book and checkmark from the WordPress.org listing. It appears on the Free and Pro tabs and adjusts to smaller screens.
+* Learner pages, module behavior and saved settings are unchanged.
+
 = 1.0.3.3 =
 * Bulk Course Access preserves course materials and other settings on conversion and rollback, including edits made between the two operations.
 * Autocomplete and Resume Learning ignore background requests. Quiz completion respects release dates and prerequisites. The final step no longer links to itself, and demo forms keep the manual completion button.
@@ -247,6 +251,9 @@ The plugin ZIP includes readable PHP, JavaScript and CSS. No build step is requi
 * Included privacy export/erasure, preserve-by-default uninstall and readable source with third-party license notices.
 
 == Upgrade Notice ==
+
+= 1.0.3.4 =
+Refreshes the Vital Addons icon in the WordPress admin area. No settings changes are needed.
 
 = 1.0.3.3 =
 Protects course settings and learner progress. Check Email Sandbox after reinstall and restart its timer only if you want to pause email.

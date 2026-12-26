@@ -109,8 +109,23 @@
 }
 
 .lmscfp-hero-copy {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	column-gap: 12px;
 	min-width: 0;
 	max-width: 100%;
+}
+
+.lmscfp-brand-mark {
+	grid-row: 1 / 3;
+	align-self: center;
+	width: 56px;
+	height: auto;
+}
+
+.lmscfp-hero-description,
+.lmscfp-hero-version {
+	grid-column: 1 / -1;
 }
 
 .lmscfp-eyebrow {
@@ -1603,6 +1618,7 @@ body.lmscfp-modal-open {
 	.lmscfp-brand-lockup {
 		align-items: flex-start;
 		flex-direction: column;
+		flex-wrap: nowrap;
 		gap: 6px;
 	}
 
@@ -1709,12 +1725,11 @@ body.lmscfp-modal-open {
 	.lmscfp-brand-lockup {
 		align-items: flex-start;
 		flex-direction: column;
-		flex-wrap: wrap;
+		flex-wrap: nowrap;
 		gap: 5px;
 	}
 
 	.lmscfp-page-title {
-		flex: 0 1 100%;
 		width: 100%;
 		font-size: 17px;
 		white-space: normal;
@@ -1731,9 +1746,7 @@ body.lmscfp-modal-open {
 	}
 
 	.lmscfp-brand-mark {
-		width: 52px;
-		height: 52px;
-		border-radius: 15px;
+		width: 40px;
 	}
 
 	.lmscfp-hero-status {
@@ -1787,6 +1800,14 @@ body.lmscfp-modal-open {
 
 @container lmscfp-admin (max-width: 680px) {
 
+	.lmscfp-hero-copy {
+		column-gap: 9px;
+	}
+
+	.lmscfp-brand-mark {
+		width: 40px;
+	}
+
 	.lmscfp-primary-tabs {
 		width: 100%;
 	}
@@ -1825,11 +1846,11 @@ body.lmscfp-modal-open {
 	.lmscfp-brand-lockup {
 		align-items: flex-start;
 		flex-direction: column;
+		flex-wrap: nowrap;
 		gap: 6px;
 	}
 
 	.lmscfp-page-title {
-		flex: 0 1 100%;
 		width: 100%;
 		font-size: 19px;
 		white-space: normal;

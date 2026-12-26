@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Vital Addons for LearnDash
  * Description:       Free LearnDash toolkit with 36 add-ons: autocomplete lessons, front-end login and redirects, certificates, resume button, breadcrumbs, Focus Mode.
- * Version:           1.0.3.3
+ * Version:           1.0.3.4
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Author:            LMSCrafter
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LMSCFP_VERSION', '1.0.3.3' );
+define( 'LMSCFP_VERSION', '1.0.3.4' );
 define( 'LMSCFP_FILE', __FILE__ );
 define( 'LMSCFP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'LMSCFP_URL', plugin_dir_url( __FILE__ ) );
