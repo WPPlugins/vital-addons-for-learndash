@@ -9,6 +9,7 @@ namespace LMSCrafter\FeaturePack\Modules\Navigation;
 
 use LMSCrafter\FeaturePack\Modules\ModuleInterface;
 use LMSCrafter\FeaturePack\Support\ProgressWriteGuard;
+use LMSCrafter\FeaturePack\Support\ReadOnlyCourseAccess;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -116,6 +117,13 @@ final class AutocompleteAfterQuizPass implements ModuleInterface {
 			|| ! in_array( $parent_type, array( 'sfwd-lessons', 'sfwd-topic' ), true )
 			|| ! in_array( $parent_id, $course_steps, true )
 		) {
+			return false;
+		}
+
+		// Release dates and prerequisites can change after submission. Check
+		// the quiz and its full parent path in the attempt's course under lock.
+		$access = new ReadOnlyCourseAccess();
+		if ( ! $access->is_step_released( $quiz_id, $course_id, $user_id ) || ! $access->prerequisites_met( $course_id, $user_id ) ) {
 			return false;
 		}
 

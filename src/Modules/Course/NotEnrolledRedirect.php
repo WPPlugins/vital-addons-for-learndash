@@ -302,7 +302,8 @@ final class NotEnrolledRedirect implements ModuleInterface {
 				return null;
 			}
 
-			return trim( sanitize_text_field( $settings[ self::FIELD_NAME ] ) );
+			// safe_course_destination() validates the URL after the explicit blank check.
+			return trim( $settings[ self::FIELD_NAME ] );
 		}
 
 		if (
@@ -314,7 +315,8 @@ final class NotEnrolledRedirect implements ModuleInterface {
 			return null;
 		}
 
-		return trim( sanitize_text_field( wp_unslash( $_POST[ self::FIELD_NAME ] ) ) );
+		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Validated by safe_course_destination() without stripping percent escapes.
+		return trim( wp_unslash( $_POST[ self::FIELD_NAME ] ) );
 	}
 
 	/**

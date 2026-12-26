@@ -77,6 +77,25 @@ final class DesignRepository {
 	 * @return array<string,mixed>|WP_Error
 	 */
 	public function save( array $submitted, $expected_revision ) {
+		$key = WriteLock::acquire( self::OPTION_NAME );
+		if ( '' === $key ) {
+			return WriteLock::error();
+		}
+
+		try {
+			$this->cache = null;
+			return $this->save_locked( $submitted, $expected_revision );
+		} finally {
+			WriteLock::release( $key );
+		}
+	}
+
+	/**
+	 * @param array $submitted Submitted settings.
+	 * @param int   $expected_revision Revision shown on the form.
+	 * @return array|WP_Error
+	 */
+	private function save_locked( array $submitted, $expected_revision ) {
 		$current = $this->all();
 		if ( (int) $current['schema_version'] > self::SCHEMA_VERSION ) {
 			return new WP_Error( 'lmscfp_future_design_schema', __( 'These design settings were created by a newer Vital Addons version and cannot be safely changed by this version.', 'vital-addons-for-learndash' ) );
@@ -90,7 +109,10 @@ final class DesignRepository {
 			'revision'       => (int) $current['revision'] + 1,
 			'settings'       => $this->validator->sanitize( FrontendAppearance::settings_schema(), $submitted ),
 		);
-		update_option( self::OPTION_NAME, $next, false );
+		if ( ! WriteLock::persist( self::OPTION_NAME, $next ) ) {
+			$this->cache = null;
+			return WriteLock::error();
+		}
 		$this->cache = $next;
 		return $next;
 	}
@@ -103,6 +125,9 @@ final class DesignRepository {
 	 * @return mixed
 	 */
 	public function sanitize_setting( $key, $value ) {
+		if ( $this->has_newer_schema() ) {
+			return null;
+		}
 		$schema = FrontendAppearance::settings_schema();
 		if ( ! isset( $schema[ $key ] ) ) {
 			return null;
@@ -117,16 +142,33 @@ final class DesignRepository {
 	 * @return void
 	 */
 	public function normalize_after_customizer_save() {
-		$stored  = get_option( self::OPTION_NAME, array() );
-		$current = $this->all();
-		$raw     = is_array( $stored ) && isset( $stored['settings'] ) && is_array( $stored['settings'] ) ? $stored['settings'] : array();
-		$next    = array(
-			'schema_version' => self::SCHEMA_VERSION,
-			'revision'       => (int) $current['revision'] + 1,
-			'settings'       => $this->validator->sanitize( FrontendAppearance::settings_schema(), $raw ),
-		);
-		update_option( self::OPTION_NAME, $next, false );
-		$this->cache = $next;
+		$key = WriteLock::acquire( self::OPTION_NAME );
+		if ( '' === $key ) {
+			return;
+		}
+
+		try {
+			$this->cache = null;
+			if ( $this->has_newer_schema() ) {
+				return;
+			}
+			$stored = get_option( self::OPTION_NAME, array() );
+			$raw    = isset( $stored['settings'] ) && is_array( $stored['settings'] ) ? $stored['settings'] : array();
+			$next   = array(
+				'schema_version' => self::SCHEMA_VERSION,
+				'revision'       => (int) $this->all()['revision'] + 1,
+				'settings'       => $this->validator->sanitize( FrontendAppearance::settings_schema(), $raw ),
+			);
+			$this->cache = WriteLock::persist( self::OPTION_NAME, $next ) ? $next : null;
+		} finally {
+			WriteLock::release( $key );
+		}
+	}
+
+	/** @return bool Read the stored schema even if this request has a cached design. */
+	public function has_newer_schema() {
+		$stored = get_option( self::OPTION_NAME, array() );
+		return is_array( $stored ) && (int) ( $stored['schema_version'] ?? 0 ) > self::SCHEMA_VERSION;
 	}
 
 	/** @return array<string,mixed> */

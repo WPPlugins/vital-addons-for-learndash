@@ -17,6 +17,8 @@ use LMSCrafter\FeaturePack\Support\SiteScopedUserMeta;
 defined( 'ABSPATH' ) || exit;
 
 final class ResumeLearning implements ModuleInterface {
+	use LearnerVisit;
+
 	public const META_KEY                = '_lmscfp_resume_learning';
 	private const MAX_COURSES            = 50;
 	private const BUTTON_TEXT_MAX_LENGTH = 60;
@@ -132,7 +134,7 @@ final class ResumeLearning implements ModuleInterface {
 	 */
 	public function record_visit() {
 		if (
-			$this->is_system_request()
+			! $this->is_learner_visit()
 			|| ! is_singular( $this->supported_post_types() )
 		) {
 			return false;
@@ -888,22 +890,6 @@ final class ResumeLearning implements ModuleInterface {
 		return function_exists( 'mb_substr' )
 			? mb_substr( $value, 0, $maximum_length )
 			: substr( $value, 0, $maximum_length );
-	}
-
-	/**
-	 * @return bool
-	 */
-	private function is_system_request() {
-		return is_admin()
-			|| wp_doing_ajax()
-			|| wp_doing_cron()
-			|| ( function_exists( 'wp_is_serving_rest_request' ) && wp_is_serving_rest_request() )
-			|| ( defined( 'REST_REQUEST' ) && REST_REQUEST )
-			|| ( defined( 'XMLRPC_REQUEST' ) && XMLRPC_REQUEST )
-			|| ( defined( 'WP_CLI' ) && WP_CLI )
-			|| is_feed()
-			|| is_embed()
-			|| is_preview();
 	}
 
 	/**

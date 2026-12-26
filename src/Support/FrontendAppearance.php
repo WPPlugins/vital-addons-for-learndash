@@ -277,17 +277,19 @@ final class FrontendAppearance {
 		$text        = $this->ensure_contrast( $this->settings['text_color'], $surface, 4.5 );
 		$muted       = $this->ensure_contrast( $this->settings['muted_text_color'], $surface, 4.5 );
 		$border      = $this->ensure_contrast( $this->settings['border_color'], $surface, 3.0 );
+		$link_hover  = $this->ensure_contrast( $this->darken( $accent, 18 ), $surface, 4.5 );
+		$outline     = $this->ensure_contrast( $action, $surface, 4.5 );
 		$variables   = array(
 			'--lmscfp-ui-accent'          => $accent,
-			'--lmscfp-ui-accent-dark'     => $this->darken( $accent, 18 ),
+			'--lmscfp-ui-accent-dark'     => $link_hover,
 			'--lmscfp-ui-action'          => $action,
-			'--lmscfp-ui-action-contrast' => $this->ensure_contrast( $action, $surface, 4.5 ),
+			'--lmscfp-ui-action-contrast' => $outline,
 			'--lmscfp-ui-action-hover'    => $this->action_hover( $action, $action_text ),
 			'--lmscfp-ui-action-text'     => $action_text,
 			'--lmscfp-ui-text'            => $text,
 			'--lmscfp-ui-muted'           => $muted,
 			'--lmscfp-ui-surface'         => $surface,
-			'--lmscfp-ui-soft'            => $this->mix( $accent, $surface, 8 ),
+			'--lmscfp-ui-soft'            => $this->soft_surface( $surface, $accent, array( $text, $muted, $accent, $link_hover, $outline ) ),
 			'--lmscfp-ui-border'          => $border,
 		);
 
@@ -438,10 +440,39 @@ final class FrontendAppearance {
 	}
 
 	/** @return string */
+	private function contrast_endpoint( $background ) {
+		return $this->contrast_ratio( $background, '#ffffff' ) >= $this->contrast_ratio( $background, '#000000' )
+			? '#ffffff' : '#000000';
+	}
+
+	/** @return string */
 	private function best_action_text( $background ) {
-		$white = $this->contrast_ratio( $background, '#ffffff' );
-		$dark  = $this->contrast_ratio( $background, '#111827' );
-		return $white >= $dark ? '#ffffff' : '#111827';
+		// Keep the existing dark label when readable, otherwise use the
+		// strongest endpoint. Some midtones require true black.
+		return $this->contrast_ratio( $background, '#111827' ) >= 4.5
+			? '#111827' : $this->contrast_endpoint( $background );
+	}
+
+	/**
+	 * Muted notices and soft buttons use the same text colors as the main
+	 * surface. Reduce the tint if it would undo their contrast correction.
+	 *
+	 * @param string   $surface Base surface.
+	 * @param string   $accent  Tint color.
+	 * @param string[] $colors Text and link colors.
+	 * @return string
+	 */
+	private function soft_surface( $surface, $accent, array $colors ) {
+		for ( $weight = 8; $weight > 0; $weight -= 2 ) {
+			$soft = $this->mix( $accent, $surface, $weight );
+			foreach ( $colors as $color ) {
+				if ( $this->contrast_ratio( $color, $soft ) < 4.5 ) {
+					continue 2;
+				}
+			}
+			return $soft;
+		}
+		return $surface;
 	}
 
 	/** @return string */
@@ -451,7 +482,7 @@ final class FrontendAppearance {
 			return $darkened;
 		}
 
-		$target = '#111827' === $text ? '#ffffff' : '#111827';
+		$target = $this->contrast_endpoint( $text );
 		for ( $background_weight = 95; $background_weight >= 0; $background_weight -= 5 ) {
 			$candidate = $this->mix( $background, $target, $background_weight );
 			if ( $this->contrast_ratio( $text, $candidate ) >= 4.5 ) {
@@ -467,7 +498,7 @@ final class FrontendAppearance {
 		if ( $this->contrast_ratio( $foreground, $background ) >= $minimum ) {
 			return $foreground;
 		}
-		$target = $this->luminance( $background ) > 0.5 ? '#111827' : '#ffffff';
+		$target = $this->contrast_endpoint( $background );
 		for ( $foreground_weight = 95; $foreground_weight >= 0; $foreground_weight -= 5 ) {
 			$candidate = $this->mix( $foreground, $target, $foreground_weight );
 			if ( $this->contrast_ratio( $candidate, $background ) >= $minimum ) {

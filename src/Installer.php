@@ -94,7 +94,7 @@ final class Installer {
 	 */
 	public static function initialize_site( $site, $args = array() ) {
 		unset( $args );
-		if ( ! is_multisite() || ! self::is_network_active() ) {
+		if ( ! is_multisite() || ! self::is_network_active() || ( $site instanceof \WP_Site && (int) $site->network_id !== get_current_network_id() ) ) {
 			return;
 		}
 
@@ -119,7 +119,7 @@ final class Installer {
 	 * @return void
 	 */
 	public static function uninitialize_site( $site ) {
-		if ( ! is_multisite() || ! function_exists( 'delete_metadata' ) ) {
+		if ( ! is_multisite() || ! function_exists( 'delete_metadata' ) || ( $site instanceof \WP_Site && (int) $site->network_id !== get_current_network_id() ) ) {
 			return;
 		}
 
@@ -144,28 +144,39 @@ final class Installer {
 	 * @return void
 	 */
 	private static function for_each_site( $callback ) {
-		$site_ids = function_exists( 'get_sites' )
-			? get_sites(
-				array(
-					'fields'  => 'ids',
-					'number'  => 0,
-					'deleted' => 0,
-				)
-			)
-			: array();
-
-		if ( empty( $site_ids ) ) {
+		if ( ! function_exists( 'get_sites' ) ) {
 			call_user_func( $callback );
 			return;
 		}
 
-		foreach ( $site_ids as $site_id ) {
-			$site_id = is_object( $site_id ) && isset( $site_id->blog_id ) ? $site_id->blog_id : $site_id;
-			$site_id = absint( $site_id );
-			if ( $site_id > 0 ) {
-				self::in_site( $site_id, $callback );
+		$network_id = get_current_network_id();
+		$batch_size = 100;
+		$offset     = 0;
+		do {
+			$site_ids = get_sites(
+				array(
+					'fields'     => 'ids',
+					'network_id' => $network_id,
+					'number'     => $batch_size,
+					'offset'     => $offset,
+					'orderby'    => 'id',
+					'order'      => 'ASC',
+					'deleted'    => 0,
+				)
+			);
+			if ( 0 === $offset && empty( $site_ids ) ) {
+				call_user_func( $callback );
+				return;
 			}
-		}
+
+			foreach ( $site_ids as $site_id ) {
+				$site_id = is_object( $site_id ) && isset( $site_id->blog_id ) ? $site_id->blog_id : $site_id;
+				if ( absint( $site_id ) > 0 ) {
+					self::in_site( absint( $site_id ), $callback );
+				}
+			}
+			$offset += $batch_size;
+		} while ( count( $site_ids ) === $batch_size );
 	}
 
 	/**

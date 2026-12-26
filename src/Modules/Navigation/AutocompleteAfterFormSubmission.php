@@ -486,7 +486,7 @@ final class AutocompleteAfterFormSubmission implements ModuleInterface {
 	 * @return bool
 	 */
 	public function enable_cf7_user_nonce( $active, $contact_form ) {
-		return (bool) $active || $this->cf7_form_is_enabled( $contact_form );
+		return (bool) $active || ( $this->cf7_form_is_enabled( $contact_form ) && ! $this->cf7_form_is_demo( $contact_form ) );
 	}
 
 	/**
@@ -501,7 +501,7 @@ final class AutocompleteAfterFormSubmission implements ModuleInterface {
 		}
 
 		$contact_form = wpcf7_get_current_contact_form();
-		if ( ! $this->cf7_form_is_enabled( $contact_form ) ) {
+		if ( ! $this->cf7_form_is_enabled( $contact_form ) || $this->cf7_form_is_demo( $contact_form ) ) {
 			return $hidden_fields;
 		}
 

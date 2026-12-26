@@ -36,7 +36,10 @@ final class DesignSaveHandler {
 		// typed Design allowlist and sanitizes each value before persistence.
 		$settings = isset( $_POST['design'] ) && is_array( $_POST['design'] ) ? wp_unslash( $_POST['design'] ) : array(); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Sanitized field-by-field by DesignRepository::save().
 		$result   = $this->repository->save( $settings, $revision );
-		$notice   = is_wp_error( $result ) ? 'design-stale' : 'design-saved';
+		$notice   = 'design-saved';
+		if ( is_wp_error( $result ) ) {
+			$notice = 'lmscfp_stale_design_revision' === $result->get_error_code() ? 'design-stale' : 'save-error';
+		}
 
 		wp_safe_redirect(
 			add_query_arg(

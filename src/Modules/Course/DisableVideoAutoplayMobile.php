@@ -98,7 +98,13 @@ final class DisableVideoAutoplayMobile implements ModuleInterface {
 
 		$attached = wp_add_inline_script(
 			'learndash_video_script_js',
-			"if ( document.documentElement && document.documentElement.getAttribute( 'data-lmscfp-mobile-video-guard' ) === 'active' && typeof learndash_video_data === 'object' && learndash_video_data.lmscfp_disable_mobile_autoplay ) { learndash_video_data.videos_auto_start = false; }",
+			// Keep the footer handoff in sync with late viewport changes in mobile-video-guard.js.
+			"if ( document.documentElement && document.documentElement.getAttribute( 'data-lmscfp-mobile-video-guard' ) === 'active' && typeof learndash_video_data === 'object' && learndash_video_data && learndash_video_data.lmscfp_disable_mobile_autoplay ) {
+				if ( learndash_video_data.videos_found_provider === 'vimeo' && [ true, 1, '1' ].includes( learndash_video_data.videos_auto_start ) ) {
+					learndash_video_data.videos_show_controls = '1';
+				}
+				learndash_video_data.videos_auto_start = false;
+			}",
 			'before'
 		);
 

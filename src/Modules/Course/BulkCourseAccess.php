@@ -278,8 +278,12 @@ final class BulkCourseAccess implements ModuleInterface {
 		return 'sfwd-courses' === get_post_type( $id ) && 'publish' === get_post_status( $id ) && current_user_can( 'edit_post', $id );
 	}
 
-	/** @param int $id Course. @return array */
-	private function snapshot( $id ) {
+	/**
+	 * @param int   $id   Course ID.
+	 * @param array $main Full settings for this transaction only, never persisted in the journal.
+	 * @return array
+	 */
+	private function snapshot( $id, &$main = array() ) {
 		$main_rows  = get_post_meta( $id, '_sfwd-courses', false );
 		$index_rows = get_post_meta( $id, '_ld_price_type', false );
 		$main       = count( $main_rows ) === 1 && is_array( $main_rows[0] ) ? $main_rows[0] : array();
@@ -290,6 +294,33 @@ final class BulkCourseAccess implements ModuleInterface {
 			'index'        => count( $index_rows ) === 1 ? $index_rows[0] : '',
 			'valid'        => count( $main_rows ) === 1 && count( $index_rows ) <= 1 && is_string( $mode ) && ( ! $index_rows || $index_rows[0] === $mode ),
 		);
+	}
+
+	/**
+	 * LearnDash rewrites the entire settings row on a mode change. Its writer
+	 * reads unslashed values, but WordPress unslashes them again on update.
+	 * Supply a slashed copy for just that first read. Subsequent reads, including
+	 * those in update hooks, must see the actual database values.
+	 *
+	 * @param int    $id       Locked course ID.
+	 * @param array $settings Current settings, including edits since preview.
+	 * @return callable|null
+	 */
+	private function slashed_settings_filter( $id, array $settings ) {
+		$slashed = wp_slash( $settings );
+		if ( $slashed === $settings ) {
+			return null;
+		}
+
+		$used = false;
+		return static function ( $value, $post_id, $key, $single ) use ( $id, $slashed, &$used ) {
+			if ( $used || $id !== (int) $post_id || '_sfwd-courses' !== $key || ! $single ) {
+				return $value;
+			}
+			$used = true;
+			// Respect any earlier metadata override. Verification below rejects drift.
+			return null === $value ? array( $slashed ) : $value;
+		};
 	}
 
 	/** @return bool */
@@ -321,7 +352,7 @@ final class BulkCourseAccess implements ModuleInterface {
 			}
 			wp_cache_delete( $id, 'post_meta' );
 			clean_post_cache( $id );
-			$current  = $this->snapshot( $id );
+			$current  = $this->snapshot( $id, $settings );
 			$before   = $job['items'][ $id ]['before'];
 			$expected = 'apply' === $operation ? $before : array(
 				'mode'         => 'closed',
@@ -340,8 +371,12 @@ final class BulkCourseAccess implements ModuleInterface {
 				$job['items'][ $id ]['state'] = 'apply' === $operation ? 'skipped' : 'rollback-conflict';
 			} else {
 				$target        = 'apply' === $operation ? 'closed' : 'open';
+				$read          = $this->slashed_settings_filter( $id, $settings );
 				self::$writing = true;
 				try {
+					if ( null !== $read ) {
+						add_filter( 'get_post_metadata', $read, PHP_INT_MAX, 4 );
+					}
 					learndash_update_setting( $id, 'course_price_type', $target );
 					if ( 'rollback' === $operation && ! $before['index_exists'] ) {
 						delete_post_meta( $id, '_ld_price_type' );
@@ -353,16 +388,21 @@ final class BulkCourseAccess implements ModuleInterface {
 					}
 				} finally {
 					self::$writing = false;
+					if ( null !== $read ) {
+						remove_filter( 'get_post_metadata', $read, PHP_INT_MAX );
+					}
 				}
 				wp_cache_delete( $id, 'post_meta' );
-				$after = $this->snapshot( $id );
+				$after = $this->snapshot( $id, $saved );
 				$want  = 'apply' === $operation ? array(
 					'mode'         => 'closed',
 					'index_exists' => true,
 					'index'        => 'closed',
 					'valid'        => true,
 				) : $before;
-				if ( $after !== $want ) {
+				$settings['sfwd-courses_course_price_type'] = $target;
+				$expected_marker = 'apply' === $operation ? (string) $job['token'] : '';
+				if ( $after !== $want || $saved !== $settings || get_post_meta( $id, self::MARKER_META, true ) !== $expected_marker ) {
 					throw new \RuntimeException( 'verification' );
 				}
 				$job['items'][ $id ]['state'] = 'apply' === $operation ? 'applied' : 'rolled-back';

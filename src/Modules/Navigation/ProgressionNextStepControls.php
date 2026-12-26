@@ -237,7 +237,7 @@ final class ProgressionNextStepControls implements ModuleInterface {
 
 			$next_id = $this->next_incomplete_lesson_quiz_id( $step_id, $course_id, $user_id );
 			if ( $next_id > 0 ) {
-				return $this->validated_step_url( $next_id, $course_id, $user_id, true );
+				return $this->validated_step_url( $next_id, $step_id, $course_id, $user_id, true );
 			}
 		}
 
@@ -261,7 +261,7 @@ final class ProgressionNextStepControls implements ModuleInterface {
 	 */
 	public function resolve_next_step_url( $step_id, $course_id, $user_id, $require_accessible = true ) {
 		$next_id = $this->next_step_id( $step_id, $course_id, $user_id );
-		return $this->validated_step_url( $next_id, $course_id, $user_id, $require_accessible );
+		return $this->validated_step_url( $next_id, $step_id, $course_id, $user_id, $require_accessible );
 	}
 
 	/**
@@ -286,12 +286,18 @@ final class ProgressionNextStepControls implements ModuleInterface {
 
 	/**
 	 * @param int  $step_id Target step ID.
+	 * @param int  $current_id Originating step ID.
 	 * @param int  $course_id Course ID.
 	 * @param int  $user_id User ID.
 	 * @param bool $require_accessible Require current content access.
 	 * @return string
 	 */
-	private function validated_step_url( $step_id, $course_id, $user_id, $require_accessible ) {
+	private function validated_step_url( $step_id, $current_id, $course_id, $user_id, $require_accessible ) {
+		// WordPress treats get_post( 0 ) as a request for the global post.
+		if ( $step_id <= 0 || $step_id === absint( $current_id ) ) {
+			return '';
+		}
+
 		$step = get_post( $step_id );
 		if (
 			! is_a( $step, 'WP_Post' )
@@ -304,15 +310,19 @@ final class ProgressionNextStepControls implements ModuleInterface {
 		}
 
 		try {
-			$url = function_exists( 'learndash_get_step_permalink' )
-				? learndash_get_step_permalink( $step->ID, $course_id )
-				: get_permalink( $step->ID );
+			if ( function_exists( 'learndash_get_step_permalink' ) ) {
+				$url         = learndash_get_step_permalink( $step->ID, $course_id );
+				$current_url = learndash_get_step_permalink( $current_id, $course_id );
+			} else {
+				$url         = get_permalink( $step->ID );
+				$current_url = get_permalink( $current_id );
+			}
 		} catch ( \Throwable $error ) {
 			unset( $error );
 			return '';
 		}
 
-		return is_string( $url ) ? $url : '';
+		return is_string( $url ) && $url !== $current_url ? $url : '';
 	}
 
 	/**
@@ -439,9 +449,7 @@ final class ProgressionNextStepControls implements ModuleInterface {
 			}
 
 			if ( ! $this->step_is_complete( $candidate_id, $course_id, $user_id ) ) {
-				return '' !== $this->validated_step_url( $candidate_id, $course_id, $user_id, true )
-					? $candidate_id
-					: 0;
+				return $candidate_id;
 			}
 		}
 

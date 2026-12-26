@@ -41,6 +41,48 @@ final class PasswordResetMailer {
 	}
 
 	/**
+	 * A comment, a removed attribute, or an empty anchor cannot deliver a link.
+	 * Accept a visible URL or an anchor whose entire destination is the token.
+	 *
+	 * @param mixed $body Reset email template.
+	 * @return bool
+	 */
+	public static function has_usable_reset_link( $body ) {
+		if ( ! is_string( $body ) || false === stripos( $body, '%Reset Link%' ) ) {
+			return false;
+		}
+
+		$body = str_ireplace( '%Reset Link%', '%Reset Link%', $body );
+		return self::contains_link( wp_kses_post( $body ), '%Reset Link%' );
+	}
+
+	/**
+	 * Check the filtered HTML both before substitution and before delivery.
+	 *
+	 * @param string $html Sanitized email body.
+	 * @param string $link Token or exact unescaped reset URL.
+	 * @return bool
+	 */
+	private static function contains_link( $html, $link ) {
+		$tokens = new \WP_HTML_Tag_Processor( $html );
+		$anchor = false;
+		while ( $tokens->next_token() ) {
+			if ( '#text' === $tokens->get_token_type() ) {
+				$text = $tokens->get_modifiable_text();
+				if ( false !== strpos( $text, $link ) || ( $anchor && '' !== trim( $text ) ) ) {
+					return true;
+				}
+			} elseif ( 'A' === $tokens->get_tag() ) {
+				$anchor = ! $tokens->is_tag_closer() && $link === $tokens->get_attribute( 'href' );
+			} elseif ( $anchor && 'IMG' === $tokens->get_tag() && $tokens->get_attribute( 'src' ) ) {
+				return true;
+			}
+		}
+
+		return false;
+	}
+
+	/**
 	 * @param string   $title Core subject.
 	 * @param string   $user_login User login.
 	 * @param \WP_User $user User object.
@@ -48,7 +90,7 @@ final class PasswordResetMailer {
 	 */
 	public function filter_title( $title, $user_login = '', $user = null ) {
 		unset( $user_login, $user );
-		if ( '' === $this->reset_page_url() ) {
+		if ( '' === $this->reset_page_url() || ! self::has_usable_reset_link( $this->settings['reset_email_body'] ?? '' ) ) {
 			return $title;
 		}
 
@@ -65,7 +107,8 @@ final class PasswordResetMailer {
 	public function filter_message( $message, $key, $user_login, $user = null ) {
 		unset( $user );
 		$login_page = $this->reset_page_url();
-		if ( '' === $login_page ) {
+		$body       = $this->settings['reset_email_body'] ?? '';
+		if ( '' === $login_page || ! self::has_usable_reset_link( $body ) ) {
 			return $message;
 		}
 
@@ -79,14 +122,14 @@ final class PasswordResetMailer {
 			),
 			$login_page
 		);
-		$body       = isset( $this->settings['reset_email_body'] ) ? (string) $this->settings['reset_email_body'] : '';
 		$body       = str_ireplace(
 			array( '%User Login%', '%Reset Link%' ),
 			array( esc_html( $user_login ), esc_url( $reset_link ) ),
 			$body
 		);
 
-		return self::MARKER . wp_kses_post( $body );
+		$body = wp_kses_post( $body );
+		return self::contains_link( $body, $reset_link ) ? self::MARKER . $body : $message;
 	}
 
 	/**

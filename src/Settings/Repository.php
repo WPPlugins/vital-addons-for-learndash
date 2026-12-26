@@ -7,6 +7,7 @@
 
 namespace LMSCrafter\FeaturePack\Settings;
 
+use LMSCrafter\FeaturePack\Auth\PasswordResetMailer;
 use LMSCrafter\FeaturePack\Modules\Registry;
 use WP_Error;
 
@@ -191,13 +192,37 @@ final class Repository {
 	 *
 	 * @param array $submitted Submitted module data.
 	 * @param int   $expected_revision Revision from the rendered form.
+	 * @param bool|null $delete_data Uninstall preference from the same form, if present.
 	 * @return array|WP_Error
 	 */
-	public function save( array $submitted, $expected_revision ) {
+	public function save( array $submitted, $expected_revision, $delete_data = null ) {
 		$this->last_save_tightened_sample_access         = false;
 		$this->last_save_activated_not_enrolled_redirect = false;
 		$this->last_save_activated_resume_learning       = false;
 
+		$key = WriteLock::acquire( self::OPTION_NAME );
+		if ( '' === $key ) {
+			return WriteLock::error();
+		}
+
+		try {
+			$this->cache = null;
+			$result = $this->save_locked( $submitted, $expected_revision );
+			if ( ! is_wp_error( $result ) && null !== $delete_data ) {
+				$this->save_delete_data_on_uninstall( $delete_data );
+			}
+			return $result;
+		} finally {
+			WriteLock::release( $key );
+		}
+	}
+
+	/**
+	 * @param array $submitted Submitted settings.
+	 * @param int   $expected_revision Revision shown on the form.
+	 * @return array|WP_Error
+	 */
+	private function save_locked( array $submitted, $expected_revision ) {
 		$current = $this->all();
 
 		if ( (int) $current['schema_version'] > self::SCHEMA_VERSION ) {
@@ -246,14 +271,30 @@ final class Repository {
 			);
 		}
 
+		// Legacy templates with no link fall back to core at send time. An
+		// unrelated change must remain possible without editing a dormant form.
+		$login  = $next['modules']['front-end-login'];
+		$before = $current['modules']['front-end-login'];
+		$body   = $login['settings']['reset_email_body'];
+		if (
+			( $body !== $before['settings']['reset_email_body'] || ( $login['enabled'] && ! $before['enabled'] ) )
+			&& ! PasswordResetMailer::has_usable_reset_link( $body )
+		) {
+			return new WP_Error( 'lmscfp_reset_link_missing', __( 'Include %Reset Link% in the password reset email body.', 'vital-addons-for-learndash' ) );
+		}
+
 		// "Restart the timer" is a one-shot request, never a stored preference.
 		$sandbox_restart = ! empty( $next['modules']['email-sandbox-mode']['settings']['restart_timer'] );
 		if ( isset( $next['modules']['email-sandbox-mode']['settings']['restart_timer'] ) ) {
 			$next['modules']['email-sandbox-mode']['settings']['restart_timer'] = false;
 		}
 
-		update_option( self::OPTION_NAME, $next, false );
+		if ( ! WriteLock::persist( self::OPTION_NAME, $next ) ) {
+			$this->cache = null;
+			return WriteLock::error();
+		}
 
+		WriteLock::refresh( self::EMAIL_SANDBOX_EXPIRY_OPTION );
 		$current_sandbox  = $current['modules']['email-sandbox-mode'];
 		$next_sandbox     = $next['modules']['email-sandbox-mode'];
 		$current_duration = isset( $current_sandbox['settings']['auto_expire_minutes'] ) ? (int) $current_sandbox['settings']['auto_expire_minutes'] : 60;
@@ -262,9 +303,8 @@ final class Repository {
 		// The page saves every module at once, so an expired timer must not be
 		// re-armed by an unrelated edit: that would silently pause all site email
 		// again. It restarts only when the sandbox is newly enabled, its duration
-		// changes, the administrator explicitly asks, or no timer exists yet.
-		$timer_needs_reset = false === $existing_expiry
-			|| $sandbox_restart
+		// changes, or the administrator explicitly asks. Missing is expired.
+		$timer_needs_reset = $sandbox_restart
 			|| ( $next_duration <= 0 && 0 !== (int) $existing_expiry );
 
 		if ( ! empty( $next_sandbox['enabled'] ) && ( empty( $current_sandbox['enabled'] ) || $current_duration !== $next_duration || $timer_needs_reset ) ) {

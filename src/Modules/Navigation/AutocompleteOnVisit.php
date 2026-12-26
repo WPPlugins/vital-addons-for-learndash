@@ -14,6 +14,8 @@ use LMSCrafter\FeaturePack\Support\ReadOnlyCourseAccess;
 defined( 'ABSPATH' ) || exit;
 
 final class AutocompleteOnVisit implements ModuleInterface {
+	use LearnerVisit;
+
 	private const META_KEY     = '_lmscfp_autocomplete_on_visit';
 	private const NONCE_ACTION = 'lmscfp_autocomplete_on_visit_override';
 	private const NONCE_NAME   = 'lmscfp_autocomplete_on_visit_nonce';
@@ -300,17 +302,7 @@ final class AutocompleteOnVisit implements ModuleInterface {
 	 */
 	private function current_request_step() {
 		if (
-			is_admin()
-			|| wp_doing_ajax()
-			|| wp_doing_cron()
-			|| ( defined( 'REST_REQUEST' ) && REST_REQUEST )
-			|| ( defined( 'XMLRPC_REQUEST' ) && XMLRPC_REQUEST )
-			|| ( defined( 'WP_CLI' ) && WP_CLI )
-			|| ( function_exists( 'wp_is_json_request' ) && wp_is_json_request() )
-			|| is_feed()
-			|| is_embed()
-			|| is_preview()
-			|| $this->is_speculative_request()
+			! $this->is_learner_visit()
 			|| ! is_singular( array( 'sfwd-lessons', 'sfwd-topic' ) )
 		) {
 			return false;
@@ -326,26 +318,6 @@ final class AutocompleteOnVisit implements ModuleInterface {
 		}
 
 		return $step;
-	}
-
-	/**
-	 * Browsers prefetch or prerender links a learner merely hovers (instant.page,
-	 * Speculation Rules, link prefetch). Those requests carry the learner's
-	 * cookies but are not visits, so they must never complete a step.
-	 *
-	 * @return bool
-	 */
-	private function is_speculative_request() {
-		foreach ( array( 'HTTP_SEC_PURPOSE', 'HTTP_PURPOSE', 'HTTP_X_PURPOSE', 'HTTP_X_MOZ' ) as $header ) {
-			if ( ! isset( $_SERVER[ $header ] ) || ! is_scalar( $_SERVER[ $header ] ) ) {
-				continue;
-			}
-			$value = strtolower( sanitize_text_field( wp_unslash( (string) $_SERVER[ $header ] ) ) );
-			if ( false !== strpos( $value, 'prefetch' ) || false !== strpos( $value, 'prerender' ) || false !== strpos( $value, 'preview' ) ) {
-				return true;
-			}
-		}
-		return false;
 	}
 
 	/**

@@ -75,6 +75,13 @@ $lmscfp_cleanup_current_site = static function () use ( $lmscfp_site_meta_key ) 
 	}
 
 	if ( ! $lmscfp_delete_data ) {
+		// Reinstalling must never silently resume intercepting site mail.
+		$lmscfp_settings = get_option( 'lmscfp_settings', array() );
+		if ( ! empty( $lmscfp_settings['modules']['email-sandbox-mode']['enabled'] ) ) {
+			$lmscfp_settings['modules']['email-sandbox-mode']['enabled'] = false;
+			$lmscfp_settings['revision'] = (int) ( $lmscfp_settings['revision'] ?? 1 ) + 1;
+			update_option( 'lmscfp_settings', $lmscfp_settings, false );
+		}
 		return;
 	}
 

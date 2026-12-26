@@ -116,11 +116,13 @@
 					.map( ( part ) => parseInt( part, 16 ) );
 			const firstRgb = parse( first );
 			const secondRgb = parse( second );
-			const weight = firstWeight / 100;
+			// Keep the products integral until division for PHP half-up parity.
 			return `#${ firstRgb
 				.map( ( channel, index ) =>
 					Math.round(
-						channel * weight + secondRgb[ index ] * ( 1 - weight )
+						( channel * firstWeight +
+							secondRgb[ index ] * ( 100 - firstWeight ) ) /
+							100
 					)
 						.toString( 16 )
 						.padStart( 2, '0' )
@@ -128,13 +130,32 @@
 				.join( '' ) }`;
 		}
 
-		// Mirrors FrontendAppearance::best_action_text() so the preview's button
-		// text matches the frontend exactly.
-		function contrastText( hex ) {
+		// Mirror FrontendAppearance so the same colors reach the live preview.
+		function contrastEndpoint( hex ) {
 			return contrastRatio( hex, '#ffffff' ) >=
-				contrastRatio( hex, '#111827' )
+				contrastRatio( hex, '#000000' )
 				? '#ffffff'
-				: '#111827';
+				: '#000000';
+		}
+
+		function contrastText( hex ) {
+			return contrastRatio( hex, '#111827' ) >= 4.5
+				? '#111827'
+				: contrastEndpoint( hex );
+		}
+
+		function softSurface( surface, accent, colors ) {
+			for ( let weight = 8; weight > 0; weight -= 2 ) {
+				const soft = mixColor( accent, surface, weight );
+				if (
+					colors.every(
+						( color ) => contrastRatio( color, soft ) >= 4.5
+					)
+				) {
+					return soft;
+				}
+			}
+			return surface;
 		}
 
 		function darkenColor( hex, percent ) {
@@ -148,7 +169,7 @@
 			if ( contrastRatio( text, darkened ) >= 4.5 ) {
 				return darkened;
 			}
-			const target = text === '#111827' ? '#ffffff' : '#111827';
+			const target = contrastEndpoint( text );
 			for ( let weight = 95; weight >= 0; weight -= 5 ) {
 				const candidate = mixColor( background, target, weight );
 				if ( contrastRatio( text, candidate ) >= 4.5 ) {
@@ -162,8 +183,7 @@
 			if ( contrastRatio( foreground, background ) >= minimum ) {
 				return foreground;
 			}
-			const target =
-				colorLuminance( background ) > 0.5 ? '#111827' : '#ffffff';
+			const target = contrastEndpoint( background );
 			for ( let weight = 95; weight >= 0; weight -= 5 ) {
 				const candidate = mixColor( foreground, target, weight );
 				if ( contrastRatio( candidate, background ) >= minimum ) {
@@ -236,62 +256,50 @@
 					values.surface_color,
 					4.5
 				);
-				preview.style.setProperty(
-					'--lmscfp-ui-accent',
-					effectiveAccent
+				const linkHover = ensureContrast(
+					darkenColor( effectiveAccent, 18 ),
+					values.surface_color,
+					4.5
 				);
-				preview.style.setProperty(
-					'--lmscfp-ui-accent-dark',
-					darkenColor( effectiveAccent, 18 )
+				const text = ensureContrast(
+					values.text_color,
+					values.surface_color,
+					4.5
 				);
-				preview.style.setProperty(
-					'--lmscfp-ui-action',
-					values.action_color
-				);
-				preview.style.setProperty(
-					'--lmscfp-ui-action-contrast',
-					effectiveAction
+				const muted = ensureContrast(
+					values.muted_text_color,
+					values.surface_color,
+					4.5
 				);
 				const actionText = contrastText( values.action_color );
-				preview.style.setProperty(
-					'--lmscfp-ui-action-hover',
-					actionHover( values.action_color, actionText )
-				);
-				preview.style.setProperty(
-					'--lmscfp-ui-action-text',
-					actionText
-				);
-				preview.style.setProperty(
-					'--lmscfp-ui-text',
-					ensureContrast(
-						values.text_color,
-						values.surface_color,
-						4.5
-					)
-				);
-				preview.style.setProperty(
-					'--lmscfp-ui-muted',
-					ensureContrast(
-						values.muted_text_color,
-						values.surface_color,
-						4.5
-					)
-				);
-				preview.style.setProperty(
-					'--lmscfp-ui-surface',
-					values.surface_color
-				);
-				preview.style.setProperty(
-					'--lmscfp-ui-soft',
-					mixColor( effectiveAccent, values.surface_color, 8 )
-				);
-				preview.style.setProperty(
-					'--lmscfp-ui-border',
-					ensureContrast(
+				const colors = {
+					accent: effectiveAccent,
+					'accent-dark': linkHover,
+					action: values.action_color,
+					'action-contrast': effectiveAction,
+					'action-hover': actionHover(
+						values.action_color,
+						actionText
+					),
+					'action-text': actionText,
+					text,
+					muted,
+					surface: values.surface_color,
+					soft: softSurface( values.surface_color, effectiveAccent, [
+						text,
+						muted,
+						effectiveAccent,
+						linkHover,
+						effectiveAction,
+					] ),
+					border: ensureContrast(
 						values.border_color,
 						values.surface_color,
 						3
-					)
+					),
+				};
+				Object.entries( colors ).forEach( ( [ name, color ] ) =>
+					preview.style.setProperty( '--lmscfp-ui-' + name, color )
 				);
 			}
 
@@ -478,6 +486,11 @@
 		}
 
 		const card = field.closest( '[data-module-card]' );
+		// An enabled but unavailable module remains switchable. An edit or
+		// form reset cannot resolve a server-side conflict or dependency.
+		if ( card.dataset.state === 'unavailable' ) {
+			return;
+		}
 		const required = Array.from(
 			card.querySelectorAll( '[data-required="true"]' )
 		);

@@ -2,7 +2,7 @@
 # This file is distributed under GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Vital Addons for LearnDash 1.0.3.2\n"
+"Project-Id-Version: Vital Addons for LearnDash 1.0.3.3\n"
 "Report-Msgid-Bugs-To: https://lmscrafter.com/\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -40,7 +40,7 @@ msgid "https://lmscrafter.com/"
 msgstr ""
 
 #: src/Admin/ControlsPage.php:99
-#: src/Modules/WordPress/EmailSandbox.php:373
+#: src/Modules/WordPress/EmailSandbox.php:372
 msgid "Vital Addons"
 msgstr ""
 
@@ -65,18 +65,18 @@ msgstr ""
 
 #: src/Admin/ControlsPage.php:165
 #: src/Admin/ControlsPage.php:194
-#: src/Admin/ControlsPage.php:1256
+#: src/Admin/ControlsPage.php:1257
 msgid "Active"
 msgstr ""
 
 #: src/Admin/ControlsPage.php:166
-#: src/Admin/ControlsPage.php:1257
+#: src/Admin/ControlsPage.php:1258
 msgid "Inactive"
 msgstr ""
 
 #: src/Admin/ControlsPage.php:167
 #: src/Admin/ControlsPage.php:978
-#: src/Admin/ControlsPage.php:1258
+#: src/Admin/ControlsPage.php:1259
 msgid "Needs setup"
 msgstr ""
 
@@ -163,10 +163,10 @@ msgid "Learner"
 msgstr ""
 
 #: src/Admin/ControlsPage.php:257
-#: src/Compatibility/CompatibilityEvaluator.php:1041
-#: src/Compatibility/CompatibilityEvaluator.php:1057
-#: src/Compatibility/CompatibilityEvaluator.php:1082
-#: src/Compatibility/CompatibilityEvaluator.php:1102
+#: src/Compatibility/CompatibilityEvaluator.php:926
+#: src/Compatibility/CompatibilityEvaluator.php:942
+#: src/Compatibility/CompatibilityEvaluator.php:967
+#: src/Compatibility/CompatibilityEvaluator.php:987
 msgid "WordPress"
 msgstr ""
 
@@ -221,7 +221,7 @@ msgstr ""
 
 #: src/Admin/ControlsPage.php:323
 #: src/Admin/ControlsPage.php:497
-#: src/Admin/ControlsPage.php:1303
+#: src/Admin/ControlsPage.php:1304
 msgid "(opens in a new tab)"
 msgstr ""
 
@@ -583,84 +583,92 @@ msgstr ""
 msgid "Finish setup before using this module."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1259
+#: src/Admin/ControlsPage.php:1260
 msgid "Unavailable"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1297
+#: src/Admin/ControlsPage.php:1298
 msgid "Is Vital Addons helping your LearnDash site?"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1298
+#: src/Admin/ControlsPage.php:1299
 msgid "A short review on WordPress.org helps other course creators find it. It takes about a minute."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1303
+#: src/Admin/ControlsPage.php:1304
 msgid "Leave a review"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1304
+#: src/Admin/ControlsPage.php:1305
 msgid "Don’t show this again"
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1318
+#: src/Admin/ControlsPage.php:1319
 #: src/Admin/SaveHandler.php:39
 msgid "You are not allowed to manage Vital Addons."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1337
+#: src/Admin/ControlsPage.php:1338
+msgid "Settings were not saved. In Front End Login, include %Reset Link% as text or as the link address in the password reset email body."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1342
+msgid "The save could not be confirmed. Reload this page and try again. If these settings came from a newer version, update Vital Addons first."
+msgstr ""
+
+#: src/Admin/ControlsPage.php:1346
 msgid "Vital Addons design saved."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1341
+#: src/Admin/ControlsPage.php:1350
 msgid "The design changed in another tab. Reload this page before saving again."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1345
+#: src/Admin/ControlsPage.php:1354
 msgid "Vital Addons settings saved."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1349
+#: src/Admin/ControlsPage.php:1358
 msgid "Sample content login protection is now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1351
+#: src/Admin/ControlsPage.php:1360
 msgid "If this site uses full-page caching or a CDN, purge it now before relying on this protection. Vital Addons cannot invalidate or verify every external cache; pages cached before this save may still expose sample content to logged-out visitors."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1357
+#: src/Admin/ControlsPage.php:1366
 msgid "Not-Enrolled Redirect is now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1359
+#: src/Admin/ControlsPage.php:1368
 msgid "If this site uses full-page caching or a CDN, purge cached LearnDash course pages now. Vital Addons cannot invalidate or verify every external cache; a response cached before this save may bypass a retained per-course redirect."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1365
+#: src/Admin/ControlsPage.php:1374
 msgid "New course-access protections are now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1367
+#: src/Admin/ControlsPage.php:1376
 msgid "If this site uses full-page caching or a CDN, purge cached LearnDash course and sample-content pages now. Vital Addons cannot invalidate or verify every external cache; responses cached before this save may bypass the new protections."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1373
+#: src/Admin/ControlsPage.php:1382
 msgid "Personalized Resume Learning output is now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1375
+#: src/Admin/ControlsPage.php:1384
 msgid "If this site uses full-page caching or a CDN, purge pages containing the Resume Learning shortcode, block, widget, or page-builder content now. Fresh Vital Addons responses are private and non-cacheable, but Vital Addons cannot invalidate or verify every external cache; personalized pages cached before this save may still be served."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1381
+#: src/Admin/ControlsPage.php:1390
 msgid "New personalized and course-access boundaries are now active."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1383
+#: src/Admin/ControlsPage.php:1392
 msgid "If this site uses full-page caching or a CDN, purge cached LearnDash, sample-content, and Resume Learning pages now. Fresh protected responses use private cache controls, but Vital Addons cannot invalidate or verify every external cache; responses cached before this save may bypass the new boundaries."
 msgstr ""
 
-#: src/Admin/ControlsPage.php:1387
+#: src/Admin/ControlsPage.php:1396
 msgid "The settings changed in another tab. Reload this page before saving again."
 msgstr ""
 
@@ -676,7 +684,7 @@ msgstr ""
 
 #. translators: %s: design control label, such as Accent color.
 #: src/Admin/DesignPage.php:43
-#: src/Support/FrontendAppearance.php:320
+#: src/Support/FrontendAppearance.php:322
 #, php-format
 msgid "%s needed a contrast-safe fallback in the preview and on the frontend."
 msgstr ""
@@ -766,7 +774,7 @@ msgstr ""
 #: src/Auth/ManualUserVerification.php:117
 #: src/Modules/WordPress/FrontEndLogin.php:148
 #: src/Modules/WordPress/FrontEndLogin.php:544
-#: src/Modules/WordPress/FrontEndLogin.php:1212
+#: src/Modules/WordPress/FrontEndLogin.php:1223
 msgid "Your account is not yet verified."
 msgstr ""
 
@@ -814,362 +822,362 @@ msgstr ""
 msgid "Unverify"
 msgstr ""
 
-#: src/Auth/PasswordResetMailer.php:55
+#: src/Auth/PasswordResetMailer.php:97
 #: src/Modules/WordPress/FrontEndLogin.php:188
 msgid "Password Reset"
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:811
+#: src/Compatibility/CompatibilityEvaluator.php:698
 msgid "PowerPack’s overlapping module is active. Disable that PowerPack module before enabling this Vital Addons control; other modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:820
+#: src/Compatibility/CompatibilityEvaluator.php:705
 msgid "This module is unavailable in this installation."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:828
+#: src/Compatibility/CompatibilityEvaluator.php:713
 msgid "PowerPack’s Auto Complete Course Lessons and Topics module is active. Disable that module before enabling Vital Addons Autocomplete on Visit so only one plugin can write lesson or topic completion during a visit. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:836
+#: src/Compatibility/CompatibilityEvaluator.php:721
 msgid "Uncanny Toolkit Pro’s Autocomplete Lessons & Topics module is active. Disable that module before enabling Vital Addons Autocomplete on Visit so only one plugin owns visit-time progress and Mark Complete output. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:844
+#: src/Compatibility/CompatibilityEvaluator.php:729
 msgid "Uncanny Toolkit Pro’s quiz-grading autocomplete module is active. Disable that module before enabling Vital Addons Autocomplete After Quiz Grading so only one plugin owns post-grading progress. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:852
+#: src/Compatibility/CompatibilityEvaluator.php:737
 msgid "Uncanny Toolkit Pro’s quiz-results autocomplete module is active. Disable that module before enabling Vital Addons Autocomplete After Quiz Pass so only one plugin owns finalized quiz-result progression. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:860
+#: src/Compatibility/CompatibilityEvaluator.php:745
 msgid "Uncanny Toolkit’s Disable Emails module is active. Disable that module before enabling Vital Addons Email Sandbox so one product owns mail suppression, recovery exceptions, timers, and administrator delivery status. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:874
+#: src/Compatibility/CompatibilityEvaluator.php:759
 msgid "Uncanny Toolkit Pro’s Gravity Forms autocomplete module is already active, and no other supported Vital Addons form provider is ready. Disable that Uncanny module to use Vital Addons’s Gravity Forms adapter, or activate Elementor Pro Forms or Contact Form 7. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:882
+#: src/Compatibility/CompatibilityEvaluator.php:767
 msgid "PowerPack’s Remove Price Section module is active. Disable that module before enabling Vital Addons Hide Course Price because PowerPack’s global front-end and wp-admin CSS would bypass Vital Addons’s queried-course isolation. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:890
+#: src/Compatibility/CompatibilityEvaluator.php:775
 msgid "PowerPack’s Unlimited Quiz Attempts module is active. Disable that module before enabling Vital Addons Admin Quiz Testing because PowerPack authorizes the current viewer instead of LearnDash’s evaluated user, defeating learner-attempt isolation. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:898
+#: src/Compatibility/CompatibilityEvaluator.php:783
 msgid "Uncanny Toolkit’s Front End Login module is active. Disable that module before enabling Vital Addons Front End Login so only one plugin owns login, password-reset, and wp-login.php redirects. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:906
+#: src/Compatibility/CompatibilityEvaluator.php:791
 msgid "Uncanny Toolkit’s Menu Item Visibility module is active. Disable that module before enabling Vital Addons Menu Item Visibility so only one plugin filters the site header and navigation tree. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:914
+#: src/Compatibility/CompatibilityEvaluator.php:799
 msgid "Uncanny Toolkit’s Log In/Log Out Links module is active. Disable that module before enabling Vital Addons Log In/Log Out Menu Links so only one plugin resolves authentication placeholders in the site header and navigation. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:922
+#: src/Compatibility/CompatibilityEvaluator.php:807
 msgid "Login Logout Menu & Redirect is active. Disable that dedicated LMS Crafter plugin before enabling Vital Addons Login/Logout Redirects so only one product owns authentication destinations. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:930
+#: src/Compatibility/CompatibilityEvaluator.php:815
 msgid "Uncanny Toolkit’s Log In/Log Out Redirects module is active. Disable that module before enabling Vital Addons Login/Logout Redirects so only one plugin owns authentication destinations. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:938
+#: src/Compatibility/CompatibilityEvaluator.php:823
 msgid "Uncanny Toolkit’s Not Enrolled Redirect module is active. Disable that module before enabling Vital Addons Not-Enrolled Redirect so only one plugin owns course-entry redirects and per-course destinations. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:946
+#: src/Compatibility/CompatibilityEvaluator.php:831
 msgid "PowerPack has one or more overlapping Focus Mode modules active. Disable its Welcome Message, Lesson Section, Comments on Quiz, and Focus Mode Reply Title modules before enabling Vital Addons Focus Mode so only one plugin owns these hooks. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:954
+#: src/Compatibility/CompatibilityEvaluator.php:839
 msgid "PowerPack has one or more overlapping course-progression modules active. Disable its two Next Step Link modules, Lesson Quiz redirect, and Course Progression module before enabling Vital Addons Next-Step Controls so only one plugin owns navigation and progression. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:962
+#: src/Compatibility/CompatibilityEvaluator.php:847
 msgid "Uncanny Toolkit’s Quiz Completion Advances to Next Step module is active. Disable that module before enabling Vital Addons Next-Step Controls so only one plugin owns quiz-completion navigation. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:970
+#: src/Compatibility/CompatibilityEvaluator.php:855
 msgid "PowerPack’s Quiz Continue Button module is active. Disable that module before enabling Vital Addons Continue After Failed Quiz so failed results keep truthful styling and browser events. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:978
+#: src/Compatibility/CompatibilityEvaluator.php:863
 msgid "PowerPack has an overlapping Assignment Comments or Assignment/Essay Dashboard module active. Disable both PowerPack comment modules before enabling Vital Addons Assignment & Essay Comments so only one plugin owns comment availability and Dashboard filtering. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:986
-msgid "Uncanny Toolkit or PowerPack has an overlapping profile module active. Disable Uncanny’s Groups in User Profiles and PowerPack’s Hide Course Points and Elements modules before enabling FeaturePack Profile Controls so each profile section has one owner. Other Vital Addons modules remain available."
+#: src/Compatibility/CompatibilityEvaluator.php:871
+msgid "Uncanny Toolkit or PowerPack has an overlapping profile module active. Disable Uncanny’s Groups in User Profiles and PowerPack’s Hide Course Points and Elements modules before enabling Vital Addons Profile Controls so each profile section has one owner. Other Vital Addons modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:996
+#: src/Compatibility/CompatibilityEvaluator.php:881
 msgid "The supported LearnDash ProPanel reporting email API is not loaded. Other modules remain available. A different ProPanel email transport needs a separate adapter."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1003
+#: src/Compatibility/CompatibilityEvaluator.php:888
 msgid "LearnDash is required for this module. Install and activate LearnDash; WordPress-only modules remain available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1011
+#: src/Compatibility/CompatibilityEvaluator.php:896
 msgid "This module requires Gravity Forms, Elementor Pro Forms, or Contact Form 7. Install and activate at least one supported form builder; other Vital Addons modules remain available."
 msgstr ""
 
 #. translators: %s: unknown dependency identifier.
-#: src/Compatibility/CompatibilityEvaluator.php:1021
+#: src/Compatibility/CompatibilityEvaluator.php:906
 #, php-format
 msgid "This module declares an unknown dependency (%s) and remains unavailable until that integration is registered."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1048
+#: src/Compatibility/CompatibilityEvaluator.php:933
 msgid "The active WordPress version could not be determined."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1049
+#: src/Compatibility/CompatibilityEvaluator.php:934
 msgid "Check the WordPress version in Tools → Site Health before enabling modules."
 msgstr ""
 
 #. translators: 1: Detected WordPress version, 2: Minimum supported WordPress version.
-#: src/Compatibility/CompatibilityEvaluator.php:1066
+#: src/Compatibility/CompatibilityEvaluator.php:951
 #, php-format
 msgid "WordPress %1$s is below Vital Addons’s declared minimum of %2$s."
 msgstr ""
 
 #. translators: %s: Minimum supported WordPress version.
-#: src/Compatibility/CompatibilityEvaluator.php:1072
+#: src/Compatibility/CompatibilityEvaluator.php:957
 #, php-format
 msgid "Update WordPress to %s or later before enabling Vital Addons."
 msgstr ""
 
 #. translators: %s: Detected WordPress version.
-#: src/Compatibility/CompatibilityEvaluator.php:1091
+#: src/Compatibility/CompatibilityEvaluator.php:976
 #, php-format
 msgid "WordPress %s matches the verified compatibility version."
 msgstr ""
 
 #. translators: 1: Detected WordPress version, 2: Locally tested WordPress version line.
-#: src/Compatibility/CompatibilityEvaluator.php:1111
+#: src/Compatibility/CompatibilityEvaluator.php:996
 #, php-format
 msgid "WordPress %1$s meets the minimum requirement. Compatibility was verified with WordPress %2$s."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1115
+#: src/Compatibility/CompatibilityEvaluator.php:1000
 msgid "Check your enabled modules on staging when using a different WordPress version."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1134
+#: src/Compatibility/CompatibilityEvaluator.php:1019
 msgid "The active PHP version could not be determined."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1135
+#: src/Compatibility/CompatibilityEvaluator.php:1020
 msgid "Check the PHP version in Tools → Site Health or ask your hosting provider."
 msgstr ""
 
 #. translators: 1: Detected PHP version, 2: Minimum supported PHP version.
-#: src/Compatibility/CompatibilityEvaluator.php:1152
+#: src/Compatibility/CompatibilityEvaluator.php:1037
 #, php-format
 msgid "PHP %1$s is below Vital Addons’s declared minimum of %2$s."
 msgstr ""
 
 #. translators: %s: Minimum supported PHP version.
-#: src/Compatibility/CompatibilityEvaluator.php:1158
+#: src/Compatibility/CompatibilityEvaluator.php:1043
 #, php-format
 msgid "Update PHP to %s or later before enabling Vital Addons."
 msgstr ""
 
 #. translators: 1: Detected PHP version, 2: Detected LearnDash version.
-#: src/Compatibility/CompatibilityEvaluator.php:1182
+#: src/Compatibility/CompatibilityEvaluator.php:1067
 #, php-format
 msgid "LearnDash %2$s can show deprecation notices when WordPress loads on PHP %1$s."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1186
+#: src/Compatibility/CompatibilityEvaluator.php:1071
 msgid "Use PHP 8.1 or 8.2 with this LearnDash release, or update LearnDash to a version compatible with your PHP version."
 msgstr ""
 
 #. translators: %s: Detected PHP version.
-#: src/Compatibility/CompatibilityEvaluator.php:1203
+#: src/Compatibility/CompatibilityEvaluator.php:1088
 #, php-format
 msgid "PHP %s has passed Vital Addons’s core compatibility checks."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1206
+#: src/Compatibility/CompatibilityEvaluator.php:1091
 msgid "Also confirm that your LearnDash, theme and other plugins support this PHP version."
 msgstr ""
 
 #. translators: %s: Detected PHP version.
-#: src/Compatibility/CompatibilityEvaluator.php:1223
+#: src/Compatibility/CompatibilityEvaluator.php:1108
 #, php-format
 msgid "PHP %s meets the minimum requirement; compatibility with this version has not been verified."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1226
+#: src/Compatibility/CompatibilityEvaluator.php:1111
 msgid "Check your enabled modules on staging before using this PHP version for learners."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1243
+#: src/Compatibility/CompatibilityEvaluator.php:1128
 msgid "LearnDash is not active. LearnDash-dependent modules are unavailable; WordPress utilities remain usable."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1244
+#: src/Compatibility/CompatibilityEvaluator.php:1129
 msgid "Install and activate LearnDash to use course, navigation, quiz, profile, and certificate modules."
 msgstr ""
 
 #. translators: %s: Detected LearnDash version.
-#: src/Compatibility/CompatibilityEvaluator.php:1262
+#: src/Compatibility/CompatibilityEvaluator.php:1147
 #, php-format
 msgid "LearnDash %s matches the verified compatibility version."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1280
+#: src/Compatibility/CompatibilityEvaluator.php:1165
 msgid "LearnDash is active, but its version could not be determined."
 msgstr ""
 
 #. translators: 1: Detected LearnDash version, 2: Locally tested LearnDash version.
-#: src/Compatibility/CompatibilityEvaluator.php:1283
+#: src/Compatibility/CompatibilityEvaluator.php:1168
 #, php-format
 msgid "LearnDash %1$s is active. Compatibility was verified with LearnDash %2$s."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1287
+#: src/Compatibility/CompatibilityEvaluator.php:1172
 msgid "Check your enabled modules on staging when using a different LearnDash version."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1304
+#: src/Compatibility/CompatibilityEvaluator.php:1189
 msgid "Gravity Forms is not active. Its Autocomplete After Form Submission adapter is unavailable."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1305
+#: src/Compatibility/CompatibilityEvaluator.php:1190
 msgid "Install Gravity Forms only if that adapter is required; Elementor Pro Forms or Contact Form 7 can satisfy the module dependency instead."
 msgstr ""
 
 #. translators: %s: Detected Gravity Forms version.
-#: src/Compatibility/CompatibilityEvaluator.php:1325
+#: src/Compatibility/CompatibilityEvaluator.php:1210
 #, php-format
 msgid "Gravity Forms %s is detected, but Vital Addons requires 2.5 or newer for its native per-form settings."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1328
+#: src/Compatibility/CompatibilityEvaluator.php:1213
 msgid "Gravity Forms is detected, but its version could not be verified. The form-completion adapter remains unavailable."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1329
+#: src/Compatibility/CompatibilityEvaluator.php:1214
 msgid "Update Gravity Forms or verify that version 2.5 or newer is fully loaded."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1344
+#: src/Compatibility/CompatibilityEvaluator.php:1229
 msgid "Uncanny Toolkit Pro’s Gravity Forms autocomplete module already owns per-form completion and the accepted-submission progress hook."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1345
+#: src/Compatibility/CompatibilityEvaluator.php:1230
 msgid "Disable Uncanny’s Gravity Forms autocomplete module to use Vital Addons’s Gravity Forms adapter. Elementor Pro Forms and Contact Form 7 remain independently available."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1360
+#: src/Compatibility/CompatibilityEvaluator.php:1245
 msgid "Gravity Forms is available, but its version could not be determined. Live form compatibility is unverified."
 msgstr ""
 
 #. translators: %s: Detected Gravity Forms version.
-#: src/Compatibility/CompatibilityEvaluator.php:1363
+#: src/Compatibility/CompatibilityEvaluator.php:1248
 #, php-format
 msgid "Gravity Forms %s is available. Live form compatibility is unverified."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1366
+#: src/Compatibility/CompatibilityEvaluator.php:1251
 msgid "Confirm that a successful submission completes the intended lesson or topic on staging before enabling this for learners."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1383
+#: src/Compatibility/CompatibilityEvaluator.php:1268
 msgid "Elementor Pro Forms is not active. Its Autocomplete After Form Submission adapter is unavailable."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1384
+#: src/Compatibility/CompatibilityEvaluator.php:1269
 msgid "The free Elementor plugin does not include Forms. Install Elementor Pro only if this adapter is required."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1400
+#: src/Compatibility/CompatibilityEvaluator.php:1285
 msgid "Elementor Pro is detected, but the classic Forms action APIs required by Vital Addons are not fully loaded."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1401
+#: src/Compatibility/CompatibilityEvaluator.php:1286
 msgid "Confirm the classic Pro Form widget is available. Elementor Atomic Forms are not supported."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1416
+#: src/Compatibility/CompatibilityEvaluator.php:1301
 msgid "Elementor Pro classic Forms is available, but its version could not be determined. Compatibility with this installation is unverified."
 msgstr ""
 
 #. translators: %s: Detected Elementor Pro version.
-#: src/Compatibility/CompatibilityEvaluator.php:1419
+#: src/Compatibility/CompatibilityEvaluator.php:1304
 #, php-format
 msgid "Elementor Pro %s classic Forms is available. Compatibility with this exact version and form configuration is unverified."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1422
+#: src/Compatibility/CompatibilityEvaluator.php:1307
 msgid "Check your selected forms and their submission actions on staging, including validation failures and forms in popups or templates."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1439
+#: src/Compatibility/CompatibilityEvaluator.php:1324
 msgid "Contact Form 7 is not active. Its Autocomplete After Form Submission adapter is unavailable."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1440
+#: src/Compatibility/CompatibilityEvaluator.php:1325
 msgid "Install Contact Form 7 only if that adapter is required; another supported form builder can satisfy the module dependency."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1456
+#: src/Compatibility/CompatibilityEvaluator.php:1341
 msgid "Contact Form 7 is detected, but one or more submission, form-setting, or REST identity APIs required by Vital Addons are unavailable."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1457
+#: src/Compatibility/CompatibilityEvaluator.php:1342
 msgid "Update Contact Form 7 and confirm its form and submission APIs load before enabling this adapter."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1472
+#: src/Compatibility/CompatibilityEvaluator.php:1357
 msgid "Contact Form 7 is available, but its version could not be determined. Compatibility with this installation is unverified."
 msgstr ""
 
 #. translators: %s: Detected Contact Form 7 version.
-#: src/Compatibility/CompatibilityEvaluator.php:1475
+#: src/Compatibility/CompatibilityEvaluator.php:1360
 #, php-format
 msgid "Contact Form 7 %s is available. Compatibility with this exact version and form configuration is unverified."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1478
+#: src/Compatibility/CompatibilityEvaluator.php:1363
 msgid "Check successful submissions, validation failures and email delivery on your selected forms before enabling completion for learners."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1495
+#: src/Compatibility/CompatibilityEvaluator.php:1380
 msgid "WP 2FA is not active. Front End Login continues without a second-factor integration."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1496
+#: src/Compatibility/CompatibilityEvaluator.php:1381
 msgid "Install and configure WP 2FA if you need its supported Native two-factor login flow."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1512
+#: src/Compatibility/CompatibilityEvaluator.php:1397
 msgid "WP 2FA is detected, but its login integration class is unavailable."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1513
+#: src/Compatibility/CompatibilityEvaluator.php:1398
 msgid "Confirm WP 2FA loads correctly before using it with Front End Login."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1528
+#: src/Compatibility/CompatibilityEvaluator.php:1413
 msgid "WP 2FA’s login integration is available, but its version could not be determined. Compatibility with this installation is unverified."
 msgstr ""
 
 #. translators: %s: Detected WP 2FA version.
-#: src/Compatibility/CompatibilityEvaluator.php:1531
+#: src/Compatibility/CompatibilityEvaluator.php:1416
 #, php-format
 msgid "WP 2FA %s is active. Compatibility with this exact version and security policy is unverified."
 msgstr ""
 
-#: src/Compatibility/CompatibilityEvaluator.php:1534
+#: src/Compatibility/CompatibilityEvaluator.php:1419
 msgid "Check login, recovery codes and login destinations with your WP 2FA policy before enabling this for learners."
 msgstr ""
 
@@ -1303,59 +1311,59 @@ msgstr ""
 msgid "This tool requires InnoDB post and user metadata tables for atomic changes and rollback."
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:311
+#: src/Modules/Course/BulkCourseAccess.php:342
 msgid "The LearnDash settings API is unavailable."
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:316
+#: src/Modules/Course/BulkCourseAccess.php:347
 msgid "Could not start a safe database transaction."
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:383
+#: src/Modules/Course/BulkCourseAccess.php:423
 msgid "A write could not be verified. This batch item was rolled back. Reload the journal before continuing."
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:416
+#: src/Modules/Course/BulkCourseAccess.php:456
 msgid "Enable and save this module first. This tool changes selected Open courses to Closed, which can remove public access. Each request processes at most 10 courses. Preview does not change courses. Bulk actions are immediate: the page’s Undo button does not reverse them. Use Roll back here instead."
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:417
+#: src/Modules/Course/BulkCourseAccess.php:457
 msgid "Course IDs"
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:417
+#: src/Modules/Course/BulkCourseAccess.php:457
 msgid "Choose 1–100 published Open courses. Find IDs in the course editor URL. No automatic all-course selection."
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:418
+#: src/Modules/Course/BulkCourseAccess.php:458
 msgid "Preview changes"
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:418
+#: src/Modules/Course/BulkCourseAccess.php:458
 msgid "Load saved operation"
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:420
+#: src/Modules/Course/BulkCourseAccess.php:460
 msgid "Operation results"
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:421
+#: src/Modules/Course/BulkCourseAccess.php:461
 msgid "I have reviewed the courses and confirm the action selected below."
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:422
+#: src/Modules/Course/BulkCourseAccess.php:462
 msgid "Apply next batch"
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:422
+#: src/Modules/Course/BulkCourseAccess.php:462
 msgid "Roll back next batch"
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:423
+#: src/Modules/Course/BulkCourseAccess.php:463
 msgid "Rollback restores only this operation’s access-mode changes and skips courses whose access settings changed afterwards. Other course settings are preserved. Purge page caches after applying or rolling back."
 msgstr ""
 
-#: src/Modules/Course/BulkCourseAccess.php:424
+#: src/Modules/Course/BulkCourseAccess.php:464
 msgid "Clear history and lose rollback"
 msgstr ""
 
@@ -1455,31 +1463,31 @@ msgstr ""
 msgid "The learner must be logged in and have access to the current course. Validation errors, spam, and failed mail do not complete progress."
 msgstr ""
 
-#: src/Modules/Navigation/AutocompleteOnVisit.php:222
+#: src/Modules/Navigation/AutocompleteOnVisit.php:224
 msgid "Vital Addons Autocomplete"
 msgstr ""
 
-#: src/Modules/Navigation/AutocompleteOnVisit.php:245
+#: src/Modules/Navigation/AutocompleteOnVisit.php:247
 msgid "Completion on visit"
 msgstr ""
 
-#: src/Modules/Navigation/AutocompleteOnVisit.php:252
+#: src/Modules/Navigation/AutocompleteOnVisit.php:254
 msgid "Use global setting — enabled"
 msgstr ""
 
-#: src/Modules/Navigation/AutocompleteOnVisit.php:253
+#: src/Modules/Navigation/AutocompleteOnVisit.php:255
 msgid "Use global setting — disabled"
 msgstr ""
 
-#: src/Modules/Navigation/AutocompleteOnVisit.php:257
+#: src/Modules/Navigation/AutocompleteOnVisit.php:259
 msgid "Always enable for this step"
 msgstr ""
 
-#: src/Modules/Navigation/AutocompleteOnVisit.php:258
+#: src/Modules/Navigation/AutocompleteOnVisit.php:260
 msgid "Never enable for this step"
 msgstr ""
 
-#: src/Modules/Navigation/AutocompleteOnVisit.php:260
+#: src/Modules/Navigation/AutocompleteOnVisit.php:262
 msgid "LearnDash still enforces access, progression, quizzes, assignments, timers, videos, and external-step rules."
 msgstr ""
 
@@ -1500,13 +1508,13 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
-#: src/Modules/Navigation/ResumeLearning.php:54
+#: src/Modules/Navigation/ResumeLearning.php:56
 #: src/Modules/Registry.php:695
 msgid "Resume learning"
 msgstr ""
 
 #. translators: %s: LearnDash course or step title.
-#: src/Modules/Navigation/ResumeLearning.php:426
+#: src/Modules/Navigation/ResumeLearning.php:428
 #, php-format
 msgid "Resume learning: %s"
 msgstr ""
@@ -2627,113 +2635,113 @@ msgstr ""
 msgid "Recommended. Only WordPress core recovery-mode messages bypass the sandbox; password resets, store notices, and learner email remain paused."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:239
+#: src/Modules/WordPress/EmailSandbox.php:238
 msgid "Email Sandbox Active"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:240
+#: src/Modules/WordPress/EmailSandbox.php:239
 msgid "WordPress email delivery is currently paused by Vital Addons."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:242
+#: src/Modules/WordPress/EmailSandbox.php:241
 msgid "Email Sandbox Bypassed"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:243
+#: src/Modules/WordPress/EmailSandbox.php:242
 msgid "The emergency code-level bypass is active, so WordPress email delivery is running."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:245
+#: src/Modules/WordPress/EmailSandbox.php:244
 msgid "Email Sandbox Expired"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:246
+#: src/Modules/WordPress/EmailSandbox.php:245
 msgid "The safety timer ended and WordPress email delivery has resumed."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:292
+#: src/Modules/WordPress/EmailSandbox.php:291
 msgid "Vital Addons Email Sandbox is active"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:293
+#: src/Modules/WordPress/EmailSandbox.php:292
 msgid "Delivery paused"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:294
+#: src/Modules/WordPress/EmailSandbox.php:293
 msgid "Messages sent through wp_mail() are intercepted and reported as successful. Password resets, store notices, learner emails, and other WordPress mail will not leave this site."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:296
-#: src/Modules/WordPress/EmailSandbox.php:361
+#: src/Modules/WordPress/EmailSandbox.php:295
+#: src/Modules/WordPress/EmailSandbox.php:360
 msgid "Email Sandbox emergency bypass is active"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:297
+#: src/Modules/WordPress/EmailSandbox.php:296
 msgid "Delivery running"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:298
+#: src/Modules/WordPress/EmailSandbox.php:297
 msgid "LMSCFP_EMAIL_SANDBOX_BYPASS is enabled, so Vital Addons is not intercepting WordPress mail. Remove the code-level bypass only when it is safe to pause delivery again."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:300
+#: src/Modules/WordPress/EmailSandbox.php:299
 msgid "Email Sandbox timer has expired"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:301
+#: src/Modules/WordPress/EmailSandbox.php:300
 msgid "Delivery restored"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:302
+#: src/Modules/WordPress/EmailSandbox.php:301
 msgid "The safety window ended and normal WordPress email delivery has resumed. Save a new timer to restart the sandbox, or disable the module to remove this reminder."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:316
+#: src/Modules/WordPress/EmailSandbox.php:315
 msgid "WordPress fatal-error recovery emails remain deliverable."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:320
+#: src/Modules/WordPress/EmailSandbox.php:319
 msgid "WP 2FA email-code lockout risk"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:321
+#: src/Modules/WordPress/EmailSandbox.php:320
 msgid "Email Sandbox also intercepts WP 2FA email codes while reporting successful delivery. Disable Email Sandbox before any learner uses email-based two-factor authentication."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:324
-#: src/Modules/WordPress/EmailSandbox.php:377
+#: src/Modules/WordPress/EmailSandbox.php:323
+#: src/Modules/WordPress/EmailSandbox.php:376
 msgid "Review Email Sandbox"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:341
+#: src/Modules/WordPress/EmailSandbox.php:340
 msgid "Vital Addons email delivery status"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:353
+#: src/Modules/WordPress/EmailSandbox.php:352
 msgid "Email Sandbox can block WP 2FA email codes"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:355
+#: src/Modules/WordPress/EmailSandbox.php:354
 msgid "WP 2FA is detected while Email Sandbox is intercepting wp_mail() messages. Email-code users can be told a code was sent even though it was blocked. Disable Email Sandbox before using email-based two-factor authentication."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:357
+#: src/Modules/WordPress/EmailSandbox.php:356
 msgid "WordPress email delivery is paused"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:359
+#: src/Modules/WordPress/EmailSandbox.php:358
 msgid "Email Sandbox is intentionally intercepting wp_mail() messages. Disable it before using this site for production email."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:363
+#: src/Modules/WordPress/EmailSandbox.php:362
 msgid "The LMSCFP_EMAIL_SANDBOX_BYPASS constant is restoring normal WordPress mail delivery. Vital Addons is not intercepting messages."
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:365
+#: src/Modules/WordPress/EmailSandbox.php:364
 msgid "WordPress email delivery has resumed"
 msgstr ""
 
-#: src/Modules/WordPress/EmailSandbox.php:367
+#: src/Modules/WordPress/EmailSandbox.php:366
 msgid "Email Sandbox is enabled, but its safety timer ended. Mail is not being intercepted."
 msgstr ""
 
@@ -2786,7 +2794,7 @@ msgstr ""
 #. translators: 1: user-login token, 2: password-reset-link token.
 #: src/Modules/WordPress/FrontEndLogin.php:106
 #, php-format
-msgid "Available variables: %1$s and %2$s."
+msgid "Include %2$s as visible text or as the link destination. Use %1$s to include the username."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:110
@@ -2796,8 +2804,8 @@ msgstr ""
 #: src/Modules/WordPress/FrontEndLogin.php:110
 #: src/Modules/WordPress/FrontEndLogin.php:192
 #: src/Modules/WordPress/FrontEndLogin.php:196
-#: src/Modules/WordPress/FrontEndLogin.php:1070
-#: src/Modules/WordPress/FrontEndLogin.php:1083
+#: src/Modules/WordPress/FrontEndLogin.php:1081
+#: src/Modules/WordPress/FrontEndLogin.php:1094
 msgid "Reset Password"
 msgstr ""
 
@@ -2877,7 +2885,7 @@ msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:133
 #: src/Modules/WordPress/FrontEndLogin.php:374
-#: src/Modules/WordPress/FrontEndLogin.php:1007
+#: src/Modules/WordPress/FrontEndLogin.php:1018
 msgid "Login"
 msgstr ""
 
@@ -2900,7 +2908,7 @@ msgid "Introductory text shown above the fields."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:135
-#: src/Modules/WordPress/FrontEndLogin.php:1010
+#: src/Modules/WordPress/FrontEndLogin.php:1021
 msgid "Log in below to access your courses."
 msgstr ""
 
@@ -2922,8 +2930,8 @@ msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:137
 #: src/Modules/WordPress/FrontEndLogin.php:182
-#: src/Modules/WordPress/FrontEndLogin.php:1016
-#: src/Modules/WordPress/FrontEndLogin.php:1053
+#: src/Modules/WordPress/FrontEndLogin.php:1027
+#: src/Modules/WordPress/FrontEndLogin.php:1064
 msgid "Username or Email Address"
 msgstr ""
 
@@ -2937,7 +2945,7 @@ msgid "Label for the password field."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:138
-#: src/Modules/WordPress/FrontEndLogin.php:1017
+#: src/Modules/WordPress/FrontEndLogin.php:1028
 msgid "Password"
 msgstr ""
 
@@ -2958,7 +2966,7 @@ msgid "Text beside the persistent-login checkbox."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:140
-#: src/Modules/WordPress/FrontEndLogin.php:1019
+#: src/Modules/WordPress/FrontEndLogin.php:1030
 msgid "Remember Me"
 msgstr ""
 
@@ -2971,7 +2979,7 @@ msgid "Link used on password-recovery and reset views."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:141
-#: src/Modules/WordPress/FrontEndLogin.php:1056
+#: src/Modules/WordPress/FrontEndLogin.php:1067
 msgid "Return to login"
 msgstr ""
 
@@ -2984,8 +2992,8 @@ msgid "Link that opens the password-recovery form."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:142
-#: src/Modules/WordPress/FrontEndLogin.php:1024
-#: src/Modules/WordPress/FrontEndLogin.php:1072
+#: src/Modules/WordPress/FrontEndLogin.php:1035
+#: src/Modules/WordPress/FrontEndLogin.php:1083
 msgid "Forgot Password?"
 msgstr ""
 
@@ -3002,7 +3010,7 @@ msgstr ""
 #: src/Modules/WordPress/FrontEndLogin.php:143
 #: src/Modules/WordPress/FrontEndLogin.php:154
 #: src/Modules/WordPress/FrontEndLogin.php:380
-#: src/Modules/WordPress/FrontEndLogin.php:1023
+#: src/Modules/WordPress/FrontEndLogin.php:1034
 #: src/Modules/WordPress/LoginLogoutMenuLinks.php:293
 #: src/Modules/WordPress/LoginLogoutMenuLinks.php:306
 #: src/Modules/WordPress/LoginLogoutMenuLinks.php:488
@@ -3019,7 +3027,7 @@ msgid "Registration link text when WordPress registration is enabled."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:144
-#: src/Modules/WordPress/FrontEndLogin.php:1027
+#: src/Modules/WordPress/FrontEndLogin.php:1038
 #: src/Modules/WordPress/LoginLogoutMenuLinks.php:332
 #: src/Modules/WordPress/LoginLogoutMenuLinks.php:491
 #: assets/login-logout-menu-links-editor.js:57
@@ -3054,7 +3062,7 @@ msgstr ""
 #: src/Modules/WordPress/FrontEndLogin.php:147
 #: src/Modules/WordPress/FrontEndLogin.php:520
 #: src/Modules/WordPress/FrontEndLogin.php:544
-#: src/Modules/WordPress/FrontEndLogin.php:1211
+#: src/Modules/WordPress/FrontEndLogin.php:1222
 msgid "Invalid username and/or password."
 msgstr ""
 
@@ -3075,7 +3083,7 @@ msgid "Confirmation shown after a successful logout."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:149
-#: src/Modules/WordPress/FrontEndLogin.php:1213
+#: src/Modules/WordPress/FrontEndLogin.php:1224
 msgid "You are logged out."
 msgstr ""
 
@@ -3088,7 +3096,7 @@ msgid "Link text shown to authenticated users."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:150
-#: src/Modules/WordPress/FrontEndLogin.php:991
+#: src/Modules/WordPress/FrontEndLogin.php:1002
 #: src/Modules/WordPress/LoginLogoutMenuLinks.php:298
 #: src/Modules/WordPress/LoginLogoutMenuLinks.php:307
 #: src/Modules/WordPress/LoginLogoutMenuLinks.php:489
@@ -3196,8 +3204,8 @@ msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:173
 #: src/Modules/WordPress/FrontEndLogin.php:177
-#: src/Modules/WordPress/FrontEndLogin.php:1177
-#: src/Modules/WordPress/FrontEndLogin.php:1221
+#: src/Modules/WordPress/FrontEndLogin.php:1188
+#: src/Modules/WordPress/FrontEndLogin.php:1232
 msgid "There was an error validating the form. Please contact the site administrator."
 msgstr ""
 
@@ -3246,7 +3254,7 @@ msgid "Heading above the password-recovery form."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:180
-#: src/Modules/WordPress/FrontEndLogin.php:1049
+#: src/Modules/WordPress/FrontEndLogin.php:1060
 msgid "Forgot Password"
 msgstr ""
 
@@ -3271,7 +3279,7 @@ msgid "Recovery form submit-button text."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:183
-#: src/Modules/WordPress/FrontEndLogin.php:1055
+#: src/Modules/WordPress/FrontEndLogin.php:1066
 msgid "Recover Account"
 msgstr ""
 
@@ -3306,7 +3314,7 @@ msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:186
 #: src/Modules/WordPress/FrontEndLogin.php:623
-#: src/Modules/WordPress/FrontEndLogin.php:1214
+#: src/Modules/WordPress/FrontEndLogin.php:1225
 msgid "Check your email for a password reset link."
 msgstr ""
 
@@ -3331,7 +3339,7 @@ msgid "Instructions shown above the new-password fields."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:193
-#: src/Modules/WordPress/FrontEndLogin.php:1077
+#: src/Modules/WordPress/FrontEndLogin.php:1088
 msgid "Enter a new password below."
 msgstr ""
 
@@ -3340,7 +3348,7 @@ msgid "Label for the new password."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:194
-#: src/Modules/WordPress/FrontEndLogin.php:1080
+#: src/Modules/WordPress/FrontEndLogin.php:1091
 msgid "New Password"
 msgstr ""
 
@@ -3353,7 +3361,7 @@ msgid "Label for the confirmation field."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:195
-#: src/Modules/WordPress/FrontEndLogin.php:1081
+#: src/Modules/WordPress/FrontEndLogin.php:1092
 msgid "Confirm New Password"
 msgstr ""
 
@@ -3371,7 +3379,7 @@ msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:197
 #: src/Modules/WordPress/FrontEndLogin.php:663
-#: src/Modules/WordPress/FrontEndLogin.php:1217
+#: src/Modules/WordPress/FrontEndLogin.php:1228
 msgid "The passwords you entered do not match."
 msgstr ""
 
@@ -3397,8 +3405,8 @@ msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:199
 #: src/Modules/WordPress/FrontEndLogin.php:659
-#: src/Modules/WordPress/FrontEndLogin.php:1072
-#: src/Modules/WordPress/FrontEndLogin.php:1216
+#: src/Modules/WordPress/FrontEndLogin.php:1083
+#: src/Modules/WordPress/FrontEndLogin.php:1227
 msgid "Invalid password reset link."
 msgstr ""
 
@@ -3412,7 +3420,7 @@ msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:200
 #: src/Modules/WordPress/FrontEndLogin.php:688
-#: src/Modules/WordPress/FrontEndLogin.php:1215
+#: src/Modules/WordPress/FrontEndLogin.php:1226
 msgid "Your password was successfully reset. Please log in."
 msgstr ""
 
@@ -3431,7 +3439,7 @@ msgstr ""
 #: src/Modules/WordPress/FrontEndLogin.php:505
 #: src/Modules/WordPress/FrontEndLogin.php:599
 #: src/Modules/WordPress/FrontEndLogin.php:634
-#: src/Modules/WordPress/FrontEndLogin.php:1223
+#: src/Modules/WordPress/FrontEndLogin.php:1234
 msgid "Security check failed. Refresh the page and try again."
 msgstr ""
 
@@ -3448,25 +3456,25 @@ msgid "Too many reset attempts. Request a new link or wait a few minutes."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:667
-#: src/Modules/WordPress/FrontEndLogin.php:1218
+#: src/Modules/WordPress/FrontEndLogin.php:1229
 msgid "The password is not strong enough."
 msgstr ""
 
 #: src/Modules/WordPress/FrontEndLogin.php:678
-#: src/Modules/WordPress/FrontEndLogin.php:1219
+#: src/Modules/WordPress/FrontEndLogin.php:1230
 msgid "The new password does not meet this site’s password requirements."
 msgstr ""
 
-#: src/Modules/WordPress/FrontEndLogin.php:1050
+#: src/Modules/WordPress/FrontEndLogin.php:1061
 msgid "Enter your username or email address."
 msgstr ""
 
-#: src/Modules/WordPress/FrontEndLogin.php:1165
-#: src/Modules/WordPress/FrontEndLogin.php:1220
+#: src/Modules/WordPress/FrontEndLogin.php:1176
+#: src/Modules/WordPress/FrontEndLogin.php:1231
 msgid "Please complete the verification challenge."
 msgstr ""
 
-#: src/Modules/WordPress/FrontEndLogin.php:1222
+#: src/Modules/WordPress/FrontEndLogin.php:1233
 msgid "Too many attempts. Wait a few minutes and try again."
 msgstr ""
 
@@ -3600,20 +3608,28 @@ msgstr ""
 msgid "Course: %1$s; step: %2$s; visited: %3$s"
 msgstr ""
 
-#: src/Settings/DesignRepository.php:82
+#: src/Settings/DesignRepository.php:101
 msgid "These design settings were created by a newer Vital Addons version and cannot be safely changed by this version."
 msgstr ""
 
-#: src/Settings/DesignRepository.php:85
+#: src/Settings/DesignRepository.php:104
 msgid "These design settings changed in another tab. Reload the page and try again."
 msgstr ""
 
-#: src/Settings/Repository.php:206
+#: src/Settings/Repository.php:231
 msgid "These settings were created by a newer Vital Addons version and cannot be safely changed by this version."
 msgstr ""
 
-#: src/Settings/Repository.php:213
+#: src/Settings/Repository.php:238
 msgid "These settings changed in another tab. Reload the page and try again."
+msgstr ""
+
+#: src/Settings/Repository.php:283
+msgid "Include %Reset Link% in the password reset email body."
+msgstr ""
+
+#: src/Settings/WriteLock.php:87
+msgid "The save could not be confirmed. Reload this page and try again."
 msgstr ""
 
 #: src/Support/FrontendAppearance.php:40
@@ -3657,7 +3673,7 @@ msgid "Custom"
 msgstr ""
 
 #: src/Support/FrontendAppearance.php:58
-#: src/Support/FrontendAppearance.php:310
+#: src/Support/FrontendAppearance.php:312
 msgid "Accent color"
 msgstr ""
 
@@ -3666,7 +3682,7 @@ msgid "Used for links, icons, and focus indicators."
 msgstr ""
 
 #: src/Support/FrontendAppearance.php:59
-#: src/Support/FrontendAppearance.php:311
+#: src/Support/FrontendAppearance.php:313
 msgid "Button color"
 msgstr ""
 
@@ -3675,7 +3691,7 @@ msgid "Used for primary learner-facing actions. Vital Addons chooses readable bu
 msgstr ""
 
 #: src/Support/FrontendAppearance.php:60
-#: src/Support/FrontendAppearance.php:312
+#: src/Support/FrontendAppearance.php:314
 msgid "Text color"
 msgstr ""
 
@@ -3684,7 +3700,7 @@ msgid "Used for headings and primary component copy."
 msgstr ""
 
 #: src/Support/FrontendAppearance.php:61
-#: src/Support/FrontendAppearance.php:313
+#: src/Support/FrontendAppearance.php:315
 msgid "Muted text color"
 msgstr ""
 
@@ -3701,7 +3717,7 @@ msgid "Used for Vital Addons cards, forms, and messages."
 msgstr ""
 
 #: src/Support/FrontendAppearance.php:63
-#: src/Support/FrontendAppearance.php:314
+#: src/Support/FrontendAppearance.php:316
 msgid "Border color"
 msgstr ""
 
@@ -3749,7 +3765,7 @@ msgstr ""
 #: src/Support/FrontendAppearance.php:95
 #: src/Support/FrontendAppearance.php:106
 #: src/Support/FrontendAppearance.php:117
-#: src/Support/FrontendAppearance.php:379
+#: src/Support/FrontendAppearance.php:381
 msgid "Inherit"
 msgstr ""
 
@@ -3846,27 +3862,27 @@ msgstr ""
 msgid "Minimal"
 msgstr ""
 
-#: src/Support/FrontendAppearance.php:389
+#: src/Support/FrontendAppearance.php:391
 msgid "Use theme radius"
 msgstr ""
 
-#: src/Support/FrontendAppearance.php:390
+#: src/Support/FrontendAppearance.php:392
 msgid "Square"
 msgstr ""
 
-#: src/Support/FrontendAppearance.php:391
+#: src/Support/FrontendAppearance.php:393
 msgid "Soft — 8px"
 msgstr ""
 
-#: src/Support/FrontendAppearance.php:392
+#: src/Support/FrontendAppearance.php:394
 msgid "Rounded — 16px"
 msgstr ""
 
-#: src/Support/FrontendAppearance.php:393
+#: src/Support/FrontendAppearance.php:395
 msgid "Extra rounded — 24px"
 msgstr ""
 
-#: src/Support/FrontendAppearance.php:396
+#: src/Support/FrontendAppearance.php:398
 msgid "Pill"
 msgstr ""
 

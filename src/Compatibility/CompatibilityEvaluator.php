@@ -321,7 +321,7 @@ final class CompatibilityEvaluator {
 	/**
 	 * Whether Uncanny Toolkit currently owns its Front End Login runtime.
 	 *
-	 * The saved active-class list is authoritative. Merely autoloading the class
+	 * Check the loaded plugin and its saved active-class list. Merely autoloading the class
 	 * is not enough because Uncanny can keep its code available while the module
 	 * card is disabled.
 	 *
@@ -332,13 +332,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['uncanny_frontend_login_active'];
 		}
 
-		$active_classes = get_option( 'uncanny_toolkit_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::UNCANNY_FRONTEND_LOGIN_CLASS ] )
-			|| in_array( self::UNCANNY_FRONTEND_LOGIN_CLASS, $active_classes, true );
+		return $this->has_uncanny_active_class( self::UNCANNY_FRONTEND_LOGIN_CLASS );
 	}
 
 	/**
@@ -351,13 +345,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['uncanny_login_redirect_active'];
 		}
 
-		$active_classes = get_option( 'uncanny_toolkit_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::UNCANNY_LOGIN_REDIRECT_CLASS ] )
-			|| in_array( self::UNCANNY_LOGIN_REDIRECT_CLASS, $active_classes, true );
+		return $this->has_uncanny_active_class( self::UNCANNY_LOGIN_REDIRECT_CLASS );
 	}
 
 	/**
@@ -374,13 +362,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['uncanny_menu_visibility_active'];
 		}
 
-		$active_classes = get_option( 'uncanny_toolkit_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::UNCANNY_MENU_VISIBILITY_CLASS ] )
-			|| in_array( self::UNCANNY_MENU_VISIBILITY_CLASS, $active_classes, true );
+		return $this->has_uncanny_active_class( self::UNCANNY_MENU_VISIBILITY_CLASS );
 	}
 
 	/**
@@ -393,13 +375,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['uncanny_login_logout_menu_active'];
 		}
 
-		$active_classes = get_option( 'uncanny_toolkit_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::UNCANNY_LOGIN_LOGOUT_MENU_CLASS ] )
-			|| in_array( self::UNCANNY_LOGIN_LOGOUT_MENU_CLASS, $active_classes, true );
+		return $this->has_uncanny_active_class( self::UNCANNY_LOGIN_LOGOUT_MENU_CLASS );
 	}
 
 	/**
@@ -416,13 +392,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['uncanny_not_enrolled_redirect_active'];
 		}
 
-		$active_classes = get_option( 'uncanny_toolkit_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::UNCANNY_NOT_ENROLLED_CLASS ] )
-			|| in_array( self::UNCANNY_NOT_ENROLLED_CLASS, $active_classes, true );
+		return $this->has_uncanny_active_class( self::UNCANNY_NOT_ENROLLED_CLASS );
 	}
 
 	/**
@@ -499,7 +469,7 @@ final class CompatibilityEvaluator {
 	 * Whether PowerPack already owns automatic lesson/topic completion on visit.
 	 *
 	 * Both modules can reach LearnDash's progress-writing API during the same
-	 * front-end request. Only the exact saved PowerPack active state is treated as
+	 * front-end request. Only a running PowerPack with this module enabled is treated as
 	 * a conflict; a loaded class or an inactive/malformed option cannot block the
 	 * Vital Addons card.
 	 *
@@ -510,13 +480,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['powerpack_autocomplete_visit_active'];
 		}
 
-		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::POWERPACK_AUTOCOMPLETE_VISIT_CLASS ] )
-			&& 'active' === $active_classes[ self::POWERPACK_AUTOCOMPLETE_VISIT_CLASS ];
+		return $this->has_powerpack_active_class( array( self::POWERPACK_AUTOCOMPLETE_VISIT_CLASS ) );
 	}
 
 	/**
@@ -534,13 +498,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['powerpack_hide_course_price_active'];
 		}
 
-		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::POWERPACK_HIDE_COURSE_PRICE_CLASS ] )
-			&& 'active' === $active_classes[ self::POWERPACK_HIDE_COURSE_PRICE_CLASS ];
+		return $this->has_powerpack_active_class( array( self::POWERPACK_HIDE_COURSE_PRICE_CLASS ) );
 	}
 
 	/**
@@ -558,13 +516,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['powerpack_admin_quiz_testing_active'];
 		}
 
-		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::POWERPACK_ADMIN_QUIZ_TESTING_CLASS ] )
-			&& 'active' === $active_classes[ self::POWERPACK_ADMIN_QUIZ_TESTING_CLASS ];
+		return $this->has_powerpack_active_class( array( self::POWERPACK_ADMIN_QUIZ_TESTING_CLASS ) );
 	}
 
 	/**
@@ -581,18 +533,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['powerpack_focus_mode_active'];
 		}
 
-		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		foreach ( self::POWERPACK_FOCUS_MODE_CLASSES as $class_name ) {
-			if ( isset( $active_classes[ $class_name ] ) && 'active' === $active_classes[ $class_name ] ) {
-				return true;
-			}
-		}
-
-		return false;
+		return $this->has_powerpack_active_class( self::POWERPACK_FOCUS_MODE_CLASSES );
 	}
 
 	/**
@@ -605,18 +546,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['powerpack_next_step_active'];
 		}
 
-		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		foreach ( self::POWERPACK_NEXT_STEP_CLASSES as $class_name ) {
-			if ( isset( $active_classes[ $class_name ] ) && 'active' === $active_classes[ $class_name ] ) {
-				return true;
-			}
-		}
-
-		return false;
+		return $this->has_powerpack_active_class( self::POWERPACK_NEXT_STEP_CLASSES );
 	}
 
 	/**
@@ -633,13 +563,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['powerpack_failed_quiz_continue_active'];
 		}
 
-		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::POWERPACK_FAILED_QUIZ_CONTINUE_CLASS ] )
-			&& 'active' === $active_classes[ self::POWERPACK_FAILED_QUIZ_CONTINUE_CLASS ];
+		return $this->has_powerpack_active_class( array( self::POWERPACK_FAILED_QUIZ_CONTINUE_CLASS ) );
 	}
 
 	/**
@@ -656,25 +580,14 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['powerpack_assignment_comments_active'];
 		}
 
-		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		foreach ( self::POWERPACK_ASSIGNMENT_COMMENT_CLASSES as $class_name ) {
-			if ( isset( $active_classes[ $class_name ] ) && 'active' === $active_classes[ $class_name ] ) {
-				return true;
-			}
-		}
-
-		return false;
+		return $this->has_powerpack_active_class( self::POWERPACK_ASSIGNMENT_COMMENT_CLASSES );
 	}
 
 	/**
 	 * Whether Uncanny Toolkit owns the WordPress-profile group list.
 	 *
 	 * Running both owners prints two group-membership sections on the same profile.
-	 * The stored active-class list is therefore the authoritative conflict signal.
+	 * The loaded plugin must also list this module as active.
 	 *
 	 * @return bool
 	 */
@@ -683,13 +596,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['uncanny_profile_controls_active'];
 		}
 
-		$active_classes = get_option( 'uncanny_toolkit_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::UNCANNY_PROFILE_GROUPS_CLASS ] )
-			|| in_array( self::UNCANNY_PROFILE_GROUPS_CLASS, $active_classes, true );
+		return $this->has_uncanny_active_class( self::UNCANNY_PROFILE_GROUPS_CLASS );
 	}
 
 	/**
@@ -706,18 +613,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['powerpack_profile_controls_active'];
 		}
 
-		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		foreach ( self::POWERPACK_PROFILE_CONTROL_CLASSES as $class_name ) {
-			if ( isset( $active_classes[ $class_name ] ) && 'active' === $active_classes[ $class_name ] ) {
-				return true;
-			}
-		}
-
-		return false;
+		return $this->has_powerpack_active_class( self::POWERPACK_PROFILE_CONTROL_CLASSES );
 	}
 
 	/**
@@ -730,13 +626,7 @@ final class CompatibilityEvaluator {
 			return (bool) $this->environment['uncanny_next_step_active'];
 		}
 
-		$active_classes = get_option( 'uncanny_toolkit_active_classes', array() );
-		if ( ! is_array( $active_classes ) ) {
-			return false;
-		}
-
-		return isset( $active_classes[ self::UNCANNY_NEXT_STEP_CLASS ] )
-			|| in_array( self::UNCANNY_NEXT_STEP_CLASS, $active_classes, true );
+		return $this->has_uncanny_active_class( self::UNCANNY_NEXT_STEP_CLASS );
 	}
 
 	/**
@@ -801,17 +691,12 @@ final class CompatibilityEvaluator {
 			'access-mode-restrictions' => array( 'LearnDash_PowerPack_Hide_The_Open_Option_From_Course_Access_Settings' ),
 			'propanel-email-sender'    => array( 'LearnDash_PowerPack_Outgoing_Email_Address_Of_Propanel_Emails' ),
 		);
-		if ( isset( $new_owners[ $definition->id() ] ) ) {
-			$active = get_option( 'learndash_powerpack_active_classes', array() );
-			foreach ( $new_owners[ $definition->id() ] as $owner ) {
-				if ( is_array( $active ) && isset( $active[ $owner ] ) && 'active' === $active[ $owner ] ) {
-					return array(
-						'available' => false,
-						'status'    => 'conflict',
-						'reason'    => __( 'PowerPack’s overlapping module is active. Disable that PowerPack module before enabling this Vital Addons control; other modules remain available.', 'vital-addons-for-learndash' ),
-					);
-				}
-			}
+		if ( isset( $new_owners[ $definition->id() ] ) && $this->has_powerpack_active_class( $new_owners[ $definition->id() ] ) ) {
+			return array(
+				'available' => false,
+				'status'    => 'conflict',
+				'reason'    => __( 'PowerPack’s overlapping module is active. Disable that PowerPack module before enabling this Vital Addons control; other modules remain available.', 'vital-addons-for-learndash' ),
+			);
 		}
 		if ( ! $definition->is_implemented() ) {
 			return array(
@@ -983,7 +868,7 @@ final class CompatibilityEvaluator {
 			return array(
 				'available' => false,
 				'status'    => 'conflict',
-				'reason'    => __( 'Uncanny Toolkit or PowerPack has an overlapping profile module active. Disable Uncanny’s Groups in User Profiles and PowerPack’s Hide Course Points and Elements modules before enabling FeaturePack Profile Controls so each profile section has one owner. Other Vital Addons modules remain available.', 'vital-addons-for-learndash' ),
+				'reason'    => __( 'Uncanny Toolkit or PowerPack has an overlapping profile module active. Disable Uncanny’s Groups in User Profiles and PowerPack’s Hide Course Points and Elements modules before enabling Vital Addons Profile Controls so each profile section has one owner. Other Vital Addons modules remain available.', 'vital-addons-for-learndash' ),
 			);
 		}
 
@@ -1537,6 +1422,44 @@ final class CompatibilityEvaluator {
 	}
 
 	/**
+	 * Both products retain their module preferences on deactivation. Their entry
+	 * files define these markers before plugins_loaded, including for network
+	 * activation and renamed directories. An option alone cannot own a hook.
+	 *
+	 * @param string $key Test environment override.
+	 * @param string $marker Runtime version constant.
+	 * @return bool
+	 */
+	private function owner_loaded( $key, $marker ) {
+		return array_key_exists( $key, $this->environment )
+			? (bool) $this->environment[ $key ]
+			: defined( $marker );
+	}
+
+	/**
+	 * @param string[] $class_names PowerPack modules that overlap this control.
+	 * @return bool
+	 */
+	private function has_powerpack_active_class( array $class_names ) {
+		if ( ! $this->owner_loaded( 'powerpack_loaded', 'LD_POWERPACK_VERSION' ) ) {
+			return false;
+		}
+
+		$active_classes = get_option( 'learndash_powerpack_active_classes', array() );
+		if ( ! is_array( $active_classes ) ) {
+			return false;
+		}
+
+		foreach ( $class_names as $class_name ) {
+			if ( isset( $active_classes[ $class_name ] ) && 'active' === $active_classes[ $class_name ] ) {
+				return true;
+			}
+		}
+
+		return false;
+	}
+
+	/**
 	 * Test Uncanny's authoritative active-class option for one exact owner.
 	 *
 	 * Older installations can store Pro classes without the namespace separator;
@@ -1547,6 +1470,14 @@ final class CompatibilityEvaluator {
 	 * @return bool
 	 */
 	private function has_uncanny_active_class( $class_name ) {
+		if ( ! $this->owner_loaded( 'uncanny_loaded', 'UNCANNY_TOOLKIT_VERSION' ) ) {
+			return false;
+		}
+		// Free and Pro share the same option. Free alone cannot own a Pro hook.
+		if ( 0 === strpos( $class_name, 'uncanny_pro_toolkit\\' ) && ! $this->owner_loaded( 'uncanny_pro_loaded', 'UNCANNY_TOOLKIT_PRO_VERSION' ) ) {
+			return false;
+		}
+
 		$active_classes = get_option( 'uncanny_toolkit_active_classes', array() );
 		if ( ! is_array( $active_classes ) ) {
 			return false;

@@ -103,7 +103,7 @@ final class FrontEndLogin implements ModuleInterface {
 		$verification_body = '<p>' . __( 'Your account has been approved! Please visit', 'vital-addons-for-learndash' ) . ' <a href="%Home Url%">%Home Url%</a> ' . __( 'to log in.', 'vital-addons-for-learndash' ) . '</p>';
 		$reset_variables   = sprintf(
 			/* translators: 1: user-login token, 2: password-reset-link token. */
-			__( 'Available variables: %1$s and %2$s.', 'vital-addons-for-learndash' ),
+			__( 'Include %2$s as visible text or as the link destination. Use %1$s to include the username.', 'vital-addons-for-learndash' ),
 			'%User Login%',
 			'%Reset Link%'
 		);
@@ -695,14 +695,14 @@ final class FrontEndLogin implements ModuleInterface {
 	 * @return string
 	 */
 	public function filter_login_url( $login_url, $redirect = '', $force_reauth = false ) {
-		unset( $login_url );
+		// Only core prompts for credentials when an existing session is present.
+		if ( $force_reauth ) {
+			return $login_url;
+		}
 		$url      = $this->password_reset_page_url();
 		$redirect = $this->redirect_policy->normalize( $redirect );
 		if ( '' !== $redirect ) {
 			$url = $this->url_with_args( array( 'redirect_to' => $redirect ), $url );
-		}
-		if ( $force_reauth ) {
-			$url = add_query_arg( 'reauth', '1', $url );
 		}
 		return $url;
 	}
@@ -759,7 +759,7 @@ final class FrontEndLogin implements ModuleInterface {
 	}
 
 	/**
-	 * Whether two same-site URLs address the same path.
+	 * Whether a requested logout destination is the selected login page.
 	 *
 	 * @param string $first First URL.
 	 * @param string $second Second URL.
@@ -768,7 +768,18 @@ final class FrontEndLogin implements ModuleInterface {
 	private function same_page( $first, $second ) {
 		$first_path  = wp_parse_url( (string) $first, PHP_URL_PATH );
 		$second_path = wp_parse_url( (string) $second, PHP_URL_PATH );
-		return '/' . trim( (string) $first_path, '/' ) === '/' . trim( (string) $second_path, '/' );
+		if ( trim( (string) $first_path, '/' ) !== trim( (string) $second_path, '/' ) ) {
+			return false;
+		}
+
+		// With Plain permalinks all pages, including home, share one path.
+		// A notice or other extra parameter on the login page is still a loop.
+		wp_parse_str( (string) wp_parse_url( $second, PHP_URL_QUERY ), $login_args );
+		if ( ! isset( $login_args['page_id'] ) ) {
+			return true;
+		}
+		wp_parse_str( (string) wp_parse_url( $first, PHP_URL_QUERY ), $requested_args );
+		return isset( $requested_args['page_id'] ) && $requested_args['page_id'] === $login_args['page_id'];
 	}
 
 	/**
@@ -793,9 +804,9 @@ final class FrontEndLogin implements ModuleInterface {
 		$notice = $error instanceof WP_Error && 'lmscfp_account_not_verified' === $error->get_error_code() ? 'not_verified' : 'invalid';
 		$url    = add_query_arg( 'lmscfp_notice', $notice, $this->password_reset_page_url() );
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only core login destination, normalized to this site below.
-		$requested = isset( $_REQUEST['redirect_to'] ) && is_scalar( $_REQUEST['redirect_to'] )
+		$requested = isset( $_REQUEST['redirect_to'] ) && is_string( $_REQUEST['redirect_to'] )
 			// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only core login destination, normalized to this site below.
-			? $this->redirect_policy->normalize( sanitize_text_field( wp_unslash( $_REQUEST['redirect_to'] ) ) )
+			? $this->redirect_policy->normalize( wp_unslash( $_REQUEST['redirect_to'] ) )
 			: '';
 		if ( '' !== $requested && ! $this->redirect_policy->is_authentication_loop( $requested ) ) {
 			$url = $this->url_with_args( array( 'redirect_to' => $requested ), $url );
@@ -833,9 +844,9 @@ final class FrontEndLogin implements ModuleInterface {
 			? add_query_arg( 'lmscfp_action', 'forgot', $this->password_reset_page_url() )
 			: $this->password_reset_page_url();
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only redirect, constrained by RedirectPolicy.
-		if ( isset( $_GET['redirect_to'] ) ) {
+		if ( isset( $_GET['redirect_to'] ) && is_string( $_GET['redirect_to'] ) ) {
 			// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only redirect, sanitized and constrained below.
-			$redirect = $this->redirect_policy->normalize( sanitize_text_field( wp_unslash( $_GET['redirect_to'] ) ) );
+			$redirect = $this->redirect_policy->normalize( wp_unslash( $_GET['redirect_to'] ) );
 			if ( '' !== $redirect ) {
 				$url = $this->url_with_args( array( 'redirect_to' => $redirect ), $url );
 			}
@@ -1255,7 +1266,7 @@ final class FrontEndLogin implements ModuleInterface {
 	 */
 	private function posted_return_url() {
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Every caller verifies the matching form nonce before using this value.
-		$url = isset( $_POST['return_url'] ) ? $this->redirect_policy->normalize( sanitize_text_field( wp_unslash( $_POST['return_url'] ) ) ) : '';
+		$url = isset( $_POST['return_url'] ) && is_string( $_POST['return_url'] ) ? $this->redirect_policy->normalize( wp_unslash( $_POST['return_url'] ) ) : '';
 		return '' !== $url && ! $this->redirect_policy->is_authentication_loop( $url ) ? $url : $this->password_reset_page_url();
 	}
 
@@ -1269,7 +1280,7 @@ final class FrontEndLogin implements ModuleInterface {
 	 */
 	private function posted_redirect_url() {
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- The login handler verifies its action-specific nonce before calling this method.
-		$url = isset( $_POST['redirect_to'] ) && is_scalar( $_POST['redirect_to'] ) ? $this->redirect_policy->normalize( sanitize_text_field( wp_unslash( $_POST['redirect_to'] ) ) ) : '';
+		$url = isset( $_POST['redirect_to'] ) && is_string( $_POST['redirect_to'] ) ? $this->redirect_policy->normalize( wp_unslash( $_POST['redirect_to'] ) ) : '';
 		return '' !== $url && ! $this->redirect_policy->is_authentication_loop( $url ) ? $url : '';
 	}
 
@@ -1389,8 +1400,8 @@ final class FrontEndLogin implements ModuleInterface {
 	 */
 	private function requested_view_redirect( array $attributes, $modal = false ) {
 		$redirect = isset( $attributes['redirect'] ) ? $this->redirect_policy->normalize( $attributes['redirect'] ) : '';
-		if ( isset( $_GET['redirect_to'] ) && is_scalar( $_GET['redirect_to'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only safe destination.
-			$query_redirect = $this->redirect_policy->normalize( sanitize_text_field( wp_unslash( $_GET['redirect_to'] ) ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		if ( isset( $_GET['redirect_to'] ) && is_string( $_GET['redirect_to'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only safe destination.
+			$query_redirect = $this->redirect_policy->normalize( wp_unslash( $_GET['redirect_to'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 			$redirect       = '' !== $query_redirect ? $query_redirect : $redirect;
 		}
 		if ( $modal && ! empty( $this->settings['modal_ignore_redirect'] ) ) {
@@ -1567,7 +1578,7 @@ final class FrontEndLogin implements ModuleInterface {
 		}
 
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- The recovery handler verifies its nonce before calling this method.
-		$url = isset( $_POST['reset_page'] ) && is_scalar( $_POST['reset_page'] ) ? $this->redirect_policy->normalize( sanitize_text_field( wp_unslash( $_POST['reset_page'] ) ) ) : '';
+		$url = isset( $_POST['reset_page'] ) && is_string( $_POST['reset_page'] ) ? $this->redirect_policy->normalize( wp_unslash( $_POST['reset_page'] ) ) : '';
 		if ( '' === $url || $this->redirect_policy->is_authentication_loop( $url ) ) {
 			return '';
 		}
@@ -1600,7 +1611,7 @@ final class FrontEndLogin implements ModuleInterface {
 		}
 
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- The reset handler verifies its nonce before calling this method.
-		$url = isset( $_POST['return_url'] ) && is_scalar( $_POST['return_url'] ) ? $this->redirect_policy->normalize( sanitize_text_field( wp_unslash( $_POST['return_url'] ) ) ) : '';
+		$url = isset( $_POST['return_url'] ) && is_string( $_POST['return_url'] ) ? $this->redirect_policy->normalize( wp_unslash( $_POST['return_url'] ) ) : '';
 		if ( '' === $url || $this->redirect_policy->is_authentication_loop( $url ) ) {
 			return $this->password_reset_page_url();
 		}

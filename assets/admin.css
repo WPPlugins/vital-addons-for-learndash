@@ -217,6 +217,8 @@
 
 .lmscfp-primary-tabs {
 	display: flex;
+	flex-wrap: wrap;
+	max-width: 100%;
 	gap: 6px;
 	margin: 18px 0;
 	padding: 5px;
@@ -1790,7 +1792,9 @@ body.lmscfp-modal-open {
 	}
 
 	.lmscfp-primary-tabs a {
-		flex: 1;
+		flex: 1 1 9em;
+		min-width: 0;
+		overflow-wrap: anywhere;
 		text-align: center;
 	}
 

@@ -49,10 +49,7 @@ final class SaveHandler {
 		$modules                  = isset( $_POST['modules'] ) && is_array( $_POST['modules'] ) ? wp_unslash( $_POST['modules'] ) : array();
 		$delete_data_on_uninstall = isset( $_POST['lmscfp_delete_data_on_uninstall'] )
 			&& '1' === sanitize_text_field( wp_unslash( $_POST['lmscfp_delete_data_on_uninstall'] ) );
-		$result                   = $this->repository->save( $modules, $revision );
-		if ( ! is_wp_error( $result ) ) {
-			$this->repository->save_delete_data_on_uninstall( $delete_data_on_uninstall );
-		}
+		$result                   = $this->repository->save( $modules, $revision, $delete_data_on_uninstall );
 		$notice = $this->notice_code( $result );
 
 		wp_safe_redirect(
@@ -73,7 +70,10 @@ final class SaveHandler {
 	 */
 	private function notice_code( $result ) {
 		if ( is_wp_error( $result ) ) {
-			return 'stale';
+			if ( 'lmscfp_reset_link_missing' === $result->get_error_code() ) {
+				return 'missing-reset-link';
+			}
+			return 'lmscfp_stale_revision' === $result->get_error_code() ? 'stale' : 'save-error';
 		}
 
 		$sample_warning   = $this->repository->last_save_tightened_sample_access();

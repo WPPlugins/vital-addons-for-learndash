@@ -55,7 +55,7 @@ final class DesignCustomizer {
 	 * @return void
 	 */
 	public function register_controls( $manager ) {
-		if ( ! current_user_can( 'manage_options' ) || ( function_exists( 'wp_is_block_theme' ) && wp_is_block_theme() ) ) {
+		if ( ! current_user_can( 'manage_options' ) || $this->repository->has_newer_schema() || ( function_exists( 'wp_is_block_theme' ) && wp_is_block_theme() ) ) {
 			return;
 		}
 

@@ -32,6 +32,14 @@
 		try {
 			const url = new URL( source, window.location.href );
 			if ( url.searchParams.get( 'autoplay' ) === '1' ) {
+				// LearnDash permits hidden Vimeo controls only with autoplay.
+				// Request manual play in the same reload that stops autoplay.
+				if (
+					url.hostname === 'player.vimeo.com' &&
+					url.searchParams.get( 'controls' ) === '0'
+				) {
+					url.searchParams.set( 'controls', '1' );
+				}
 				url.searchParams.set( 'autoplay', '0' );
 				iframe.setAttribute( 'src', url.toString() );
 			}
@@ -147,6 +155,12 @@
 				window.learndash_video_data.videos_auto_start === true ||
 				window.learndash_video_data.videos_auto_start === 1 ||
 				window.learndash_video_data.videos_auto_start === '1';
+			if (
+				stopControllerAutoplay &&
+				window.learndash_video_data.videos_found_provider === 'vimeo'
+			) {
+				window.learndash_video_data.videos_show_controls = '1';
+			}
 			window.learndash_video_data.videos_auto_start = false;
 		}
 

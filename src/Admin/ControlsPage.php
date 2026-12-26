@@ -1103,7 +1103,7 @@ final class ControlsPage {
 	private function needs_setup( ModuleDefinition $definition, array $settings ) {
 		if ( 'email-sandbox-mode' === $definition->id() ) {
 			$expires_at = (int) get_option( Repository::EMAIL_SANDBOX_EXPIRY_OPTION, 0 );
-			return $expires_at > 0 && $expires_at <= time();
+			return '0' !== (string) ( $settings['auto_expire_minutes'] ?? '60' ) && $expires_at <= time();
 		}
 
 		if ( 'front-end-login' === $definition->id() ) {
@@ -1143,7 +1143,8 @@ final class ControlsPage {
 		}
 
 		foreach ( $definition->settings_schema() as $key => $field ) {
-			if ( ! empty( $field['required'] ) && empty( trim( (string) ( isset( $settings[ $key ] ) ? $settings[ $key ] : '' ) ) ) ) {
+			// Zero is a valid selection for whole-number Course Points Precision.
+			if ( ! empty( $field['required'] ) && '' === trim( (string) ( $settings[ $key ] ?? '' ) ) ) {
 				return true;
 			}
 		}
@@ -1333,6 +1334,14 @@ final class ControlsPage {
 	 * @return void
 	 */
 	private function render_notice( $notice ) {
+		if ( 'missing-reset-link' === $notice ) {
+			echo '<div class="notice notice-error lmscfp-notice"><p>' . esc_html__( 'Settings were not saved. In Front End Login, include %Reset Link% as text or as the link address in the password reset email body.', 'vital-addons-for-learndash' ) . '</p></div>';
+			return;
+		}
+		if ( 'save-error' === $notice ) {
+			echo '<div class="notice notice-error lmscfp-notice"><p>' . esc_html__( 'The save could not be confirmed. Reload this page and try again. If these settings came from a newer version, update Vital Addons first.', 'vital-addons-for-learndash' ) . '</p></div>';
+			return;
+		}
 		if ( 'design-saved' === $notice ) {
 			echo '<div class="notice notice-success is-dismissible lmscfp-notice"><p>' . esc_html__( 'Vital Addons design saved.', 'vital-addons-for-learndash' ) . '</p></div>';
 			return;

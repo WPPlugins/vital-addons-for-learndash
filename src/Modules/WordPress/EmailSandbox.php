@@ -83,7 +83,6 @@ final class EmailSandbox implements ModuleInterface {
 		}
 
 		$this->registered = true;
-		$this->ensure_expiry_schedule();
 		$intercepting = self::STATE_ACTIVE === $this->interception_state();
 
 		if ( $intercepting ) {
@@ -404,20 +403,6 @@ final class EmailSandbox implements ModuleInterface {
 		}
 
 		return $this->is_active() ? self::STATE_ACTIVE : self::STATE_EXPIRED;
-	}
-
-	/** @return void */
-	private function ensure_expiry_schedule() {
-		if ( false !== get_option( Repository::EMAIL_SANDBOX_EXPIRY_OPTION, false ) ) {
-			return;
-		}
-
-		$duration = $this->settings['auto_expire_minutes'];
-		update_option(
-			Repository::EMAIL_SANDBOX_EXPIRY_OPTION,
-			$duration > 0 ? time() + ( $duration * MINUTE_IN_SECONDS ) : 0,
-			false
-		);
 	}
 
 	/** @return bool */
